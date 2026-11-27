@@ -4,8 +4,9 @@ A matching forum where known businesses (restaurants, textile mills, packers) po
 
 ## Status
 
-No feature exists yet. The project is stamped from Ghost-Core 5628169; it begins at TODO 0.1, and
-`docs/HANDOFF.md` says what the human fills in first.
+No feature exists yet. The project is stamped from Ghost-Core 5628169 and its stack is wired; the founding
+decisions are SH-001 to SH-006 in `theGhost.md`. The next item is TODO 0.4, the contract, and `docs/HANDOFF.md` holds
+the questions that wait on Ghost.
 
 ## Running the fast loop
 
