@@ -612,3 +612,29 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **See also:** SH-003, SH-004
 - **subject:** founding
 
+### SH-007: A buy-side offer is public whole, its price included, to anyone
+- **Decision:** Every buy-side offer on the forum is shown whole to anyone who looks: who posts it, the good, the quantity, the price and the term. No part of an offer is kept for members, for producers who answer, or for a party who pays. Reading the offers needs no sign-in.
+- **Why:** The forum follows the old principles of fair competition in a market: prices open to all, and as many buyers and sellers able to see and meet each other as possible. The more competitive it is, the better. A price only some can see is an advantage sold or given to them.
+- **Held by:** `docs/ROADMAP.md` §1; the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat, answering what of an offer is public: "I think public offers are best? Honestly, i am not sure, but lets follow the historical principles towards fair market competition, open prices to all, and as competitive a market as possible. The more competitive it is, the better." He said he is not sure; the wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-003, SH-008, SH-009
+- **subject:** offers
+
+### SH-008: The forum's part ends when an offer is signed; the agreement is the two parties' own contract
+- **Decision:** A producer answers an offer, the buyer and the producer sign, and the offtake agreement leaves the forum as a contract between those two. The forum is not a party to it, holds no money for it, and does not carry it out or judge it.
+- **Why:** The least the forum can do and still make the match is the most competitive and the simplest for both sides; everything after the signature is already what a contract between two known entities is for (SH-004).
+- **Held by:** `docs/ROADMAP.md` §4; the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "for listings to be signed and then offloaded as contracts between buyers and sellers." The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-003, SH-004, SH-007
+- **subject:** agreement
+
+### SH-009: No friction from the forum's side: the simplest way to post an offer and to find one
+- **Decision:** Where two designs do the same work, the one that asks less of a buyer posting an offer and of a producer finding one is built. A step the forum adds between a buyer, a producer and their signature needs a decision that says what it is for.
+- **Why:** Every step the forum adds keeps some buyer or producer out, and a market with fewer of either is less competitive (SH-007).
+- **Held by:** review; a step added to posting, finding or signing cites its decision.
+- **Source:** Ghost, 2026-11-27, in chat: "Ideally with no friction from our side. We want maximum simplicity for people to list, and for potential sellers to find listings". The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-004, SH-007, SH-008
+- **subject:** friction
