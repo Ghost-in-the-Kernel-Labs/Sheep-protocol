@@ -21,3 +21,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: the files it opened, in order.
 - **Complaints**: what slowed or misled it.
 - **Suggestions**: what it would change.
+
+### 2026-11-27 · 0.2, the stack wired · Fable
+
+- **Task**: TODO 0.2.
+- **Opened**: `docs/HANDOFF.md`, `TODO.md`, `stacks/typescript/README.md`, `docs/SUPPLY-CHAIN.md`, `package.json`, Cyberline Language's `package.json` and J-002.
+- **Complaints**: an empty remote takes the first branch pushed as its default, and `scripts/save.sh` pushes the session branch before the first ship.
+- **Suggestions**: the stamping recipe could say so for an empty repository.
