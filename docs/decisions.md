@@ -65,3 +65,6 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | SH-010 | The forum is free to every party | in force | cost |
 | SH-011 | Sign-up is for forward offers of sheep goods and nothing else | in force | goods |
 | SH-012 | A listing is made of fixed choices and numbers only; no free text | in force | listings |
+| SH-013 | The forum is hosted on Cloudflare | in force | hosting |
+| SH-014 | The stack for Cloudflare: TypeScript, one Worker with static assets, D1 the one store, pages built on the server, no framework | in force | stack |
+| SH-015 | The modules: leaf, page, store, forum, web, project, cli | in force | modules |

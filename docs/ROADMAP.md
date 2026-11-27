@@ -52,6 +52,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 | F-03 | US wool is priced from the Australian Wool Exchange: USDA's weekly review gives 75 to 85 percent of the Australian price as the estimated value of clean domestic wool, and some weeks reports no confirmed domestic trade. | USDA AMS, National Wool Review, https://www.ams.usda.gov/mnreports/ams_2911.pdf (read 2026-11-27) | A wool producer has no domestic forward price to plan on; an offer with a price and a term is new information (SH-003). |
 | F-04 | Lambs are sold to packers by negotiation or by formula, where the lambs are committed and the price is set later; mandatory price reporting covers packers that slaughter 35,000 head or more a year. | USDA AMS, Live Lamb and Lamb Meat Reporting, https://www.ams.usda.gov/sites/default/files/media/LMRLiveLambandLambMeatReporting.pdf (read 2026-11-27) | The buyers are few and the price is often unknown at commitment; an offer states it first (SH-003). |
 | F-05 | In June 2026 posts on social media claimed that listings on Vinted, a second-hand marketplace, were coded advertisements for children: toys at prices in the thousands with an age, a height and a temperament in the description. French police opened an inquiry; Vinted, German police and a fact-checker reported no credible case, and Vinted removed listings it said were faked to feed the claim. | Vinted's statement of 2026-06-30, https://company.vinted.com/newsroom/child-safety-statement; Euronews, https://www.euronews.com/my-europe/2026/07/02/whats-behind-the-viral-claims-of-child-trafficking-on-vinted (read 2026-11-27) | Whether or not a child was ever sold, free text and a free price were the channel for the listings and for the fakes; a listing of fixed choices has neither a description to code nor one to fake (SH-012). |
+| F-06 | Cloudflare recommends a Worker with static assets for a new project; requests for static assets are free and unlimited, requests that run the Worker's code are billed by the Workers plan, and D1 can be read from that code. | Cloudflare's documentation, https://developers.cloudflare.com/workers/static-assets/billing-and-limitations and https://developers.cloudflare.com/workers/static-assets/migrate-from-pages/ (read 2026-11-27) | One Worker with static assets and D1, not Pages (SH-014); pages that only show are worth serving as files. |
 
 ## 4. What is deliberately not built
 
@@ -63,6 +64,8 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **No free text in a listing**: no description, no title, no note (SH-012).
 - **No goods but sheep goods** (SH-011).
 - **No fee and no paid plan** (SH-010).
+- **No front-end framework, and no script a reader must run** (SH-014).
+- **No call to Cloudflare from an agent's session** (SH-013).
 - **No real party's data in the repository**: fixtures are invented (P-15, C-033).
 
 ## 5. The meta-architecture
@@ -80,7 +83,7 @@ The core's table, copied from Ghost-Core when this project was stamped; add this
 | `docs/FINDINGS.md`, `docs/ESCALATIONS.md` | the registers | `test/test_registers.py` |
 | `docs/NAVIGATION-LOG.md` | the debriefs and the last review | `test/test_navigation.py` |
 | `docs/AGENT.md` | the environment contract and the metrics | `test/test_metrics.py` |
-| `docs/CONTRACT.md`, `docs/modules.json` | the kernel contract and the import graph | `test/test_contract.py`, `test/test_modules.py` |
+| `docs/CONTRACT.md`, `docs/modules.json` | the kernel contract and the import graph: `leaf`, `page`, `store`, `forum`, `web`, `project`, `cli` (SH-015) | `test/test_contract.py`, `test/test_modules.py` |
 | `docs/when/*.md`, `docs/paths/*.md` | what to do in a situation; a workpath's rows | `test/test_pointers.py` |
 | `docs/SUPPLY-CHAIN.md` | the baseline and where this repository stands | `test/test_supply_chain.py` |
 
@@ -96,12 +99,20 @@ The core's table, copied from Ghost-Core when this project was stamped; add this
 - 0.5 the founding decisions, Ghost's (agents cannot author Ghost's decisions; a builder that reports "waiting on Ghost" has done its job)
 - 0.6 Tune-up pass 0
 
+### How an agent follows this plan
+
+`TODO.md` is the chain: take its first open item, read the decisions it cites, write the test its check names and
+see it fail, build until it passes, land it (`CLAUDE.md`, Commands), move the item to `docs/DONE.md`. One item, one
+landing. An item's module is already approved (SH-015); a module or a dependency not named there is a proposal that
+stops and goes to Ghost. Where an item meets a question still open in `docs/HANDOFF.md`, it builds the smallest thing
+every answer shares and leaves the rest to the answer. Nothing in Phases 1 to 3 needs Cloudflare, a network or a
+real party's data.
+
 ### Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
 What the phase proves: the three things the product is made of can be written down, checked and shown, with invented
-fixtures, no server and no dependency at run time. Every item is the agent's draft of the plan, for Ghost to order
-or change; the questions in `docs/HANDOFF.md` change what an offer and a site must say, and the phase is built so
-that an answer to one changes a type in the leaf and its check, nothing else.
+fixtures, no server and no dependency at run time. The questions in `docs/HANDOFF.md` change what an offer and a site
+must say, and the phase is built so that an answer to one changes a type in the leaf and its check, nothing else.
 
 - 1.1 the buy-side offer's type and its check: who posts it, the good, the quantity, the price, the term; every field a fixed choice or a number (SH-012)
 - 1.2 the answer's type and its check: who answers, which offer, how much of it
@@ -110,18 +121,55 @@ that an answer to one changes a type in the leaf and its check, nothing else.
 - 1.5 one page built from the fixtures: the offers by good, the sites by state
 - 1.6 Tune-up pass 1
 
+### Phase 2: the store and the forum's rules, with no server
+
+What the phase proves: everything the forum does to an offer can be done and tested as plain functions over a store
+in memory: post, answer, sign, withdraw, and the public view. No rule knows its host (SH-014).
+
+- 2.1 the store's interface and a store in memory
+- 2.2 the first migration, and a check that its columns are the leaf's fields and that no listing has a column of free text
+- 2.3 post: a known entity posts an offer; an unknown party or a malformed offer is refused in words
+- 2.4 answer: a producer answers an open offer for some or all of its quantity
+- 2.5 sign: both parties sign an answer, an agreement is recorded, and the offer's open quantity falls
+- 2.6 withdraw and expiry: a buyer withdraws an offer, and an offer past its last day is closed
+- 2.7 the public view: every open offer whole, to anyone, in a fixed order (SH-007)
+- 2.8 Tune-up pass 2
+
+### Phase 3: the Worker, run with no call to Cloudflare
+
+What the phase proves: the forum answers a browser. The Worker is a function from a request to a response over the
+rules of Phase 2 and the pages of Phase 1, tested in the fast loop with the store in memory; nothing here deploys.
+
+- 3.1 reading: the offers, one offer, the sites, one site, each a page; any other path is not found
+- 3.2 the forms: an offer and an answer posted as fixed choices and numbers; a field the leaf does not name, or free text in any field, is refused
+- 3.3 the map: the grazing sites drawn over the states as one SVG, with no request to another host
+- 3.4 the headers: no script, no frame, no request to another host is allowed by any page
+- 3.5 `wrangler.jsonc` and its check: one Worker, static assets, one D1 binding, no account id and no token
+- 3.6 Tune-up pass 3
+
 ### Later phases, in outline
 
-Each stands as a paragraph until the phase before it is built (`docs/when/plan.md`); the order is the agent's
-proposal.
+Each stands as a paragraph until the phase before it is built (`docs/when/plan.md`); each names the question in
+`docs/HANDOFF.md` that opens it, and its items are numbered when that answer is in.
 
-**Known entities and sign-in.** How a party is shown to be who it says, and how it posts; waits on question 2. The
-first dependency at run time and the place it runs are decisions here.
+**Phase 4: known entities and sign-up.** A party signs up for forward offers of sheep goods (SH-011) and is shown to be
+who it says (SH-004) by the lightest check that does it (SH-009): question 2. In order: the party's record, typed once
+and never in a listing (question 12); the check itself; a session; posting and answering as that party. The check may
+need mail sent, the first service beyond the Worker and D1, and that is its own decision.
 
-**The map.** The grazing sites drawn on a map of the country, with their contacts; where the sites come from waits
-on question 4, and a map library is a dependency with its own decision.
+**Phase 5: the signature and the agreement.** Where the two sign: question 1. In order: each party's signature on an
+answer; the agreement as a document built only from the offer's and the answer's fields, one copy to each; the offer's
+open quantity falling; nothing after (SH-008). The words of the agreement's fixed text are counsel's, not an agent's.
 
-**The match.** A producer answers an offer, the two sign, and the agreement leaves the forum as their contract (SH-008); where they sign waits on question 1.
+**Phase 6: the map's sites, and the guards.** Where the sites come from: question 4. In order: a site listed by its
+operator, a known entity; its contact shown; a price held to a range per good (question 13); pictures barred or
+allowed (question 11); a way to report a listing and for Ghost to take one down with a recorded reason.
 
-**A pilot in one place.** Real buyers and real sites in one state, by Ghost's hand; nothing a party gave enters the
-repository.
+**Phase 7: the release on Cloudflare.** Opens when Ghost approves `wrangler` (question 14) and names the account
+(question 15). In order: `wrangler` pinned and reviewed (C-035); the store on D1, tested under `wrangler dev`; a test
+Worker and a production Worker, each with its own database; the release recipe, run by Ghost or at his word and never
+by a session on its own (SH-013); the address (question 16).
+
+**Phase 8: counsel, then a pilot in one place.** Before a real party signs up: counsel on what a forum of forward
+contracts owes in law, the terms of use, and what is kept about a party. Then real buyers and real sites in one state
+(question 6), by Ghost's hand; nothing a party gave enters the repository (P-15).

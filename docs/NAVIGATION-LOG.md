@@ -56,3 +56,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/HANDOFF.md`, `theGhost.md`, `docs/ROADMAP.md`, `TODO.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · the plan built out, the stack for Cloudflare · Fable
+
+- **Task**: the roadmap's Phases 1 to 8, SH-013 to SH-015.
+- **Opened**: `docs/when/plan.md`, `scripts/checks/todo.py`, `docs/modules.json`, `docs/ROADMAP.md`, `TODO.md`, Product-Market's `wrangler.jsonc` and decisions index.
+- **Complaints**: an item that waits must leave its phase for the waiting phase, which is only said in `scripts/checks/todo.py` and the head of `TODO.md`.
+- **Suggestions**: none

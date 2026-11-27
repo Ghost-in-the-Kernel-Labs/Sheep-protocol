@@ -11,3 +11,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-005 | Ghost's answer on what is public: open prices, the signature ends the forum's part, no friction | direction | `J-000-099.md` |
 | J-006 | Free, sheep goods only, and listings of fixed choices with no free text | direction | `J-000-099.md` |
 | J-007 | The word "futures" is avoided | direction | `J-000-099.md` |
+| J-008 | The plan built out for an agent to follow, and the stack chosen for Cloudflare | direction | `J-000-099.md` |
