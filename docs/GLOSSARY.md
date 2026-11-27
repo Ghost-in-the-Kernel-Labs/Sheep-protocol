@@ -62,3 +62,10 @@ removes is a decision in its own log.
 | **patch reviewer** | the agent that reads one dependency update's diff with Read, Grep and Glob and nothing else: read-only by construction (C-035) | security reviewer, approver (its SAFE approves nothing alone), auditor |
 | **reviewed version** | the last version of a package the project read in full, in `docs/REVIEWED-VERSIONS.md`; the next review's old side | last installed version (the diff is read from the reviewed one, not the installed one) |
 | **routine update** | a patch or minor of a package the project already has that passes every layer; taken without asking Ghost (C-035) | minor bump, auto-update |
+| **offtake agreement** | a promise to buy a producer's future output on stated terms: what, how much, at what price, for how long (SH-003) | forward contract (a market's word for one kind), deal |
+| **buy-side offer** | what a buyer posts on the forum: the goods it will buy and the terms, before any producer is named (SH-003) | bid (Product-Market's word, backed by escrow), order, listing |
+| **answer** | a producer's reply to a buy-side offer, from which the two form an offtake agreement (SH-003) | fill (Product-Market's word), response |
+| **known entity** | an identified business or person; the only kind of party the forum has (SH-004) | user, account (an account is how one signs in) |
+| **grazier** | a person or business that grazes livestock on land it does not own, for pay or for the forage (SH-005) | shepherd (a person with a flock, paid or not), rancher |
+| **grazing site** | a place on the map where a grazier can be paid to graze sheep, with who to contact (SH-005) | listing, location |
+

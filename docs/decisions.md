@@ -55,3 +55,7 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | C-049 | A landing is made from a session branch; `main` is never worked on; the commit and the ship are one step | in force | landing |
 | SH-001 | Sheep Protocol is stamped from Ghost-Core, on the typescript stack | in force | founding |
 | SH-002 | The founding dependencies are the stack's four, pinned exactly as Cyberline Language's; nothing at run time yet | in force | dependencies |
+| SH-003 | The product is a matching forum where known businesses post buy-side offers and producers answer them, to form offtake agreements | in force | product |
+| SH-004 | No cryptocurrency, and every party is a known entity | in force | parties |
+| SH-005 | A map of the places that pay for sheep grazing | in force | map |
+| SH-006 | Sheep Protocol is its own project, not a part of Product-Market | in force | founding |

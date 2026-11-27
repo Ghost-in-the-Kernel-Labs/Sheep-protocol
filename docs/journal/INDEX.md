@@ -6,3 +6,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | --- | --- | --- | --- |
 | J-001 | Sheep Protocol stamped from Ghost-Core | direction | `J-000-099.md` |
 | J-002 | The stack wired: Cyberline Language's four pins, overrides and lockfile, the gate green with no file of the starter changed (0.2) | feature | `J-000-099.md` |
+| J-003 | The founding decisions as Ghost said them, and this project's ghost (0.1) | direction | `J-000-099.md` |

@@ -74,12 +74,22 @@ evidence when the implementation no longer agrees with its foundations.
 
 ## This project's ghost
 
-<!-- STAMP: replace this section. Name the loss this project is built against, in a paragraph,
-and the mechanisms by which the kernel remembers it, as a list that cites the contract and the
-decisions. The parents' sections are the examples; each is the philosophy pointed at a different
-loss. -->
+The loss Sheep Protocol is built against is demand nobody can see. A restaurant that would buy lamb for
+three years, a mill that would buy wool, a solar site that would pay to have its grass grazed: each exists, and none
+is written down where a producer can read it. So the flock is never built, the business is never started, and the
+buyer imports what a neighbour would have raised. The demand was real and nothing recorded it.
 
-Every project built this way has a loss of its own, and this section names it. The parents:
+The mechanisms by which the kernel remembers it:
+
+- **A buy-side offer is posted before the supply exists** (SH-003): what a buyer will take, how much, at what price
+  and for how long, where a producer can read it and answer.
+- **Every offer has a name on it** (SH-004): a known entity stands behind each offer and each answer, so an offer
+  can be acted on, and no cryptocurrency stands in for a name.
+- **The paid grazing is on a map** (SH-005): where a grazier can be paid to graze sheep, and who to contact.
+- **The goods are named in the leaf** (`src/leaf/good.ts`), and the contract's invariants (TODO 0.4) will hold what
+  an offer must say.
+
+The parents, each the philosophy pointed at a different loss:
 
 - **Suite Builder**: a test suite written by a tool whose reasons for each test would be gone by
   the time the suite failed; so every generated test says where it came from, and the Suite IR
@@ -92,8 +102,6 @@ Every project built this way has a loss of its own, and this section names it. T
 - **Neon Rain**: the forgotten search, a loss that happens in weeks to the person who caused it:
   how many configurations were tried before this one looked good; so the trials file is
   append-only and its count deflates every reported number.
-
-A project whose section is still this list has not yet said what it is for.
 
 ## What it asks of a project's own code
 
