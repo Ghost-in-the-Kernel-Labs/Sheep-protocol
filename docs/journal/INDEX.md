@@ -10,3 +10,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-004 | The roadmap written and Phase 1 planned (0.3) | direction | `J-000-099.md` |
 | J-005 | Ghost's answer on what is public: open prices, the signature ends the forum's part, no friction | direction | `J-000-099.md` |
 | J-006 | Free, sheep goods only, and listings of fixed choices with no free text | direction | `J-000-099.md` |
+| J-007 | The word "futures" is avoided | direction | `J-000-099.md` |
