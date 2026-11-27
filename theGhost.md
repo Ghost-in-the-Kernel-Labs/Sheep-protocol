@@ -652,7 +652,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Decision:** A party signs up to post or answer offers for the future delivery of sheep goods, and for nothing else. The forum carries no other goods; the goods it carries are the list in the leaf (`src/leaf/good.ts`), and adding one is a decision.
 - **Why:** One type of goods is what lets every part of a listing be a fixed choice (SH-012), and it is the market the project was made for (SH-003, SH-005).
 - **Held by:** `src/leaf/good.ts` and its test; the contract's invariants once TODO 0.4 writes them.
-- **Source:** Ghost, 2026-11-27, in chat: "sign up is specifically for sheep futures"; "given that we are selling goods that of one type". The wording is the agent's, for Ghost to confirm; "forward offers" stands for his "futures" until he answers the question on that word in `docs/HANDOFF.md`.
+- **Source:** Ghost, 2026-11-27, in chat: "sign up is specifically for sheep futures"; "given that we are selling goods that of one type". The wording is the agent's, for Ghost to confirm; "forward offers" stands for his "futures": told the same day what a futures contract is in US law, he answered "ok lets avoid futures then", and the project does not use the word for what it carries.
 - **Status:** in force
 - **See also:** SH-003, SH-012
 - **subject:** goods

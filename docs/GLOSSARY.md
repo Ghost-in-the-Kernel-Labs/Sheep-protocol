@@ -68,4 +68,4 @@ removes is a decision in its own log.
 | **known entity** | an identified business or person; the only kind of party the forum has (SH-004) | user, account (an account is how one signs in) |
 | **grazier** | a person or business that grazes livestock on land it does not own, for pay or for the forage (SH-005) | shepherd (a person with a flock, paid or not), rancher |
 | **grazing site** | a place on the map where a grazier can be paid to graze sheep, with who to contact (SH-005) | listing, location |
-
+| **forward offer** | a buy-side offer seen as what it is in law: a named buyer's offer to take real goods from a named producer at a later date, which becomes a forward contract between the two when signed (SH-008, SH-011) | futures, a futures contract (a standardised contract traded on a regulated exchange; Ghost, 2026-11-27: "lets avoid futures") |

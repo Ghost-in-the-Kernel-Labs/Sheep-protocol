@@ -35,7 +35,7 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 8. Answered: free to every party (SH-010).
 9. **The licence, and whether the repository is public.**
 
-10. **The word "futures".** You said "sheep futures". In US law a futures contract is a standardised contract traded on a regulated exchange; an agreement between two named parties to deliver real goods later is a forward contract, which is what SH-003 and SH-008 describe. The decisions say "forward offers" until you choose the word; counsel's question, not the agent's.
+10. Answered: the project avoids the word "futures"; what it carries are forward offers (SH-011, `docs/GLOSSARY.md`). Whether a forward contract formed here needs anything of the forum in law stays a question for counsel before launch.
 11. **Pictures.** SH-012 bars free text. Open: whether a listing may carry a picture at all (a picture can say what text cannot).
 12. **A party's name and a site's contact are text by nature.** Open: whether they are typed once at sign-up and checked (question 2), and never typed into a listing.
 13. **A price outside any plausible range.** The claimed listings of F-05 were marked by absurd prices. Open: whether an offer's price is held to a range per good and unit, set in the leaf.
