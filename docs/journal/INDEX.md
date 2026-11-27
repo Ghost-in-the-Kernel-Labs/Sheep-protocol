@@ -9,3 +9,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-003 | The founding decisions as Ghost said them, and this project's ghost (0.1) | direction | `J-000-099.md` |
 | J-004 | The roadmap written and Phase 1 planned (0.3) | direction | `J-000-099.md` |
 | J-005 | Ghost's answer on what is public: open prices, the signature ends the forum's part, no friction | direction | `J-000-099.md` |
+| J-006 | Free, sheep goods only, and listings of fixed choices with no free text | direction | `J-000-099.md` |

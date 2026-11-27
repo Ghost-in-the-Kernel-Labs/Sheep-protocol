@@ -19,7 +19,7 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 ## For Ghost: waiting on you
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
-2. Confirm the wording of SH-003 to SH-009 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005).
+2. Confirm the wording of SH-003 to SH-012 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006).
 3. Answer the questions below (TODO 0.5); each becomes a decision of yours. TODO 0.4 writes the contract's first invariants from SH-003 to SH-005 as they stand, and an answer adds to them.
 4. Order or change Phase 1 (`docs/ROADMAP.md` §6, `TODO.md`): it is the agent's draft (J-004).
 
@@ -29,11 +29,16 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 2. **How is a party shown to be a known entity, with the least friction?** SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
 3. Answered: an offer is public whole, its price included (SH-007).
 4. **Where do the map's grazing sites come from?** A site's owner or operator lists it; or the project gathers public notices; or both. And what a site's entry must say.
-5. **Which goods after lamb and wool?** Goats and their goods, and the power you named ("even powergrids"), are not in the leaf.
+5. **Which sheep goods?** SH-011 keeps the forum to sheep goods; the leaf holds lamb and wool. Open: live sheep (feeder lambs, breeding ewes), mutton, pelts, and whether goats' goods count.
 6. **One state first, or the country?** The map and the first offers are easier to fill in one place.
 7. **Does the site argue for anything?** You spoke of minor advocacy for solar and for grazing; whether it is part of this product, and whether it sits apart from the offers and the map.
-8. **What does it cost a party?** Free, a flat fee, or a fee on a match. SH-009's "no friction" leans to free; you have not said so.
+8. Answered: free to every party (SH-010).
 9. **The licence, and whether the repository is public.**
+
+10. **The word "futures".** You said "sheep futures". In US law a futures contract is a standardised contract traded on a regulated exchange; an agreement between two named parties to deliver real goods later is a forward contract, which is what SH-003 and SH-008 describe. The decisions say "forward offers" until you choose the word; counsel's question, not the agent's.
+11. **Pictures.** SH-012 bars free text. Open: whether a listing may carry a picture at all (a picture can say what text cannot).
+12. **A party's name and a site's contact are text by nature.** Open: whether they are typed once at sign-up and checked (question 2), and never typed into a listing.
+13. **A price outside any plausible range.** The claimed listings of F-05 were marked by absurd prices. Open: whether an offer's price is held to a range per good and unit, set in the leaf.
 
 ## Overrides to remove once past the cooldown
 

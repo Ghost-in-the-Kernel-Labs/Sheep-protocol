@@ -638,3 +638,30 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** SH-004, SH-007, SH-008
 - **subject:** friction
+
+### SH-010: The forum is free to every party
+- **Decision:** Reading the offers and the map, signing up, posting an offer, answering one and signing cost a party nothing. There is no fee on a match and no paid tier.
+- **Why:** A fee is a step between a buyer and a producer (SH-009), and a paid view is a price only some can see (SH-007).
+- **Held by:** `docs/ROADMAP.md` §4; no module takes a payment.
+- **Source:** Ghost, 2026-11-27, in chat, asked whether it is free: "Yes, it would be free."
+- **Status:** in force
+- **See also:** SH-007, SH-009
+- **subject:** cost
+
+### SH-011: Sign-up is for forward offers of sheep goods and nothing else
+- **Decision:** A party signs up to post or answer offers for the future delivery of sheep goods, and for nothing else. The forum carries no other goods; the goods it carries are the list in the leaf (`src/leaf/good.ts`), and adding one is a decision.
+- **Why:** One type of goods is what lets every part of a listing be a fixed choice (SH-012), and it is the market the project was made for (SH-003, SH-005).
+- **Held by:** `src/leaf/good.ts` and its test; the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "sign up is specifically for sheep futures"; "given that we are selling goods that of one type". The wording is the agent's, for Ghost to confirm; "forward offers" stands for his "futures" until he answers the question on that word in `docs/HANDOFF.md`.
+- **Status:** in force
+- **See also:** SH-003, SH-012
+- **subject:** goods
+
+### SH-012: A listing is made of fixed choices and numbers only; no free text
+- **Decision:** Every field of a buy-side offer and of an answer is a choice from a list the forum fixes or a number: the good, its grade, the unit, the quantity, the price, the term, the place. No field takes free text, so a listing can say nothing the forum's lists do not hold. How a listing is shown is the forum's, built from those fields, and never the party's own wording.
+- **Why:** A listing that takes free text can be made to say anything, and to offer anything, under a harmless heading. With goods of one type every field can be a choice or a number, and what cannot be typed cannot be listed.
+- **Held by:** the leaf's types (TODO 1.1 to 1.3: no field of type text); the contract's invariants once TODO 0.4 writes them; `docs/ROADMAP.md` F-05.
+- **Source:** Ghost, 2026-11-27, in chat: "we are going to need to add in strict controls over how a listing is portrayed. There was a recent incident on vinted where apparently children were being sold... given that we are selling goods that of one type, we can probably counter by locking down specific options and allowing no text." The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-004, SH-009, SH-011
+- **subject:** listings

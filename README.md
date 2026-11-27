@@ -1,6 +1,6 @@
 # Sheep Protocol
 
-A matching forum where known businesses (restaurants, textile mills, packers) post buy-side offers for lamb, wool and other farm goods, and producers answer them to form offtake agreements, with a public map of solar sites that pay for sheep grazing. No cryptocurrency; every party is an identified entity.
+A matching forum where known businesses (restaurants, textile mills, packers) post buy-side offers for lamb, wool and other sheep goods, and producers answer them to form offtake agreements, with a public map of solar sites that pay for sheep grazing. No cryptocurrency; every party is an identified entity.
 
 ## Status
 

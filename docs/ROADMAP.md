@@ -8,11 +8,11 @@ finished.
 
 ## 1. The product in three sentences
 
-Sheep Protocol is a matching forum: a known business posts a buy-side offer for lamb, wool or another farm good
+Sheep Protocol is a matching forum: a known business posts a buy-side offer for lamb, wool or another sheep good
 (what, how much, at what price, for how long), and a producer answers it, so the two form an offtake agreement
 (SH-003). Beside the offers is a public map of the places that pay a grazier to graze sheep, solar sites first, each
 with who to contact (SH-005). There is no cryptocurrency, and every party is a known entity (SH-004). Every offer is public whole, its price
-included (SH-007); once the two sign, the agreement is their own contract and leaves the forum (SH-008).
+included (SH-007), and is made of fixed choices and numbers with no free text (SH-012); once the two sign, the agreement is their own contract and leaves the forum (SH-008). It is free to every party (SH-010).
 
 **The thesis to hold:** demand written down before the supply exists lets a person start the business that meets
 it. **The thesis to refuse:** that a market needs strangers, escrow and a token to make an offer worth acting on; here
@@ -51,6 +51,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 | F-02 | The American Solar Grazing Association gives its corporate members a solar grazing map, a list of certified graziers, and the ability to post their sites and requests for proposals. | its membership flyer, https://solargrazing.org/wp-content/uploads/2026/03/ASGA-Corporaet-Membership-Flyer-Spring-26.pdf (read 2026-11-27) | A map exists behind a membership; what this one adds is a question for Ghost (`docs/HANDOFF.md`, questions 4 and 8). |
 | F-03 | US wool is priced from the Australian Wool Exchange: USDA's weekly review gives 75 to 85 percent of the Australian price as the estimated value of clean domestic wool, and some weeks reports no confirmed domestic trade. | USDA AMS, National Wool Review, https://www.ams.usda.gov/mnreports/ams_2911.pdf (read 2026-11-27) | A wool producer has no domestic forward price to plan on; an offer with a price and a term is new information (SH-003). |
 | F-04 | Lambs are sold to packers by negotiation or by formula, where the lambs are committed and the price is set later; mandatory price reporting covers packers that slaughter 35,000 head or more a year. | USDA AMS, Live Lamb and Lamb Meat Reporting, https://www.ams.usda.gov/sites/default/files/media/LMRLiveLambandLambMeatReporting.pdf (read 2026-11-27) | The buyers are few and the price is often unknown at commitment; an offer states it first (SH-003). |
+| F-05 | In June 2026 posts on social media claimed that listings on Vinted, a second-hand marketplace, were coded advertisements for children: toys at prices in the thousands with an age, a height and a temperament in the description. French police opened an inquiry; Vinted, German police and a fact-checker reported no credible case, and Vinted removed listings it said were faked to feed the claim. | Vinted's statement of 2026-06-30, https://company.vinted.com/newsroom/child-safety-statement; Euronews, https://www.euronews.com/my-europe/2026/07/02/whats-behind-the-viral-claims-of-child-trafficking-on-vinted (read 2026-11-27) | Whether or not a child was ever sold, free text and a free price were the channel for the listings and for the fakes; a listing of fixed choices has neither a description to code nor one to fake (SH-012). |
 
 ## 4. What is deliberately not built
 
@@ -59,6 +60,9 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **None of Product-Market's code, escrow or assets** (SH-006).
 - **No offer, or part of one, shown only to some**: no members' prices, no paid view (SH-007).
 - **Nothing after the signature**: the forum holds no money, carries out no agreement and judges none (SH-008).
+- **No free text in a listing**: no description, no title, no note (SH-012).
+- **No goods but sheep goods** (SH-011).
+- **No fee and no paid tier** (SH-010).
 - **No real party's data in the repository**: fixtures are invented (P-15, C-033).
 
 ## 5. The meta-architecture
@@ -99,7 +103,7 @@ fixtures, no server and no dependency at run time. Every item is the agent's dra
 or change; the questions in `docs/HANDOFF.md` change what an offer and a site must say, and the phase is built so
 that an answer to one changes a type in the leaf and its check, nothing else.
 
-- 1.1 the buy-side offer's type and its check: who posts it, the good, the quantity, the price, the term
+- 1.1 the buy-side offer's type and its check: who posts it, the good, the quantity, the price, the term; every field a fixed choice or a number (SH-012)
 - 1.2 the answer's type and its check: who answers, which offer, how much of it
 - 1.3 the grazing site's type and its check: its name, its state and place, its acres, who to contact
 - 1.4 invented fixtures of each, good and broken, and a reader that refuses the broken ones in words
