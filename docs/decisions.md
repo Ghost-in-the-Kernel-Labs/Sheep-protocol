@@ -59,3 +59,6 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | SH-004 | No cryptocurrency, and every party is a known entity | in force | parties |
 | SH-005 | A map of the places that pay for sheep grazing | in force | map |
 | SH-006 | Sheep Protocol is its own project, not a part of Product-Market | in force | founding |
+| SH-007 | A buy-side offer is public whole, its price included, to anyone | in force | offers |
+| SH-008 | The forum's part ends when an offer is signed; the agreement is the two parties' own contract | in force | agreement |
+| SH-009 | No friction from the forum's side: the simplest way to post an offer and to find one | in force | friction |

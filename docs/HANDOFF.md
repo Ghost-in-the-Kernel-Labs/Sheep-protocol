@@ -19,20 +19,20 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 ## For Ghost: waiting on you
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
-2. Confirm the wording of SH-003 to SH-006 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003).
+2. Confirm the wording of SH-003 to SH-009 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005).
 3. Answer the questions below (TODO 0.5); each becomes a decision of yours. TODO 0.4 writes the contract's first invariants from SH-003 to SH-005 as they stand, and an answer adds to them.
 4. Order or change Phase 1 (`docs/ROADMAP.md` §6, `TODO.md`): it is the agent's draft (J-004).
 
 ## Questions for Ghost (TODO 0.5)
 
-1. **What makes a buy-side offer binding?** The forum only introduces the two parties, who sign their own agreement elsewhere; or the forum holds a signed commitment from the buyer; or something between.
-2. **How is a party shown to be a known entity?** A business email at its own domain, a registration number, a person vouching, or a check by hand.
-3. **What of an offer is public?** The whole offer with the buyer's name; or the name and goods with the price shown only to a producer who answers; or totals only.
+1. **Where is an offer signed?** SH-008 says the two parties sign and the agreement leaves the forum as their own contract. Open: whether they sign on the forum, which then hands each a copy, or the forum only introduces them and they sign elsewhere.
+2. **How is a party shown to be a known entity, with the least friction?** SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
+3. Answered: an offer is public whole, its price included (SH-007).
 4. **Where do the map's grazing sites come from?** A site's owner or operator lists it; or the project gathers public notices; or both. And what a site's entry must say.
 5. **Which goods after lamb and wool?** Goats and their goods, and the power you named ("even powergrids"), are not in the leaf.
 6. **One state first, or the country?** The map and the first offers are easier to fill in one place.
 7. **Does the site argue for anything?** You spoke of minor advocacy for solar and for grazing; whether it is part of this product, and whether it sits apart from the offers and the map.
-8. **What does it cost a party?** Free, a flat fee, or a fee on a match.
+8. **What does it cost a party?** Free, a flat fee, or a fee on a match. SH-009's "no friction" leans to free; you have not said so.
 9. **The licence, and whether the repository is public.**
 
 ## Overrides to remove once past the cooldown

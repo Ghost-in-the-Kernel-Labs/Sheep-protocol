@@ -11,7 +11,8 @@ finished.
 Sheep Protocol is a matching forum: a known business posts a buy-side offer for lamb, wool or another farm good
 (what, how much, at what price, for how long), and a producer answers it, so the two form an offtake agreement
 (SH-003). Beside the offers is a public map of the places that pay a grazier to graze sheep, solar sites first, each
-with who to contact (SH-005). There is no cryptocurrency, and every party is a known entity (SH-004).
+with who to contact (SH-005). There is no cryptocurrency, and every party is a known entity (SH-004). Every offer is public whole, its price
+included (SH-007); once the two sign, the agreement is their own contract and leaves the forum (SH-008).
 
 **The thesis to hold:** demand written down before the supply exists lets a person start the business that meets
 it. **The thesis to refuse:** that a market needs strangers, escrow and a token to make an offer worth acting on; here
@@ -56,6 +57,8 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **No cryptocurrency, no token, no escrow in one** (SH-004).
 - **No anonymous party**: an offer or an answer without a known entity behind it does not exist (SH-004).
 - **None of Product-Market's code, escrow or assets** (SH-006).
+- **No offer, or part of one, shown only to some**: no members' prices, no paid view (SH-007).
+- **Nothing after the signature**: the forum holds no money, carries out no agreement and judges none (SH-008).
 - **No real party's data in the repository**: fixtures are invented (P-15, C-033).
 
 ## 5. The meta-architecture
@@ -114,7 +117,7 @@ first dependency at run time and the place it runs are decisions here.
 **The map.** The grazing sites drawn on a map of the country, with their contacts; where the sites come from waits
 on question 4, and a map library is a dependency with its own decision.
 
-**The match.** A producer answers an offer and the two parties are introduced; what binds them waits on question 1.
+**The match.** A producer answers an offer, the two sign, and the agreement leaves the forum as their contract (SH-008); where they sign waits on question 1.
 
 **A pilot in one place.** Real buyers and real sites in one state, by Ghost's hand; nothing a party gave enters the
 repository.

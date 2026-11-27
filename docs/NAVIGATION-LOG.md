@@ -42,3 +42,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/HANDOFF.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · Ghost's answer on public offers, written as decisions · Fable
+
+- **Task**: SH-007 to SH-009 from Ghost's words.
+- **Opened**: `docs/HANDOFF.md`, `theGhost.md`, `docs/ROADMAP.md`.
+- **Complaints**: none
+- **Suggestions**: none
