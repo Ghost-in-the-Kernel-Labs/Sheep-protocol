@@ -34,9 +34,9 @@ Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity,
 
 Check: `src/leaf/` holds the answer's type (who answers, which offer, how much of it) and its check; a test refuses an answer for more than the offer's quantity and one that names no offer.
 
-### 1.3 The grazing site's type and its check
+### 1.3 The site's type and its check
 
-Check: `src/leaf/` holds the grazing site's type (its name, its state and place, its acres, who to contact) and its check; a test refuses a site with no contact and one outside the country's states.
+Check: `src/leaf/` holds the site's type (its name, its state and place, its acres, its source as one of the leaf's list of sources, and its kind: a grazing site listed by its operator, or a solar site from a public record) and its check; tests refuse a grazing site with no contact, a solar site from a public record that claims to pay for grazing, a source not in the list, and a site outside the country's states (SH-017).
 
 ### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
 
@@ -96,11 +96,11 @@ Check: the pages for posting an offer and for answering one are forms whose ever
 
 ### 3.3 The map
 
-Check: the map page is one SVG built by `src/page`: the states' outlines and a mark for each grazing site at its place, each mark a link to the site's page; the outlines come from a file in the repository whose source and licence are a row of `docs/FINDINGS.md` or of §3 before the file lands (public-domain data only); a golden holds the SVG for the fixture sites; the page asks no other host for anything.
+Check: Leaflet is a dependency pinned to an exact version, brought in by `docs/DEPENDENCY-REVIEW.md` with its row in `docs/REVIEWED-VERSIONS.md` (SH-016, C-035); its files are served from the forum's own static assets, copied from the lockfile's package by a command and never fetched from another host; the map page draws the states' outlines and a mark for each site, grazing sites and solar sites from a public record drawn apart, each mark a link to the site's page; the outlines come from a file in the repository whose source and licence are a row of §3 before the file lands (public-domain data only); the same sites are on the page as a plain list by state that needs no script; a golden holds the page's HTML and the data the script reads for the fixture sites; a test fails if the page names an address on another host.
 
 ### 3.4 The headers
 
-Check: every response carries a Content-Security-Policy that allows no script, no frame and no request to another host, and the headers that forbid sniffing and framing; a test reads them on every route of 3.1 to 3.3, and a test fails if any page `src/page` builds contains a script element or an address on another host.
+Check: every response carries a Content-Security-Policy that allows no frame and no request to another host; it allows no script at all on every page but the map, and on the map page only scripts from the forum's own address, none inline; the headers that forbid sniffing and framing are on every response; a test reads them on every route of 3.1 to 3.3, and a test fails if any page but the map contains a script element or any page names an address on another host.
 
 ### 3.5 The Worker's configuration and its check
 

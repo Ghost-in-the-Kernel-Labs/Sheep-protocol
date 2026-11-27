@@ -692,3 +692,21 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** SH-014, C-012
 - **subject:** modules
+
+### SH-016: The map is drawn by a map library, Leaflet, served from the forum's own address
+- **Decision:** The map page uses a map library, so a reader can pan, zoom and select a site. The library is Leaflet, pinned to an exact version and brought in by `docs/DEPENDENCY-REVIEW.md`; its files are served from the forum's own address, never from another host. It is the one script the forum serves, on the map page only. The sites are also a plain list by state that needs no script, so SH-014 holds: nothing must be run to read or to post. At first the map's ground is the states' outlines from the forum's own data, with no map tiles from another host; a tile background is a question for Ghost.
+- **Why:** Ghost asked for a map library. Leaflet has no dependency of its own, a permissive licence (BSD-2-Clause), and draws markers and outlines without any tile service (F-08), so the page can still ask no other host for anything. Its stable version dates from 2023, far past the cooldown.
+- **Held by:** `package.json` and `docs/REVIEWED-VERSIONS.md` once item 3.3 brings it in; item 3.4's headers (a script from the forum's own address only, and only on the map page); `docs/modules.json` (`web` alone may serve it).
+- **Source:** Ghost, 2026-11-27, in chat: "Lets include a map library". His word approves a map library (rule 1); Leaflet, its version and the outlines-first ground are the agent's choice, for Ghost to confirm. It adds the one dependency SH-014 did not plan.
+- **Status:** in force
+- **See also:** SH-005, SH-014, SH-017, C-034, C-035
+- **subject:** map library
+
+### SH-017: The map is filled from more than one source, and every site says which
+- **Decision:** The map's sites come from several sources, and each site carries its source as a fixed choice from a list in the leaf. Two kinds of site are kept apart and drawn apart: a grazing site, which its operator has listed as paying for grazing and which carries who to contact (SH-005); and a solar site from a public record, which is only known to exist and is marked as not yet known to pay. A public source is added to the list by a decision that names its licence; the first is the United States Large-Scale Solar Photovoltaic Database (F-07). A source's data is loaded into the store by a command; it does not enter the repository, which keeps an invented fixture in the source's shape (P-15, C-033).
+- **Why:** One source is thin: operators who list themselves are few at the start, and the public record shows where the solar sites are without saying which pay. Together a grazier sees both the confirmed work and where to ask. Kept apart, the map never says a site pays when nobody has said so (SH-005).
+- **Held by:** the leaf's list of sources and the site's type (TODO 1.3); the contract's invariants once TODO 0.4 writes them; `docs/ROADMAP.md` §6, Phase 6.
+- **Source:** Ghost, 2026-11-27, in chat: "we will want to populate it with multiple sources." That each site names its source, the two kinds kept apart, and the first public source are the agent's reading, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-005, SH-012, SH-016
+- **subject:** map sources

@@ -63,3 +63,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/when/plan.md`, `scripts/checks/todo.py`, `docs/modules.json`, `docs/ROADMAP.md`, `TODO.md`, Product-Market's `wrangler.jsonc` and decisions index.
 - **Complaints**: an item that waits must leave its phase for the waiting phase, which is only said in `scripts/checks/todo.py` and the head of `TODO.md`.
 - **Suggestions**: none
+
+### 2026-11-27 · a map library and several sources · Fable
+
+- **Task**: SH-016, SH-017 and the items they change.
+- **Opened**: `docs/ROADMAP.md`, `TODO.md`, `theGhost.md`, `docs/HANDOFF.md`, `docs/GLOSSARY.md`.
+- **Complaints**: none
+- **Suggestions**: none

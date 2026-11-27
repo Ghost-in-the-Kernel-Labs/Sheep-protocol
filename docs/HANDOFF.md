@@ -19,7 +19,7 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 ## For Ghost: waiting on you
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
-2. Confirm the wording of SH-003 to SH-015 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006, J-008).
+2. Confirm the wording of SH-003 to SH-017 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006, J-008, J-009).
 3. Answer the questions below (TODO 0.5); each becomes a decision of yours. TODO 0.4 writes the contract's first invariants from SH-003 to SH-005 as they stand, and an answer adds to them.
 4. Order or change the plan (`docs/ROADMAP.md` §6, `TODO.md`): Phases 1 to 3 are itemised and need no answer of yours to build; Phases 4 to 8 are outlines, each opened by a question below (J-004, J-008).
 
@@ -28,7 +28,7 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 1. **Where is an offer signed?** SH-008 says the two parties sign and the agreement leaves the forum as their own contract. Open: whether they sign on the forum, which then hands each a copy, or the forum only introduces them and they sign elsewhere.
 2. **How is a party shown to be a known entity, with the least friction?** SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
 3. Answered: an offer is public whole, its price included (SH-007).
-4. **Where do the map's grazing sites come from?** A site's owner or operator lists it; or the project gathers public notices; or both. And what a site's entry must say.
+4. Answered in part: from more than one source, each site naming its own (SH-017). What is left is question 18.
 5. **Which sheep goods?** SH-011 keeps the forum to sheep goods; the leaf holds lamb and wool. Open: live sheep (feeder lambs, breeding ewes), mutton, pelts, and whether goats' goods count.
 6. **One state first, or the country?** The map and the first offers are easier to fill in one place.
 7. **Does the site argue for anything?** You spoke of minor advocacy for solar and for grazing; whether it is part of this product, and whether it sits apart from the offers and the map.
@@ -43,6 +43,10 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 14. **`wrangler`.** Phase 7 needs Cloudflare's tool as a development dependency. Proposed: the version Product-Market pinned and reviewed, 4.151.1, brought in by `docs/DEPENDENCY-REVIEW.md`. Your approval opens it (rule 1).
 15. **Which Cloudflare account.** The one Product-Market uses, behind its narrow token and name guard (its PM-004), or another.
 16. **The address.** The domain the forum is served at.
+
+17. **A tile background.** SH-016 starts the map on the states' outlines alone. Open: whether streets and terrain are drawn under the sites, which needs map tiles from a service (OpenStreetMap's own servers have a usage policy; a hosted or self-hosted set costs money or storage) and a request to that host on the map page.
+18. **Which sources, beyond operators' own listings and the federal solar database (F-07).** Each needs its licence read. The American Solar Grazing Association's map is for its members and is not ours to copy (F-02).
+19. **What a solar site from a public record shows.** It has no contact of ours and its owner did not ask to be listed. Open: its name, place and size only; or its operator's name where a public record gives one.
 
 ## For the next agent
 
