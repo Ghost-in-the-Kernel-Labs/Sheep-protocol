@@ -69,3 +69,5 @@ removes is a decision in its own log.
 | **grazier** | a person or business that grazes livestock on land it does not own, for pay or for the forage (SH-005) | shepherd (a person with a flock, paid or not), rancher |
 | **grazing site** | a place on the map where a grazier can be paid to graze sheep, with who to contact (SH-005) | listing, location |
 | **forward offer** | a buy-side offer seen as what it is in law: a named buyer's offer to take real goods from a named producer at a later date, which becomes a forward contract between the two when signed (SH-008, SH-011) | futures, a futures contract (a standardised contract traded on a regulated exchange; Ghost, 2026-11-27: "lets avoid futures") |
+| **solar site** | a solar facility on the map from a public record: known to exist, not known to pay for grazing; never called a grazing site (SH-017) | grazing site (that one's operator listed it), candidate, lead |
+| **source** | where a site on the map came from: its operator's own listing or a named public record, one of a fixed list in the leaf (SH-017) | feed, provider, dataset (the source is the dataset and its licence) |

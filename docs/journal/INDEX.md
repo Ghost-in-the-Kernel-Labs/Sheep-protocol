@@ -12,3 +12,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-006 | Free, sheep goods only, and listings of fixed choices with no free text | direction | `J-000-099.md` |
 | J-007 | The word "futures" is avoided | direction | `J-000-099.md` |
 | J-008 | The plan built out for an agent to follow, and the stack chosen for Cloudflare | direction | `J-000-099.md` |
+| J-009 | A map library, and a map filled from several sources | direction | `J-000-099.md` |
