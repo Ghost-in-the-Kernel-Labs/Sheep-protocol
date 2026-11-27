@@ -49,3 +49,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/HANDOFF.md`, `theGhost.md`, `docs/ROADMAP.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · free, sheep goods only, no free text, written as decisions · Fable
+
+- **Task**: SH-010 to SH-012 from Ghost's words.
+- **Opened**: `docs/HANDOFF.md`, `theGhost.md`, `docs/ROADMAP.md`, `TODO.md`.
+- **Complaints**: none
+- **Suggestions**: none

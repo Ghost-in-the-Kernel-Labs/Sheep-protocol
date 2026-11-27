@@ -1,6 +1,6 @@
 # Sheep Protocol: for an agent working in this repository
 
-A matching forum where known businesses (restaurants, textile mills, packers) post buy-side offers for lamb, wool and other farm goods, and producers answer them to form offtake agreements, with a public map of solar sites that pay for sheep grazing. No cryptocurrency; every party is an identified entity. Stamped from Ghost-Core 5628169; the checks are Python 3 standard library and run with nothing installed.
+A matching forum where known businesses (restaurants, textile mills, packers) post buy-side offers for lamb, wool and other sheep goods, and producers answer them to form offtake agreements, with a public map of solar sites that pay for sheep grazing. No cryptocurrency; every party is an identified entity. Stamped from Ghost-Core 5628169; the checks are Python 3 standard library and run with nothing installed.
 
 ## Where to start: find the task's row
 

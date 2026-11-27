@@ -32,7 +32,7 @@ Check: `docs/when/tune-up.md` followed in full; the metrics table written; the n
 
 ### 1.1 The buy-side offer's type and its check
 
-Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity, the price, the term) and a function that says in words what is wrong with a malformed one; `test/unit/` has a test for each field's refusal, red before the function and green after; the contract's invariant for an offer is cited in the code.
+Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity, the price, the term) and a function that says in words what is wrong with a malformed one; every field of the offer is a fixed choice or a number, and a test refuses an offer that carries a field of free text (SH-012); `test/unit/` has a test for each field's refusal, red before the function and green after; the contract's invariant for an offer is cited in the code.
 
 ### 1.2 The answer's type and its check
 

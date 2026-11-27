@@ -62,3 +62,6 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | SH-007 | A buy-side offer is public whole, its price included, to anyone | in force | offers |
 | SH-008 | The forum's part ends when an offer is signed; the agreement is the two parties' own contract | in force | agreement |
 | SH-009 | No friction from the forum's side: the simplest way to post an offer and to find one | in force | friction |
+| SH-010 | The forum is free to every party | in force | cost |
+| SH-011 | Sign-up is for forward offers of sheep goods and nothing else | in force | goods |
+| SH-012 | A listing is made of fixed choices and numbers only; no free text | in force | listings |
