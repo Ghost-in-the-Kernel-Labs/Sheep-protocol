@@ -6,13 +6,16 @@ shrinks to a ten-line header and the decisions it produced live in `theGhost.md`
 plan as a chain: the open items, in order, with the checks copied; `docs/DONE.md` is what is
 finished.
 
-<!-- STAMP: a project stamped from this template replaces everything below the principles with its
-own plan, and keeps the shape: principles P-nn, settled facts F-nn with sources, what is deliberately
-not built, the meta-architecture table, then phases. -->
-
 ## 1. The product in three sentences
 
-STAMP: Sheep Protocol, in three sentences, with the thesis to hold and the thesis to refuse.
+Sheep Protocol is a matching forum: a known business posts a buy-side offer for lamb, wool or another farm good
+(what, how much, at what price, for how long), and a producer answers it, so the two form an offtake agreement
+(SH-003). Beside the offers is a public map of the places that pay a grazier to graze sheep, solar sites first, each
+with who to contact (SH-005). There is no cryptocurrency, and every party is a known entity (SH-004).
+
+**The thesis to hold:** demand written down before the supply exists lets a person start the business that meets
+it. **The thesis to refuse:** that a market needs strangers, escrow and a token to make an offer worth acting on; here
+a name does that work.
 
 ## 2. Principles
 
@@ -36,14 +39,24 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **P-12 Cloud-primary.** Nothing requires the maintainer's own machine (AGT-01).
 - **P-13 CI minutes are spent by hand** (C-032).
 - **P-14 Core checks run with nothing installed.** Python 3 standard library, `-I` (C-022).
+- **P-15 Nothing a party gave is in the repository.** A real offer, a real answer and a real site's contact are a party's own; the repository holds invented fixtures only (C-033).
 
 
 ## 3. Settled facts
 
 | Id | Fact | Source | Implication |
 | --- | --- | --- | --- |
+| F-01 | The 2024 census of solar grazing, by NREL and the American Solar Grazing Association, counted about 113,050 sheep on 129,000 acres across more than 500 solar sites. | as reported at https://gcn.com/?p=19955 (read 2026-11-27) | Paid grazing exists at scale; the map has sites to show (SH-005). |
+| F-02 | The American Solar Grazing Association gives its corporate members a solar grazing map, a list of certified graziers, and the ability to post their sites and requests for proposals. | its membership flyer, https://solargrazing.org/wp-content/uploads/2026/03/ASGA-Corporaet-Membership-Flyer-Spring-26.pdf (read 2026-11-27) | A map exists behind a membership; what this one adds is a question for Ghost (`docs/HANDOFF.md`, questions 4 and 8). |
+| F-03 | US wool is priced from the Australian Wool Exchange: USDA's weekly review gives 75 to 85 percent of the Australian price as the estimated value of clean domestic wool, and some weeks reports no confirmed domestic trade. | USDA AMS, National Wool Review, https://www.ams.usda.gov/mnreports/ams_2911.pdf (read 2026-11-27) | A wool producer has no domestic forward price to plan on; an offer with a price and a term is new information (SH-003). |
+| F-04 | Lambs are sold to packers by negotiation or by formula, where the lambs are committed and the price is set later; mandatory price reporting covers packers that slaughter 35,000 head or more a year. | USDA AMS, Live Lamb and Lamb Meat Reporting, https://www.ams.usda.gov/sites/default/files/media/LMRLiveLambandLambMeatReporting.pdf (read 2026-11-27) | The buyers are few and the price is often unknown at commitment; an offer states it first (SH-003). |
 
 ## 4. What is deliberately not built
+
+- **No cryptocurrency, no token, no escrow in one** (SH-004).
+- **No anonymous party**: an offer or an answer without a known entity behind it does not exist (SH-004).
+- **None of Product-Market's code, escrow or assets** (SH-006).
+- **No real party's data in the repository**: fixtures are invented (P-15, C-033).
 
 ## 5. The meta-architecture
 
@@ -75,3 +88,33 @@ The core's table, copied from Ghost-Core when this project was stamped; add this
 - 0.4 the contract and the leaf module
 - 0.5 the founding decisions, Ghost's (agents cannot author Ghost's decisions; a builder that reports "waiting on Ghost" has done its job)
 - 0.6 Tune-up pass 0
+
+### Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
+
+What the phase proves: the three things the product is made of can be written down, checked and shown, with invented
+fixtures, no server and no dependency at run time. Every item is the agent's draft of the plan, for Ghost to order
+or change; the questions in `docs/HANDOFF.md` change what an offer and a site must say, and the phase is built so
+that an answer to one changes a type in the leaf and its check, nothing else.
+
+- 1.1 the buy-side offer's type and its check: who posts it, the good, the quantity, the price, the term
+- 1.2 the answer's type and its check: who answers, which offer, how much of it
+- 1.3 the grazing site's type and its check: its name, its state and place, its acres, who to contact
+- 1.4 invented fixtures of each, good and broken, and a reader that refuses the broken ones in words
+- 1.5 one page built from the fixtures: the offers by good, the sites by state
+- 1.6 Tune-up pass 1
+
+### Later phases, in outline
+
+Each stands as a paragraph until the phase before it is built (`docs/when/plan.md`); the order is the agent's
+proposal.
+
+**Known entities and sign-in.** How a party is shown to be who it says, and how it posts; waits on question 2. The
+first dependency at run time and the place it runs are decisions here.
+
+**The map.** The grazing sites drawn on a map of the country, with their contacts; where the sites come from waits
+on question 4, and a map library is a dependency with its own decision.
+
+**The match.** A producer answers an offer and the two parties are introduced; what binds them waits on question 1.
+
+**A pilot in one place.** Real buyers and real sites in one state, by Ghost's hand; nothing a party gave enters the
+repository.

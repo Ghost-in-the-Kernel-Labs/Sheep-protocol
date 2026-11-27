@@ -20,7 +20,8 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
 2. Confirm the wording of SH-003 to SH-006 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003).
-3. Answer the questions below (TODO 0.5); each becomes a decision of yours, and TODO 0.4's contract waits on the first three.
+3. Answer the questions below (TODO 0.5); each becomes a decision of yours. TODO 0.4 writes the contract's first invariants from SH-003 to SH-005 as they stand, and an answer adds to them.
+4. Order or change Phase 1 (`docs/ROADMAP.md` §6, `TODO.md`): it is the agent's draft (J-004).
 
 ## Questions for Ghost (TODO 0.5)
 

@@ -16,10 +16,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 0: founding
 
-### 0.3 The roadmap and TODO filled
-
-Check: `docs/ROADMAP.md` §1 to §6 written for Sheep Protocol (its STAMP line gone, Phase 1 planned in §6) and `TODO.md` holds Phase 1's items in order, each with its Check line, ending with its tune-up pass.
-
 ### 0.4 The contract and the leaf module
 
 Check: `docs/CONTRACT.md` renamed and its first invariants written; `docs/modules.json`'s package and modules set; `test/test_contract.py` and `test/test_modules.py` green on the real folders.
@@ -31,3 +27,30 @@ Check: `theGhost.md` holds Ghost's founding decisions for Sheep Protocol, a deci
 ### 0.6 Tune-up pass 0
 
 Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
+
+## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
+
+### 1.1 The buy-side offer's type and its check
+
+Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity, the price, the term) and a function that says in words what is wrong with a malformed one; `test/unit/` has a test for each field's refusal, red before the function and green after; the contract's invariant for an offer is cited in the code.
+
+### 1.2 The answer's type and its check
+
+Check: `src/leaf/` holds the answer's type (who answers, which offer, how much of it) and its check; a test refuses an answer for more than the offer's quantity and one that names no offer.
+
+### 1.3 The grazing site's type and its check
+
+Check: `src/leaf/` holds the grazing site's type (its name, its state and place, its acres, who to contact) and its check; a test refuses a site with no contact and one outside the country's states.
+
+### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
+
+Check: `test/fixtures/` holds invented offers, answers and sites, no real party's among them, with a broken file for each kind; a reader module, proposed and approved by Ghost before it is written (C-012), returns the good ones and names each broken one's fault; its tests pass.
+
+### 1.5 One page built from the fixtures
+
+Check: a command writes one HTML page from the fixtures, the offers by good and the sites by state, with no dependency at run time; a golden holds the page byte for byte (C-017).
+
+### 1.6 Tune-up pass 1
+
+Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
+
