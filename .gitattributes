@@ -1,0 +1,5 @@
+# LF everywhere (C-045).
+* text=auto eol=lf
+*.gen.ts linguist-generated -diff
+docs/decisions.md linguist-generated -diff
+docs/journal/INDEX.md linguist-generated -diff
