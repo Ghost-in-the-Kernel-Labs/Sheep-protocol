@@ -4,16 +4,34 @@ Read `CLAUDE.md` first, then this. `TODO.md` is the chain in order; `docs/DONE.m
 
 ## Where the project stands (2026-11-27)
 
-Stamped from Ghost-Core today. Nothing of Sheep Protocol's own is built; the template's documents, checks and
-gates are in place and green.
+Stamped from Ghost-Core 5628169 and wired the same day (SH-001, SH-002). The full gate passes, mutation included.
+Nothing of the product is built: the leaf holds one file. The session that founded it ran in a container that no
+longer exists: everything it made is in this repository.
+
+## Starting a session cold
+
+Clone; `git config user.name Ghost` and the email in `CLAUDE.md`; a session branch before the first edit
+(`git checkout -b claude/<session>`), since `scripts/commit.sh` refuses on `main` (C-049). `scripts/fast.sh` needs
+nothing installed. The stack's gate needs npm 11 or newer: `npm install -g npm@11 --ignore-scripts` where a
+container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/save.sh`,
+`scripts/gate.sh --fast`, then `scripts/commit.sh -a -F <message> --ship`.
 
 ## For Ghost: waiting on you
 
-1. Name this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`, TODO 0.1).
-2. Pin the stack's image digest and dependencies; wire mutation (TODO 0.2); every `STAMP` marker in the tree is a line to fill (`grep -rn STAMP .`).
+1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
+2. Name this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`, TODO 0.1).
 3. Write the roadmap's §1 to §6 and Phase 1's items in `TODO.md` (TODO 0.3).
 4. Write the first invariants of the contract and set `docs/modules.json` (TODO 0.4).
 5. Write the founding decisions in `theGhost.md`, a decision for each core decision this project refuses among them (TODO 0.5): agents cannot author them.
+
+## Overrides to remove once past the cooldown
+
+Each holds a version the founding lockfile would have brought in younger than seven days to the highest version of
+its major older than that; they are Cyberline Language's list (J-002). A tune-up removes one when its newer version
+is past the cooldown; removed, the newer version comes in by `docs/DEPENDENCY-REVIEW.md` like any update. The three
+Babel keys are scoped to the 8.1 line, since the lockfile also holds 8.0.10 of each.
+
+`@babel/generator@^8.1.0` 8.1.2, `@babel/helper-module-transforms` 8.1.2, `@babel/helper-string-parser` 8.1.2, `@babel/helpers` 8.1.2, `@babel/parser@^8.1.0` 8.1.2, `@babel/plugin-transform-explicit-resource-management` 8.0.5, `@babel/plugin-transform-modules-commonjs` 8.1.2, `@babel/plugin-transform-typescript` 8.0.6, `@babel/traverse@^8.1.0` 8.1.2, `@babel/types` 8.1.2, `@inquirer/ansi` 2.1.0, `@inquirer/checkbox` 5.3.0, `@inquirer/confirm` 6.4.0, `@inquirer/core` 12.1.0, `@inquirer/editor` 5.4.0, `@inquirer/expand` 5.2.0, `@inquirer/external-editor` 3.1.0, `@inquirer/figures` 2.1.0, `@inquirer/input` 5.2.0, `@inquirer/number` 4.3.0, `@inquirer/password` 5.3.0, `@inquirer/prompts` 8.8.0, `@inquirer/rawlist` 5.4.0, `@inquirer/search` 4.4.0, `@inquirer/select` 5.3.0, `@inquirer/type` 4.3.0, `@types/estree` 1.0.10, `baseline-browser-mapping` 2.11.38, `brace-expansion` 5.0.13, `caniuse-lite` 1.0.30001826, `electron-to-chromium` 1.5.491, `js-tokens` 10.0.0, `node-releases` 2.0.65, `rolldown` 1.3.3, `tinyexec` 1.3.1, `unbash` 6.0.4, `vite` 8.3.8.
 
 ## Trials: questions settled by a run, not an argument
 
@@ -21,7 +39,11 @@ gates are in place and green.
 
 ## What to distrust
 
-- The stack's gate has not run under its image until TODO 0.2 is done.
-- Until TODO 0.2 lands the gate refuses at the stack (`stacks/typescript/gate.sh`), so only `scripts/commit.sh --docs-only` commits are open: 0.1 lands that way, touching `docs/` alone, and its move from `TODO.md` to `docs/DONE.md` rides in 0.2's commit.
-- Nothing is pushed to `main` before TODO 0.2: `scripts/ship.sh` needs the gate's record. Until then a session saves the founding commits on its own branch (`scripts/save.sh`); the first ship is 0.2's.
 - `docs/AGENT.md`'s Fast loop and Gate cells are Ghost-Core's numbers until Tune-up pass 0 re-measures them here.
+
+## Advisories under the gate's threshold
+
+Moderate, let through by `npm audit --audit-level=high` (2026-11-27, J-002); both are in the development tools only:
+
+- `minimatch`: https://github.com/advisories/GHSA-g3hv-75wg-m249
+- `qs`, by way of `typed-rest-client`: https://github.com/advisories/GHSA-q8mj-m7cp-5q26, https://github.com/advisories/GHSA-x5fp-wj9c-mxmx, https://github.com/advisories/GHSA-4mjr-xmp4-gh2g, https://github.com/advisories/GHSA-6pq8-jhm2-2vcw

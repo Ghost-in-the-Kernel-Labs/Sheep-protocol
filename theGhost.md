@@ -566,3 +566,12 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** Core C-008
 - **subject:** founding
+
+### SH-002: The founding dependencies are the stack's four, pinned exactly as Cyberline Language's; nothing at run time yet
+- **Decision:** This project has four development dependencies and no other: `vitest` 4.1.12 (the unit tests and the fast loop), `typescript` 7.0.2 (the type check), `knip` 6.46.1 (no unused file, export or dependency) and `@stryker-mutator/core` 10.1.1 (mutation, by its command runner). Each is pinned to an exact version, the same versions as Cyberline Language (its L-002). The product has no dependency at run time at founding; the first one is its own decision. A version the founding lockfile would have brought in younger than seven days is held to the version before it by an override, listed in `docs/HANDOFF.md` until it is removed.
+- **Why:** These are the four the TypeScript stack's rule table names (C-018). The Labs' TypeScript projects on the same versions are updated together and reviewed once (C-035). Nothing at run time until a decision adds it: every package the product does not have is one that cannot reach it through the supply chain (C-034).
+- **Held by:** `package.json`, `package-lock.json`, `docs/REVIEWED-VERSIONS.md` (a baseline row for each pin), `stacks/typescript/gate.sh` (the cooldown, the audit).
+- **Source:** Ghost, 2026-11-27, in chat: "lets spin it up as a project", of the repository he made for it, after the same four were pinned in Cyberline Language at his word the day before. The versions are the agent's choice, for Ghost to confirm.
+- **Status:** in force
+- **See also:** C-018, C-034, C-035
+- **subject:** dependencies
