@@ -665,3 +665,30 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** SH-004, SH-009, SH-011
 - **subject:** listings
+
+### SH-013: The forum is hosted on Cloudflare
+- **Decision:** The product runs on Cloudflare: its pages, its code and its store. Nothing of it runs on Ghost's own machine (AGT-01), and no session of an agent calls Cloudflare: a release is a recipe Ghost runs or approves.
+- **Why:** Ghost hosts there already, and one host for the pages, the code and the store is the fewest moving parts for a free forum (SH-009, SH-010).
+- **Held by:** `docs/ROADMAP.md` §6 (the release phase); `wrangler.jsonc` and its check once item 3.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "We want to eventually host the project on cloudflare, so if that changes the tech stack we should use, lets make that choice now." That no session calls Cloudflare follows Product-Market's PM-004; the wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-014, C-032
+- **subject:** hosting
+
+### SH-014: The stack for Cloudflare: TypeScript, one Worker with static assets, D1 the one store, pages built on the server, no framework
+- **Decision:** The stack does not change: TypeScript, as stamped. The product is one Cloudflare Worker with static assets. Pages that only show (the offers, a site, the map) are built as HTML on the server from the store; a form is HTML with fixed choices and number fields (SH-012). There is no front-end framework and no script a reader must run to read or to post. D1, Cloudflare's SQLite, is the one store, with migrations that only add. The rules of the forum are plain TypeScript with no Cloudflare type in them; the Worker is a thin shell over them, a function from a request to a response, so every rule is tested in the fast loop with nothing of Cloudflare present. `wrangler`, Cloudflare's tool, is a development dependency at the version Product-Market reviewed, added when Ghost approves it; no other dependency is planned.
+- **Why:** A Worker runs TypeScript as it stands, so hosting on Cloudflare changes nothing already built. Cloudflare recommends a Worker with static assets for a new project, and serves the static files without charge (F-06). A listing of fixed choices is an HTML form and nothing more, so a framework would add a dependency and a build for no field it could improve (SH-009, C-034). Rules that do not know their host are tested without it and survive a change of host.
+- **Held by:** `docs/modules.json`, set at TODO 0.4 (SH-015); `docs/ROADMAP.md` §6, Phases 2 and 3, whose checks test every rule with nothing of Cloudflare present.
+- **Source:** Ghost, 2026-11-27, in chat: "if that changes the tech stack we should use, lets make that choice now." The choice is the agent's at his word, for Ghost to confirm; it follows Product-Market's PM-003 and PM-027.
+- **Status:** in force
+- **See also:** SH-002, SH-013, SH-015
+- **subject:** stack
+
+### SH-015: The modules: leaf, page, store, forum, web, project, cli
+- **Decision:** The product has seven modules and no other until a decision adds one. `leaf` (`src/leaf`): the types, the fixed lists and the numbers; imports nothing of ours. `page` (`src/page`): HTML from values of the leaf's types; imports `leaf`. `store` (`src/store`): reading and writing offers, answers, agreements, sites and parties behind one interface, with a store in memory and one on D1; imports `leaf`. `forum` (`src/forum`): the rules, post, answer, sign, withdraw; imports `leaf` and `store`. `web` (`src/web`): the Worker, a request to a response; imports `leaf`, `forum` and `page`. `project` (`src/project`): puts the modules together for a command; imports `leaf`, `store`, `forum`, `page`. `cli` (`src/cli`): parses arguments and calls `project`.
+- **Why:** One module per concern, the leaf under all of them, and the host at the edge only (SH-014). Named now so an agent building an item has its module already approved (C-012).
+- **Held by:** `docs/modules.json`, set at TODO 0.4; `test/test_modules.py`.
+- **Source:** Ghost, 2026-11-27, in chat, asking for "a roadmap ... Something that an opus agent could follow". The module list is the agent's proposal under that word, for Ghost to confirm; approving this decision approves the seven.
+- **Status:** in force
+- **See also:** SH-014, C-012
+- **subject:** modules
