@@ -62,7 +62,7 @@ The core's principles, copied from Ghost-Core when this project was stamped; add
 - **Nothing after the signature**: the forum holds no money, carries out no agreement and judges none (SH-008).
 - **No free text in a listing**: no description, no title, no note (SH-012).
 - **No goods but sheep goods** (SH-011).
-- **No fee and no paid tier** (SH-010).
+- **No fee and no paid plan** (SH-010).
 - **No real party's data in the repository**: fixtures are invented (P-15, C-033).
 
 ## 5. The meta-architecture

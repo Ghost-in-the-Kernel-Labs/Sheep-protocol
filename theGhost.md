@@ -640,7 +640,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **subject:** friction
 
 ### SH-010: The forum is free to every party
-- **Decision:** Reading the offers and the map, signing up, posting an offer, answering one and signing cost a party nothing. There is no fee on a match and no paid tier.
+- **Decision:** Reading the offers and the map, signing up, posting an offer, answering one and signing cost a party nothing. There is no fee on a match and no paid plan.
 - **Why:** A fee is a step between a buyer and a producer (SH-009), and a paid view is a price only some can see (SH-007).
 - **Held by:** `docs/ROADMAP.md` §4; no module takes a payment.
 - **Source:** Ghost, 2026-11-27, in chat, asked whether it is free: "Yes, it would be free."
