@@ -1,4 +1,5 @@
-/** The goods a buy-side offer may name at founding (SH-003). */
+// Decision: SH-003
+/** The goods a buy-side offer may name. */
 export const GOODS = ['lamb', 'wool'] as const;
 
 export type Good = (typeof GOODS)[number];

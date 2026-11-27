@@ -28,3 +28,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/HANDOFF.md`, `TODO.md`, `stacks/typescript/README.md`, `docs/SUPPLY-CHAIN.md`, `package.json`, Cyberline Language's `package.json` and J-002.
 - **Complaints**: an empty remote takes the first branch pushed as its default, and `scripts/save.sh` pushes the session branch before the first ship.
 - **Suggestions**: the stamping recipe could say so for an empty repository.
+
+### 2026-11-27 · 0.1, the ghost and the founding decisions · Fable
+
+- **Task**: TODO 0.1 and the first of 0.5.
+- **Opened**: `theGhost.md`, `docs/GHOST-IN-THE-KERNEL.md`, `docs/GLOSSARY.md`, `docs/HANDOFF.md`.
+- **Complaints**: none
+- **Suggestions**: none

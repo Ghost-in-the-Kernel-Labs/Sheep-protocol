@@ -575,3 +575,40 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** C-018, C-034, C-035
 - **subject:** dependencies
+
+### SH-003: The product is a matching forum where known businesses post buy-side offers and producers answer them, to form offtake agreements
+- **Decision:** Sheep Protocol is a forum that matches the two sides of an offtake agreement, a promise to buy a producer's future output on stated terms. A business that buys (a restaurant, a textile mill, a packer) posts a buy-side offer: what it will buy, how much, at what price and for how long. A producer answers an offer, and the two form the agreement. The forum's work is the match; the first goods are lamb and wool (`src/leaf/good.ts`).
+- **Why:** A person can start a business to meet demand that is posted and proven to exist, and cannot when next year's buyer and price are unknown. Lamb and wool are sold through few buyers at prices set elsewhere, with no forward price a producer can see.
+- **Held by:** `docs/ROADMAP.md` §1; `src/leaf/good.ts` and its test (the goods); the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "This is a matching forum for people to generate offtake agreements"; "places like restuarants, or textile producers or even powergrids post buy side contracts. Then, people can feel comfortable starting businesses to meet that, since the demand is proven to exist." Lamb and wool as the first goods is the agent's reading of his question the same day, "How is lam, and wool priced and sold in the us?"; the wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-004, SH-005, SH-006
+- **subject:** product
+
+### SH-004: No cryptocurrency, and every party is a known entity
+- **Decision:** The forum holds no cryptocurrency and no token, and takes no payment in one. Every party to an offer or an answer is an identified business or person; nothing is posted anonymously.
+- **Why:** An offer is worth acting on when the reader knows who made it: the buyer's name stands where an escrow deposit would in a market of strangers.
+- **Held by:** `docs/ROADMAP.md` §4 (what is deliberately not built); the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "a corporate market. No crypto. instead all are known entities." The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-003, SH-006
+- **subject:** parties
+
+### SH-005: A map of the places that pay for sheep grazing
+- **Decision:** The product carries a public map of the places where a grazier can be paid to graze sheep, solar sites first, each with who to contact. The map is where the forum meets the solar industry.
+- **Why:** A solar site has to keep its vegetation down and pays for it; a grazier does it with sheep and sells the lambs and the wool the forum's offers ask for. A grazier who can see where the paid work is can build the flock that meets the demand.
+- **Held by:** `docs/ROADMAP.md` §1 and §6; the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "lets also add in a map of places you can be paid to graze sheep. That is where we tie it back into the solar industry." The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-003
+- **subject:** map
+
+### SH-006: Sheep Protocol is its own project, not a part of Product-Market
+- **Decision:** Sheep Protocol is built in this repository as its own project. It takes one idea from Product-Market (`Ghost-in-the-Kernel-Labs/Product-Market`), demand posted before supply, and none of its code, its escrow or its assets.
+- **Why:** Product-Market is a market of strangers held by escrow in USDC; this is a forum of known entities with no cryptocurrency (SH-004). The two share a thesis and no mechanism.
+- **Held by:** `docs/LINEAGE.md`; `docs/modules.json` (no import from outside this repository).
+- **Source:** Ghost, 2026-11-27, in chat: asked whether to draft this as a proposal in the Product-Market repository, "No, this would be the sheep protocol repo. And lets spin it up as a project." The wording is the agent's, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-003, SH-004
+- **subject:** founding
+

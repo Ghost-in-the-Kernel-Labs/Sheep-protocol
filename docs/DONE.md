@@ -5,6 +5,10 @@ cite it. Each line: the item, the date, the journal entries, and its check with 
 
 ## Phase 0: founding
 
+### 0.1 This project's ghost, named
+
+Done 2026-11-27 (J-003). Check: `docs/GHOST-IN-THE-KERNEL.md`'s "This project's ghost" section replaced by Sheep Protocol's; the STAMP comment gone; committed by `scripts/commit.sh --docs-only` with every staged path under `docs/` (the gate refuses at the stack until 0.2), so the item's move from `TODO.md` to `docs/DONE.md` rides in 0.2's commit. ✓ (landed after 0.2, through the gate, with the founding decisions it cites; the wording is the agent's, for Ghost to confirm)
+
 ### 0.2 The stack wired
 
 Done 2026-11-27 (J-002). Check: `stacks/typescript/gate.sh` runs green under its image, mutation included, so `scripts/gate.sh` passes and records the tree; `stacks/typescript/PRESENT` present; its STAMP markers gone; each pin of the founding lockfile and image has its `unreviewed baseline` row in `docs/REVIEWED-VERSIONS.md` (`python3 -I scripts/checks/dependency_review.py --baseline J-nnn` prints them; `docs/DEPENDENCY-REVIEW.md`, "The record"); the first commit through the gate lands, carrying 0.1's move to `docs/DONE.md`. ✓ (the TypeScript stack pins no image; landed before 0.1, as in Cyberline Language)

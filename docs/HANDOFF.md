@@ -19,10 +19,20 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 ## For Ghost: waiting on you
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
-2. Name this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`, TODO 0.1).
-3. Write the roadmap's §1 to §6 and Phase 1's items in `TODO.md` (TODO 0.3).
-4. Write the first invariants of the contract and set `docs/modules.json` (TODO 0.4).
-5. Write the founding decisions in `theGhost.md`, a decision for each core decision this project refuses among them (TODO 0.5): agents cannot author them.
+2. Confirm the wording of SH-003 to SH-006 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003).
+3. Answer the questions below (TODO 0.5); each becomes a decision of yours, and TODO 0.4's contract waits on the first three.
+
+## Questions for Ghost (TODO 0.5)
+
+1. **What makes a buy-side offer binding?** The forum only introduces the two parties, who sign their own agreement elsewhere; or the forum holds a signed commitment from the buyer; or something between.
+2. **How is a party shown to be a known entity?** A business email at its own domain, a registration number, a person vouching, or a check by hand.
+3. **What of an offer is public?** The whole offer with the buyer's name; or the name and goods with the price shown only to a producer who answers; or totals only.
+4. **Where do the map's grazing sites come from?** A site's owner or operator lists it; or the project gathers public notices; or both. And what a site's entry must say.
+5. **Which goods after lamb and wool?** Goats and their goods, and the power you named ("even powergrids"), are not in the leaf.
+6. **One state first, or the country?** The map and the first offers are easier to fill in one place.
+7. **Does the site argue for anything?** You spoke of minor advocacy for solar and for grazing; whether it is part of this product, and whether it sits apart from the offers and the map.
+8. **What does it cost a party?** Free, a flat fee, or a fee on a match.
+9. **The licence, and whether the repository is public.**
 
 ## Overrides to remove once past the cooldown
 
