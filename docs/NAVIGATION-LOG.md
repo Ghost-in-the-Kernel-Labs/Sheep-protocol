@@ -35,3 +35,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `theGhost.md`, `docs/GHOST-IN-THE-KERNEL.md`, `docs/GLOSSARY.md`, `docs/HANDOFF.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · 0.3, the roadmap · Fable
+
+- **Task**: TODO 0.3.
+- **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/HANDOFF.md`.
+- **Complaints**: none
+- **Suggestions**: none
