@@ -18,10 +18,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
-### 1.5 One page built from the fixtures
-
-Check: `src/page` builds one HTML page from offers and sites, the offers by good and the sites by state, as a string with no dependency at run time; a command of `src/cli` writes it from the fixtures; a golden holds the page byte for byte (C-017); a test shows that a value with a `<` in a party's name comes out escaped.
-
 ### 1.6 Tune-up pass 1
 
 Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.

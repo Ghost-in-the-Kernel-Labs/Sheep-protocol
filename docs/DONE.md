@@ -42,3 +42,7 @@ Done 2026-11-28 (J-015). Check: `src/leaf/` holds the site's type (its name, its
 ### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
 
 Done 2026-11-28 (J-016). Check: `test/fixtures/` holds invented offers, answers and sites, no real party's among them, with a broken file for each kind; a function of the leaf takes an unknown value and returns the offer, answer or site it is, or the fault in words; a test reads every fixture through it, the good ones accepted and each broken one refused for its own fault. ✓
+
+### 1.5 One page built from the fixtures
+
+Done 2026-11-28 (J-017). Check: `src/page` builds one HTML page from offers and sites, the offers by good and the sites by state, as a string with no dependency at run time; a command of `src/cli` writes it from the fixtures; a golden holds the page byte for byte (C-017); a test shows that a value with a `<` in a party's name comes out escaped. ✓ (a party type added to the leaf for the names; `npm run page` writes the golden)

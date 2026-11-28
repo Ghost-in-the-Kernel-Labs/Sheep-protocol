@@ -21,6 +21,8 @@ describe('reading a value', () => {
     expect(read(answer)).toEqual({ kind: 'answer', answer: answer.answer });
     const site = good.find((value) => 'site' in value)!;
     expect(read(site)).toEqual({ kind: 'site', site: site.site });
+    const party = good.find((value) => 'party' in value)!;
+    expect(read(party)).toEqual({ kind: 'party', party: party.party });
   });
 
   it('refuses each broken fixture for its own fault', () => {
@@ -42,14 +44,15 @@ describe('reading a value', () => {
   });
 
   it('refuses a value that is not a record of one known key', () => {
-    const words = { kind: 'fault', faults: ['a value is a record of one key, offer, answer or site'] };
+    const words = { kind: 'fault', faults: ['a value is a record of one key, offer, answer, site or party'] };
     for (const value of [null, 'offer', [], {}, { bid: {} }, { offer: {}, site: {} }, [{ offer: {} }]]) expect(read(value)).toEqual(words);
-    expect(KINDS).toEqual(['offer', 'answer', 'site']);
+    expect(KINDS).toEqual(['offer', 'answer', 'site', 'party']);
   });
 
   it('says what is wrong with a record of a known key', () => {
     expect(read({ offer: null })).toEqual({ kind: 'fault', faults: ['an offer is a record of fields'] });
     expect(read({ answer: 1 })).toEqual({ kind: 'fault', faults: ['an answer is a record of fields'] });
     expect(read({ site: [] })).toEqual({ kind: 'fault', faults: ['a site is a record of fields'] });
+    expect(read({ party: 'Acme' })).toEqual({ kind: 'fault', faults: ['a party is a record of fields'] });
   });
 });

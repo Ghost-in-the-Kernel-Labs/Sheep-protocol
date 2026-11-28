@@ -56,3 +56,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/leaf/offer.ts`, `src/leaf/site.ts`, `stacks/typescript/README.md`, `vitest.config.ts`, `tsconfig.json`.
 - **Complaints**: the stack's rule that a unit test imports no `node:` module leaves the way to read a fixture unsaid.
 - **Suggestions**: `stacks/typescript/README.md`'s Fast loop row could name the JSON import.
+
+### 2026-11-28 · 1.5, the page and the command · Opus
+
+- **Task**: TODO 1.5.
+- **Opened**: `docs/modules.json`, `src/leaf/read.ts`, `knip.json`, `package.json`, `.gitignore`, `scripts/mutate.mjs`.
+- **Complaints**: nothing says how a command of `src/cli` is run when node cannot run the sources and the lockfile has no Node types.
+- **Suggestions**: `stacks/typescript/README.md` could name the build-then-run shape `npm run page` uses.

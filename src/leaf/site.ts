@@ -1,6 +1,6 @@
 // Decision: SH-005, SH-019
 // Invariant: FOR-09
-import { isId, isWhole, nameFaults, recordOf } from './fields.js';
+import { isId, isWhole, NAME, NAME_WORDS, nameFaults, recordOf } from './fields.js';
 
 /** The states a site may be in: the fifty states and the District of Columbia, by postal code. */
 export const STATES = [
@@ -22,9 +22,6 @@ export const LONGITUDE = { low: -180_000_000, high: -66_000_000 } as const;
 
 /** The least and the most acres a site may have. */
 export const ACRES = { low: 1, high: 1_000_000 } as const;
-
-/** A site's name: one to eighty letters, digits, spaces and the marks . , ' & ( ) -, starting with a letter or a digit. */
-export const NAME = /^[A-Za-z0-9][A-Za-z0-9 .,'&()-]{0,79}$/;
 
 /** A place on the map: its name, state and point, its acres, its source, whether it is verified and by which party, and the party to contact. */
 export interface Site {
@@ -51,7 +48,7 @@ export function siteFaults(value: unknown): string[] {
   const has = (field: string) => Object.hasOwn(site, field);
   if (has('id') && !isId(site.id)) faults.push('id is not a whole number from 1');
   if (has('name') && !(typeof site.name === 'string' && NAME.test(site.name))) {
-    faults.push('name is not one to eighty letters, digits, spaces and the marks . , \' & ( ) -');
+    faults.push(`name ${NAME_WORDS}`);
   }
   if (has('state') && !(STATES as readonly unknown[]).includes(site.state)) faults.push('state is not one of the states');
   if (has('latitude') && !isWhole(site.latitude, LATITUDE.low, LATITUDE.high)) {

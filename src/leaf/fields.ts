@@ -24,3 +24,9 @@ export function nameFaults(record: Record<string, unknown>, fields: readonly str
   const extra = Object.keys(record).filter((key) => !fields.includes(key)).map((key) => `${key} is not a field of ${kind}`);
   return [...missing, ...extra];
 }
+
+/** A name: one to eighty letters, digits, spaces and the marks . , ' & ( ) -, starting with a letter or a digit. */
+export const NAME = /^[A-Za-z0-9][A-Za-z0-9 .,'&()-]{0,79}$/;
+
+/** The words for a name that does not match NAME, as a fault of the field it is in. */
+export const NAME_WORDS = 'is not one to eighty letters, digits, spaces and the marks . , \' & ( ) -';
