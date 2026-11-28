@@ -28,3 +28,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-022 | Posting an offer (2.3) | deferred | `J-000-099.md` |
 | J-023 | Answering an offer (2.4) | feature | `J-000-099.md` |
 | J-024 | Signing, and the agreement (2.5) | decision | `J-000-099.md` |
+| J-025 | Withdrawal and expiry (2.6) | feature | `J-000-099.md` |
