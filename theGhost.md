@@ -699,7 +699,7 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Held by:** `package.json` and `docs/REVIEWED-VERSIONS.md` once item 3.3 brings it in; item 3.4's headers (a script from the forum's own address only, and only on the map page); `docs/modules.json` (`web` alone may serve it).
 - **Source:** Ghost, 2026-11-27, in chat: "Lets include a map library". His word approves a map library (rule 1); Leaflet, its version and the outlines-first ground are the agent's choice, for Ghost to confirm. It adds the one dependency SH-014 did not plan.
 - **Status:** in force
-- **See also:** SH-005, SH-014, SH-017, C-034, C-035
+- **See also:** SH-005, SH-014, SH-019, C-034, C-035
 - **subject:** map library
 
 ### SH-017: The map is filled from more than one source, and every site says which
@@ -707,6 +707,25 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Why:** One source is thin: operators who list themselves are few at the start, and the public record shows where the solar sites are without saying which pay. Together a grazier sees both the confirmed work and where to ask. Kept apart, the map never says a site pays when nobody has said so (SH-005).
 - **Held by:** the leaf's list of sources and the site's type (TODO 1.3); the contract's invariants once TODO 0.4 writes them; `docs/ROADMAP.md` §6, Phase 6.
 - **Source:** Ghost, 2026-11-27, in chat: "we will want to populate it with multiple sources." That each site names its source, the two kinds kept apart, and the first public source are the agent's reading, for Ghost to confirm.
-- **Status:** in force
+- **Status:** superseded by SH-019
 - **See also:** SH-005, SH-012, SH-016
 - **subject:** map sources
+
+### SH-018: A live market, where every buyer and every seller has an account
+- **Decision:** The forum is a live market with buyers and sellers. Every buyer and every seller has an account of its own, one for each known entity (SH-004), and posts, answers, signs and lists a site only through it. What the forum shows is what stands now: an offer is shown while it is open, with the quantity still open, and leaves the view when it is filled, withdrawn or past its last day. Reading needs no account (SH-007).
+- **Why:** A market is the buyers and sellers in it and the offers standing at this moment; an account is what ties each act to the party that made it (SH-004), and a view that shows a filled or dead offer sends a seller after nothing.
+- **Held by:** the store's parties and the forum's rules (TODO 2.3 to 2.7); Phase 4 (`docs/ROADMAP.md` §6); the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat: "Its a live market, with buyers and sellers. And each buyer and seller has an account." That reading needs no account is SH-007's; that "live" means the view shows only what stands now is the agent's reading, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-004, SH-007, SH-011, SH-019
+- **subject:** accounts
+
+### SH-019: Everything the forum shows is verified; the map's sources feed it, and only a verified site is drawn
+- **Decision:** Nothing unverified is shown. A party is verified before its account can act. A site is drawn on the map and listed only when it is verified as a place that pays for grazing, by the account of the party that operates it. The map is still filled from several sources and each site names its own, a fixed choice from a list in the leaf; a public source is added by a decision that names its licence, and the first is the United States Large-Scale Solar Photovoltaic Database (F-07). A public record's site is a lead: it is loaded into the store by a command, held there unseen, and shown only once its operator's account has verified it. A source's data does not enter the repository, which keeps an invented fixture in the source's shape (P-15, C-033). How a party and a site are verified is Ghost's to say (`docs/HANDOFF.md`, questions 2 and 20).
+- **Why:** A live market is acted on: a grazier drives to a site and a producer builds a flock on what the forum shows, so an entry nobody has stood behind is a cost to whoever believes it. A public record says a solar site exists and not that it pays (F-07).
+- **Held by:** the site's type and the public view (TODO 1.3, 2.7); the map (TODO 3.3); Phase 6 (`docs/ROADMAP.md` §6); the contract's invariants once TODO 0.4 writes them.
+- **Source:** Ghost, 2026-11-27, in chat, told that SH-017 would draw unverified solar sites as a kind of their own and asked whether he would rather show only confirmed sites: "The data should all be verified." Several sources and a named source for each site are kept from SH-017, his words of the same day ("we will want to populate it with multiple sources"). That a public record's site is held unseen as a lead is the agent's reading, for Ghost to confirm.
+- **Supersedes:** SH-017
+- **Status:** in force
+- **See also:** SH-004, SH-005, SH-012, SH-016, SH-018
+- **subject:** verification
