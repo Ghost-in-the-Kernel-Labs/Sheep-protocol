@@ -1,6 +1,6 @@
 """What the gate, commit and ship tests share: scratch git repositories holding copies of scripts/commit.sh or
 scripts/gate.sh, the gate's tree record written as a passing gate writes it, and the two scripts run as an agent runs
-them (C-037). test/test_gates.py, test/test_gate_failures.py, test/test_ship.py and test/test_metrics.py build on it."""
+them (C-037). test/slow_gates.py, test/test_gate_failures.py, test/test_ship.py and test/test_metrics.py build on it."""
 import os
 import subprocess
 import tempfile

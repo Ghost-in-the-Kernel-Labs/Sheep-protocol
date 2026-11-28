@@ -114,7 +114,8 @@ step "the fast loop" "the fast loop" scripts/fast.sh
 fast_loop=$(awk '$0 ~ / the fast loop$/ { print $1 }' "$times")
 step "the key scan" "the key scan (a secret in the tree's changes: build/gate.log names its fingerprint)" key_scan
 
-# The stamp (scripts/stamp_text.py, drop_stamp_gate) deletes the next line by its text: a stamped project has no test_stamp.
+# The slow tests (SH-020): test modules named slow_*.py, too slow for the fast loop, run by the full gate only.
+[ -n "$fast" ] || step "the slow tests" "the slow tests" scripts/fast.sh test/slow_gates.py
 
 for stack in stacks/*/gate.sh; do
   [ -f "$stack" ] || continue
