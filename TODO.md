@@ -22,10 +22,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 3: the Worker, run with no call to Cloudflare
 
-### 3.1 Reading
-
-Check: `src/web` exports a function from a request and a store to a response; tests over the store in memory get the offers page, one offer's page, the sites page and one site's page with status 200 and the pages `src/page` builds, and get 404 for any other path and for an id the store does not hold; no test starts a server or opens a socket.
-
 ### 3.2 The forms
 
 Check: the pages for posting an offer and for answering one are forms whose every input is a select of the leaf's choices or a number; a POST with good fields calls the forum's function and redirects to the result; a POST with a field the leaf does not name, with a choice not in the list, or with text where a number belongs is refused with status 400 and writes nothing; a property test posts arbitrary strings into every field and finds none in the store or in any page afterwards (SH-012).

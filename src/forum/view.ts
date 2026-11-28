@@ -25,3 +25,6 @@ export async function publicOffers(store: Store, day: number): Promise<PublicOff
 export async function publicSites(store: Store): Promise<Site[]> {
   return (await store.all('sites')).filter((site) => site.verified).sort(siteOrder);
 }
+
+/** The store the rules read and write, for a module that reaches the store only through the forum. */
+export type { Store } from '../store/store.js';
