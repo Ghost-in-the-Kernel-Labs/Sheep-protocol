@@ -20,3 +20,7 @@ Done 2026-11-27 (J-004). Check: `docs/ROADMAP.md` §1 to §6 written for Sheep P
 ### 0.4 The contract and the leaf module
 
 Done 2026-11-28 (J-011). Check: `docs/CONTRACT.md` renamed and its first invariants written; `docs/modules.json`'s package and modules set; `test/test_contract.py` and `test/test_modules.py` green on the real folders. ✓ (the contract is `docs/FORUM.md`, prefix FOR; FOR-04 to FOR-09 from SH-003 to SH-019, held one way until 1.1 to 1.3 cite them)
+
+### 0.6 Tune-up pass 0
+
+Done 2026-11-28 (J-012). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 25.8 s, gate 0.5 min; the core update not walked: Ghost-Core could not be read, a question for Ghost)

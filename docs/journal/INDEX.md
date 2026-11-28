@@ -15,3 +15,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-009 | A map library, and a map filled from several sources | direction | `J-000-099.md` |
 | J-010 | All of it verified, a live market, an account for every buyer and seller | direction | `J-000-099.md` |
 | J-011 | The forum contract written, and the seven modules set (0.4) | feature | `J-000-099.md` |
+| J-012 | Tune-up pass 0 | measurement | `J-000-099.md` |
