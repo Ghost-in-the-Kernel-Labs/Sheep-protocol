@@ -77,3 +77,11 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `theGhost.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/HANDOFF.md`, `docs/GLOSSARY.md`.
 - **Complaints**: the container was replaced mid-session; `docs/HANDOFF.md`'s "Starting a session cold" was enough to resume, except that a fresh `npm install -g npm@11` is not on the path until a new shell.
 - **Suggestions**: say so in "Starting a session cold".
+
+### 2026-11-28 · 0.4, the contract and the modules · Opus
+
+- **Task**: TODO 0.4.
+- **Opened**: `docs/CONTRACT.md`, `docs/modules.json`, `test/test_contract.py`, `test/test_modules.py`, `docs/ROADMAP.md`, `docs/HANDOFF.md`, `theGhost.md`.
+- **Complaints**: renaming the contract touches five files beyond it, which the stamp comment does not say; the metrics table goes stale with any change to a document, and only the fast loop's failure says to run `scripts/metrics.py --write`.
+- **Suggestions**: the stamp comment could list the files that name the contract.
+

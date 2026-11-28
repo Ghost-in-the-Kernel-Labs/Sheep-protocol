@@ -28,7 +28,7 @@ POINTS_HEADER = ("Fact", "Per", "Points")
 FACTS: tuple[str, ...] = ("working set", "layer", "contract", "mechanical")
 CHARS_PER_TOKEN = 4
 # Decision: C-008, C-012, C-032, C-034 (a change to one of these is a decision, a contract or a supply-chain change)
-PROTECTED: tuple[str, ...] = ("theGhost.md", "docs/ROADMAP.md", "docs/CONTRACT.md", "docs/modules.json", ".claude/", ".github/")
+PROTECTED: tuple[str, ...] = ("theGhost.md", "docs/ROADMAP.md", "docs/FORUM.md", "docs/modules.json", ".claude/", ".github/")
 
 
 @dataclass(frozen=True)

@@ -88,7 +88,7 @@ The core's table, copied from Ghost-Core when this project was stamped; add this
 | `docs/FINDINGS.md`, `docs/ESCALATIONS.md` | the registers | `test/test_registers.py` |
 | `docs/NAVIGATION-LOG.md` | the debriefs and the last review | `test/test_navigation.py` |
 | `docs/AGENT.md` | the environment contract and the metrics | `test/test_metrics.py` |
-| `docs/CONTRACT.md`, `docs/modules.json` | the kernel contract and the import graph: `leaf`, `page`, `store`, `forum`, `web`, `project`, `cli` (SH-015) | `test/test_contract.py`, `test/test_modules.py` |
+| `docs/FORUM.md`, `docs/modules.json` | the kernel contract and the import graph: `leaf`, `page`, `store`, `forum`, `web`, `project`, `cli` (SH-015) | `test/test_contract.py`, `test/test_modules.py` |
 | `docs/when/*.md`, `docs/paths/*.md` | what to do in a situation; a workpath's rows | `test/test_pointers.py` |
 | `docs/SUPPLY-CHAIN.md` | the baseline and where this repository stands | `test/test_supply_chain.py` |
 
