@@ -1,0 +1,20 @@
+// The Worker's configuration (SH-013, SH-014; TODO 3.5). Nothing runs wrangler yet: it is not a dependency until
+// Ghost approves it (Phase 7). scripts/checks/wrangler.py refuses an account id, a token, a vars entry and a filled
+// database id here: the release recipe supplies them, never this file.
+{
+  "name": "sheep-protocol",
+  // The Worker's entry module, written in Phase 7 over the D1 store.
+  "main": "src/web/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sheep-protocol",
+      "database_id": "set-by-the-release-recipe",
+      "migrations_dir": "migrations"
+    }
+  ]
+}

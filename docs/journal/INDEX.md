@@ -36,3 +36,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-030 | The gate's tests moved out of the fast loop | measurement | `J-000-099.md` |
 | J-031 | The map, and Leaflet brought in (3.3) | decision | `J-000-099.md` |
 | J-032 | The headers (3.4) | feature | `J-000-099.md` |
+| J-033 | The Worker's configuration and its check (3.5) | feature | `J-000-099.md` |

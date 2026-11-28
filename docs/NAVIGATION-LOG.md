@@ -56,3 +56,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/web/web.ts`, `test/unit/web.test.ts`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 3.5, wrangler.jsonc · Opus
+
+- **Task**: TODO 3.5.
+- **Opened**: `scripts/checks/migrations.py`, `test/test_migrations.py`.
+- **Complaints**: none
+- **Suggestions**: none
