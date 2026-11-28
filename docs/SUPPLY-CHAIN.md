@@ -104,6 +104,7 @@ that is gone). The stamp rewrites the table for the stamped tree.
 | `scripts/commit.sh` | a script the gate or the commit runs |
 | `scripts/fast.sh` | a script the gate or the commit runs |
 | `scripts/gate.sh` | a script the gate or the commit runs |
+| `scripts/nightly.sh` | a script the nightly scheduled session runs (SH-020) |
 | `scripts/save.sh` | a script the gate or the commit runs |
 | `scripts/ship.sh` | a script the gate or the commit runs |
 | `stacks/typescript/gate.sh` | a stack's gate |

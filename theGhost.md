@@ -729,3 +729,13 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **Status:** in force
 - **See also:** SH-004, SH-005, SH-012, SH-016, SH-018
 - **subject:** verification
+
+### SH-020: Mutation testing runs nightly, out of both gates; the fast gate on commits, the full gate at tune-ups
+- **Decision:** Mutation testing and the weakened-test report run once a night, by `scripts/nightly.sh`, started by a scheduled cloud session; neither gate runs them. The gate stays two: the fast gate (`scripts/gate.sh --fast`) on every commit, with a goal of five minutes and a ceiling of ten, and the full gate (`scripts/gate.sh`) at each tune-up, once every twenty-five commits. A check that makes the fast gate slow moves to the full gate, or to the nightly run beside mutation. A survivor the night finds is fixed forward, by a test or a line in `docs/MUTATION.md`; it holds no commit.
+- **Why:** Mutation's time grows with every source file and every test, and a gate that grows slows every landing; the night costs no one's wait. C-018's rule that every survivor gets a test or a reason stands; only when it is enforced moves.
+- **Held by:** `scripts/nightly.sh`; `stacks/typescript/gate.sh` (no mutation); `docs/MUTATION.md`; `stacks/typescript/README.md`, the Mutation row; the scheduled task named in `docs/HANDOFF.md`.
+- **Source:** Ghost, 2026-11-28, in chat: "Are we doing mutation testing in the gate, or not? If we are, move mutation testing to a nightly occurence. Also, if we dont have a fast gate and a full gate, split the gate in two. Full gate gets run on tithes/tune-ups. once every 25 commits. The fast gate gets run on commits. Fast gate goal is 10 minutes or less. Ideally, 5 minutes or less. Tests that eat up lots of time either go to the slow gate, or the nightly test to run alongside mutation testing." Asked what should start the nightly run, he chose a Claude scheduled task over a GitHub workflow.
+- **Status:** in force
+- **See also:** C-018, C-032, C-040
+- **subject:** gates
+
