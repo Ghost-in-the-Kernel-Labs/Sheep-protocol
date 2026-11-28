@@ -1,5 +1,5 @@
 """The contract document's invariants are numbered in sequence, and the leaf module and the document name the same
-set (test/test_contract.py; C-012, CONTRACT XX-01). Carried from Neon Rain's harness_doc.py, prefix read from the file."""
+set (test/test_contract.py; C-012, FORUM FOR-01). Carried from Neon Rain's harness_doc.py, prefix read from the file."""
 import re
 from pathlib import Path
 

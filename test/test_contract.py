@@ -14,10 +14,10 @@ def leaf_folder(root: Path) -> Path:
 
 class TheRepository(unittest.TestCase):
     def test_the_template_contract_is_numbered(self) -> None:
-        self.assertEqual(contract.numbering_problems((ROOT / "docs" / "CONTRACT.md").read_text()), [])
+        self.assertEqual(contract.numbering_problems((ROOT / "docs" / "FORUM.md").read_text()), [])
 
     def test_the_template_names_no_invariant_the_contract_lacks(self) -> None:
-        document = (ROOT / "docs" / "CONTRACT.md").read_text()
+        document = (ROOT / "docs" / "FORUM.md").read_text()
         self.assertEqual(contract.reference_problems(document, leaf_folder(ROOT), held=False, root=ROOT), [])
 
     def test_the_planted_breaks_are_caught(self) -> None:

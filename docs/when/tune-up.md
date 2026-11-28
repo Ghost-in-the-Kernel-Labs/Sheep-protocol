@@ -9,7 +9,7 @@ below; the glossary; names, to the glossary word; cross-references (`See also`, 
 document's length; a file over 400 lines, split; a slow test moved out of the fast loop;
 `scripts/checks/`; a missing regeneration command. **You may not change:** any result (every
 golden identical, every generated file identical after its command); any test's assertions;
-anything under the project's source modules, except by the structure half below; `docs/CONTRACT.md`'s invariants; `theGhost.md`;
+anything under the project's source modules, except by the structure half below; `docs/FORUM.md`'s invariants; `theGhost.md`;
 `docs/ROADMAP.md`; a metric's target; the navigation log's entries, except to wipe them in step 5.
 A fix that needs one of those, however small, is a question for step 6. You write no feature, no
 test of code, no module: **a tune-up that builds has overshot.** A refactor is not building: the

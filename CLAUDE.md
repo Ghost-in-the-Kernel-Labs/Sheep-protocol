@@ -12,7 +12,7 @@ workpath's file, never here.
 | --- | --- | --- | --- |
 | Process: a decision, the plan, the journal, a word, a finding, the metrics, a routing row, a check, the supply chain, the gates | `docs/paths/process.md` (its rows) | C-008 to C-016 | `scripts/fast.sh` |
 | The philosophy, and why a rule is what it is | `docs/GHOST-IN-THE-KERNEL.md`, `docs/LESSONS.md` | | |
-| The kernel contract: invariants, the leaf module, entry points | `docs/CONTRACT.md`, `docs/modules.json` | C-012 | `test/test_contract.py`, `test/test_modules.py` |
+| The kernel contract: invariants, the leaf module, entry points | `docs/FORUM.md`, `docs/modules.json` | C-012 | `test/test_contract.py`, `test/test_modules.py` |
 | A stack's tooling: its fast loop, lockfile, mutation runner | `stacks/<language>/README.md` | C-018, C-034 | `scripts/gate.sh` |
 
 ## Commands

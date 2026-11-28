@@ -17,7 +17,7 @@ SKIPPED: tuple[str, ...] = (".git", "node_modules", ".venv", "build", "__pycache
 
 
 def text_of(relative: str) -> str:
-    """A file's text under the root, or "" when it does not exist: text_of("docs/CONTRACT.md")."""
+    """A file's text under the root, or "" when it does not exist: text_of("docs/FORUM.md")."""
     path = ROOT / relative
     return path.read_text(errors="replace") if path.is_file() else ""
 
@@ -43,7 +43,7 @@ def main() -> int:
         return 1
     claude = text_of("CLAUDE.md")
     rows = score.routing_rows(claude) + [row for path in score.workpaths(claude) for row in score.routing_rows(text_of(path))]
-    prefixes = score.prefixes(text_of("theGhost.md"), text_of("docs/CONTRACT.md"))
+    prefixes = score.prefixes(text_of("theGhost.md"), text_of("docs/FORUM.md"))
     for line in score.report(text_of("TODO.md"), rules, rows, sizes(ROOT), metrics.source_dirs(ROOT), prefixes):
         print(line)
     return 0

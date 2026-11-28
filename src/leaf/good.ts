@@ -1,4 +1,5 @@
 // Decision: SH-003
+// Invariant: FOR-05
 /** The goods a buy-side offer may name. */
 export const GOODS = ['lamb', 'wool'] as const;
 

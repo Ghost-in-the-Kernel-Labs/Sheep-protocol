@@ -16,3 +16,7 @@ Done 2026-11-27 (J-002). Check: `stacks/typescript/gate.sh` runs green under its
 ### 0.3 The roadmap and TODO filled
 
 Done 2026-11-27 (J-004). Check: `docs/ROADMAP.md` §1 to §6 written for Sheep Protocol (its STAMP line gone, Phase 1 planned in §6) and `TODO.md` holds Phase 1's items in order, each with its Check line, ending with its tune-up pass. ✓ (Phase 1 is the agent's draft, for Ghost to order)
+
+### 0.4 The contract and the leaf module
+
+Done 2026-11-28 (J-011). Check: `docs/CONTRACT.md` renamed and its first invariants written; `docs/modules.json`'s package and modules set; `test/test_contract.py` and `test/test_modules.py` green on the real folders. ✓ (the contract is `docs/FORUM.md`, prefix FOR; FOR-04 to FOR-09 from SH-003 to SH-019, held one way until 1.1 to 1.3 cite them)
