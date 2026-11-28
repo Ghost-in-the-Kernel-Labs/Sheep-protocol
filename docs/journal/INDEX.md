@@ -23,3 +23,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-017 | One page built from the fixtures, and the first command (1.5) | decision | `J-000-099.md` |
 | J-018 | Tune-up pass 1 | measurement | `J-000-099.md` |
 | J-019 | Mutation moved to a nightly run; the two gates confirmed | direction | `J-000-099.md` |
+| J-020 | The store's interface and a store in memory (2.1) | decision | `J-000-099.md` |

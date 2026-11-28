@@ -50,3 +50,9 @@ Done 2026-11-28 (J-017). Check: `src/page` builds one HTML page from offers and 
 ### 1.6 Tune-up pass 1
 
 Done 2026-11-28 (J-018). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 26.4 s, gate 0.48 min warm and 2.27 min cold; the core update still waits on Ghost-Core being readable)
+
+## Phase 2: the store and the forum's rules, with no server
+
+### 2.1 The store's interface and a store in memory
+
+Done 2026-11-28 (J-020). Check: `src/store` holds one interface for offers, answers, agreements, sites and parties, and a store in memory that keeps it; a test writes each kind and reads it back equal, and reads of an id that was never written return nothing; `src/store` imports `leaf` only (`test/test_modules.py`). ✓

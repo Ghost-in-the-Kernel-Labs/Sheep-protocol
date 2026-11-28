@@ -36,3 +36,9 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: none
 - **Suggestions**: none
 
+### 2026-11-28 · 2.1, the store · Opus
+
+- **Task**: TODO 2.1.
+- **Opened**: `docs/FORUM.md`, `docs/modules.json`, `src/leaf/offer.ts`, `src/leaf/answer.ts`.
+- **Complaints**: none
+- **Suggestions**: none
