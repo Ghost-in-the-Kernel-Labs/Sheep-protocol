@@ -67,6 +67,13 @@ nobody. Three things a fresh agent here meets (Tune-up pass 1, J-018):
   (`Io`), and `npm run page` builds with `tsc` to `build/js` and runs it by `scripts/page.mjs`; the same command
   rewrites `test/golden/page.html`.
 
+## The nightly run
+
+Mutation and the weakened-test report run once a night by `scripts/nightly.sh`, out of both gates (SH-020, J-019). A
+Claude scheduled task, "Sheep Protocol nightly mutation run", starts a fresh cloud session at 07:17 UTC each day that
+runs it, changes nothing and reports the verdict; Ghost gets a push notification. A survivor it reports is fixed
+forward by the next session: a test, or a line in `docs/MUTATION.md`. Run it by hand with `scripts/nightly.sh`.
+
 ## Overrides to remove once past the cooldown
 
 Each holds a version the founding lockfile would have brought in younger than seven days to the highest version of

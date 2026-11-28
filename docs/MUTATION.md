@@ -4,7 +4,9 @@ This file is a template: a stamped project keeps the text and adds its survivors
 
 `scripts/mutate.mjs` runs Stryker one source file at a time with only the tests that reach the file
 (C-018; the command runner, because Stryker's own vitest runner once tested nothing after its first
-pass and the scores were fake, Suite Builder G-290). A mutant no test kills is a survivor, and a
+pass and the scores were fake, Suite Builder G-290). It runs once a night, by `scripts/nightly.sh` from a scheduled cloud session, and not in either gate
+(SH-020): a commit is not held for it, and a survivor the night finds is fixed forward. An agent may run it at any time
+with `npm run mutate`. A mutant no test kills is a survivor, and a
 survivor is either killed by a better test or written up here, one line each:
 
     - <file>:<line> <mutator> — why the code is right as written and no test can tell the mutant apart

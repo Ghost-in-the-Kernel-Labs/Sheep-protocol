@@ -29,3 +29,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: none
 - **Suggestions**: none
 
+### 2026-11-28 · mutation to a nightly run · Opus
+
+- **Task**: Ghost's word: mutation out of the gate, to a nightly run.
+- **Opened**: `stacks/typescript/gate.sh`, `scripts/gate.sh`, `theGhost.md`, `docs/MUTATION.md`, `stacks/typescript/README.md`, `docs/SUPPLY-CHAIN.md`.
+- **Complaints**: none
+- **Suggestions**: none
+

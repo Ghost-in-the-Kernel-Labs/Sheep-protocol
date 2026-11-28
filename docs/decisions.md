@@ -72,3 +72,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | SH-017 | The map is filled from more than one source, and every site says which | superseded by SH-019 | map sources |
 | SH-018 | A live market, where every buyer and every seller has an account | in force | accounts |
 | SH-019 | Everything the forum shows is verified; the map's sources feed it, and only a verified site is drawn | in force | verification |
+| SH-020 | Mutation testing runs nightly, out of both gates; the fast gate on commits, the full gate at tune-ups | in force | gates |
