@@ -20,10 +20,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 2: the store and the forum's rules, with no server
 
-### 2.3 Post
-
-Check: `src/forum` has a function that posts an offer for a party: a test posts a good offer and reads it from the store; an offer from a party the store does not hold is refused, a malformed offer is refused with the leaf's words, and neither writes anything.
-
 ### 2.4 Answer
 
 Check: a function answers an open offer for a quantity; tests refuse an answer for more than the offer's open quantity, for an offer that is closed, withdrawn or past its last day, from the offer's own buyer, and from an unknown party; a good answer is read back from the store.

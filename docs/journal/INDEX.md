@@ -25,3 +25,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-019 | Mutation moved to a nightly run; the two gates confirmed | direction | `J-000-099.md` |
 | J-020 | The store's interface and a store in memory (2.1) | decision | `J-000-099.md` |
 | J-021 | The first migration and its check (2.2) | feature | `J-000-099.md` |
+| J-022 | Posting an offer (2.3) | deferred | `J-000-099.md` |

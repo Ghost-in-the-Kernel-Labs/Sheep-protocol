@@ -49,3 +49,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/leaf/stored.ts`, `scripts/fast.sh`, `scripts/checks/glossary.py`, `scripts/checks/common.py`, `test/test_glossary.py`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 2.3, post · Opus
+
+- **Task**: TODO 2.3.
+- **Opened**: `src/store/store.ts`, `src/leaf/offer.ts`, `src/leaf/stored.ts`.
+- **Complaints**: none
+- **Suggestions**: none
