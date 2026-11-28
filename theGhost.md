@@ -739,3 +739,12 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **See also:** C-018, C-032, C-040
 - **subject:** gates
 
+### SH-021: Leaflet 1.9.4 is the map's library, and Natural Earth's outlines its ground
+- **Decision:** `leaflet` 1.9.4, pinned exactly in `dependencies`, is the map library SH-016 approved: the map page's one script besides the map's own, served from the forum's address. Its files are copied from the lockfile's package into the Worker's static assets by `npm run assets` and never fetched from another host. The forum passes Leaflet no HTML: marks are circle markers whose tooltip is a text node and whose click opens the site's page; no popup, no tile layer. The states' outlines are Natural Earth's 1:110m states, public domain, trimmed into `data/states.geojson`.
+- **Why:** SH-016 asked for a map library that needs no tile service; Leaflet has no dependency and draws outlines and markers alone (F-08). The one advisory against the 1.9 line, CVE-2025-69993, is HTML passed to `bindPopup` unsanitised, which the maintainer calls documented behaviour; the forum never passes HTML. Natural Earth is public domain (F-09), so the file may be in the repository.
+- **Held by:** `package.json`, `package-lock.json` (its integrity is the reviewed tarball's), `docs/REVIEWED-VERSIONS.md`, `scripts/assets.mjs`, `static/map.js`, `test/unit/map.test.ts` (no other host named, no `bindPopup`, no `innerHTML`, no tile layer), `data/states.geojson`.
+- **Source:** Ghost, 2026-11-28, in chat, asked to confirm the library and version before it came in: "yes, use Leaflet 1.9.4, continue with 3.3". The outlines' source is the agent's choice under F-09, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-014, SH-016, C-034, C-035
+- **subject:** map library
+

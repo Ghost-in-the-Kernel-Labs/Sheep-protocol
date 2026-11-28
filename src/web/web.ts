@@ -2,7 +2,7 @@
 import { answer } from '../forum/answer.js';
 import { post } from '../forum/post.js';
 import { publicOffers, publicSites, type Store } from '../forum/view.js';
-import { answerForm, notFoundPage, offerForm, offerPage, offersPage, refusedPage, sitePage, sitesPage } from '../page/page.js';
+import { answerForm, mapPage, notFoundPage, offerForm, offerPage, offersPage, refusedPage, sitePage, sitesPage } from '../page/page.js';
 
 /** The inputs of each form, and whether each is a whole number or a fixed choice. */
 const INPUTS = {
@@ -54,7 +54,7 @@ function idIn(path: string, prefix: string): number {
   return Number(digits);
 }
 
-/** The forum's answer to a request, over a store, on a day: the offers, one offer, the sites, one site; 404 for anything else. */
+/** The forum's answer to a request, over a store, on a day: the offers, one offer, the sites, one site, the map; 404 for anything else. */
 export async function respond(request: Request, store: Store, day: number): Promise<Response> {
   const path = new URL(request.url).pathname;
   if (request.method === 'POST') return accept(request, store, day, path);
@@ -62,6 +62,7 @@ export async function respond(request: Request, store: Store, day: number): Prom
   if (path === '/offers/new') return html(200, offerForm());
   if (path === '/offers') return html(200, offersPage(await publicOffers(store, day), await names(store)));
   if (path === '/sites') return html(200, sitesPage(await publicSites(store), await names(store)));
+  if (path === '/map') return html(200, mapPage(await publicSites(store), await names(store)));
   const offerId = idIn(path, '/offers/');
   const offer = (await publicOffers(store, day)).find((shown) => shown.id === offerId);
   if (offer !== undefined) return html(200, offerPage(offer, await names(store)));

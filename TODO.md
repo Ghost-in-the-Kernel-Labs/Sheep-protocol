@@ -22,10 +22,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 3: the Worker, run with no call to Cloudflare
 
-### 3.3 The map
-
-Check: Leaflet is a dependency pinned to an exact version, brought in by `docs/DEPENDENCY-REVIEW.md` with its row in `docs/REVIEWED-VERSIONS.md` (SH-016, C-035); its files are served from the forum's own static assets, copied from the lockfile's package by a command and never fetched from another host; the map page draws the states' outlines and a mark for each verified site, each mark a link to the site's page, and a test shows an unverified site is on neither the map nor the list (SH-019); the outlines come from a file in the repository whose source and licence are a row of §3 before the file lands (public-domain data only); the same sites are on the page as a plain list by state that needs no script; a golden holds the page's HTML and the data the script reads for the fixture sites; a test fails if the page names an address on another host.
-
 ### 3.4 The headers
 
 Check: every response carries a Content-Security-Policy that allows no frame and no request to another host; it allows no script at all on every page but the map, and on the map page only scripts from the forum's own address, none inline; the headers that forbid sniffing and framing are on every response; a test reads them on every route of 3.1 to 3.3, and a test fails if any page but the map contains a script element or any page names an address on another host.

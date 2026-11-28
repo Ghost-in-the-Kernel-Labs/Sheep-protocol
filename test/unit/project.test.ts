@@ -47,25 +47,25 @@ describe('the page from the fixtures', () => {
 });
 
 describe('the command', () => {
-  it('writes the page from the fixtures', () => {
+  it('writes the page from the fixtures', async () => {
     const io = memory({ 'in.json': JSON.stringify(good) });
-    expect(main(['page', 'in.json', 'out.html'], io)).toBe(0);
+    expect(await main(['page', 'in.json', 'out.html'], io)).toBe(0);
     expect(io.files['out.html']).toBe(golden);
     expect(io.said).toEqual(['page: wrote out.html']);
   });
 
-  it('says its usage when called wrongly', () => {
-    for (const args of [[], ['page', 'a'], ['page', 'a', 'b', 'c'], ['map', 'a', 'b']]) {
+  it('says its usage when called wrongly', async () => {
+    for (const args of [[], ['page', 'a'], ['page', 'a', 'b', 'c'], ['plot', 'a', 'b']]) {
       const io = memory({});
-      expect(main(args, io)).toBe(1);
-      expect(io.said).toEqual(['usage: page <values.json> <page.html>']);
+      expect(await main(args, io)).toBe(1);
+      expect(io.said).toEqual(['usage: page|map <values.json> <page.html>']);
     }
   });
 
-  it('refuses a file that is not JSON, and values with faults, writing nothing', () => {
+  it('refuses a file that is not JSON, and values with faults, writing nothing', async () => {
     const io = memory({ 'in.json': '{nope', 'bad.json': '[{"offer": 1}, {"site": 2}]' });
-    expect(main(['page', 'in.json', 'out.html'], io)).toBe(1);
-    expect(main(['page', 'bad.json', 'out.html'], io)).toBe(1);
+    expect(await main(['page', 'in.json', 'out.html'], io)).toBe(1);
+    expect(await main(['page', 'bad.json', 'out.html'], io)).toBe(1);
     expect(io.said).toEqual(['page: in.json is not JSON', 'page: value 0: an offer is a record of fields', 'page: value 1: a site is a record of fields']);
     expect(Object.keys(io.files)).toEqual(['in.json', 'bad.json']);
   });

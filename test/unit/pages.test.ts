@@ -15,7 +15,7 @@ describe('the Worker\'s pages', () => {
   it('writes the offers page with a link to each offer, by good', () => {
     expect(offersPage([{ ...offer, id: 5, good: 'wool', unit: 'pound' }, offer], names)).toBe([
       '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<title>Offers · Sheep Protocol</title>', '</head>', '<body>',
-      '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', '<h1>Offers</h1>', '<p><a href="/offers/new">Post an offer</a></p>',
+      '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a> · <a href="/map">Map</a></p>', '<h1>Offers</h1>', '<p><a href="/offers/new">Post an offer</a></p>',
       '<h2>lamb</h2>', '<ul>',
       '<li><a href="/offers/2">Two &lt;Rivers&gt; buys 400 head at $245.00 a head, delivered over 12 months; open until 2027-01-02</a></li>', '</ul>',
       '<h2>wool</h2>', '<ul>',
@@ -38,7 +38,7 @@ describe('the Worker\'s pages', () => {
 
   it('writes one offer\'s fields in words', () => {
     expect(offerPage(offer, names)).toContain([
-      '<title>Offer 2 · Sheep Protocol</title>', '</head>', '<body>', '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', '<h1>Offer 2</h1>', '<dl>',
+      '<title>Offer 2 · Sheep Protocol</title>', '</head>', '<body>', '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a> · <a href="/map">Map</a></p>', '<h1>Offer 2</h1>', '<dl>',
       '<dt>Buyer</dt><dd>Two &lt;Rivers&gt;</dd>', '<dt>Good</dt><dd>lamb</dd>', '<dt>Quantity open</dt><dd>400 head</dd>',
       '<dt>Price</dt><dd>$245.00 a head</dd>', '<dt>Term</dt><dd>12 months</dd>', '<dt>Open until</dt><dd>2027-01-02</dd>', '</dl>',
       '<p><a href="/offers/2/answer">Answer this offer</a></p>', '</body>',
@@ -56,7 +56,7 @@ describe('the Worker\'s pages', () => {
 
   it('writes one site\'s fields in words, its name escaped once', () => {
     expect(sitePage(site, names)).toContain([
-      '<title>O&#39;Neil &amp; Sons Solar · Sheep Protocol</title>', '</head>', '<body>', '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>',
+      '<title>O&#39;Neil &amp; Sons Solar · Sheep Protocol</title>', '</head>', '<body>', '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a> · <a href="/map">Map</a></p>',
       '<h1>O&#39;Neil &amp; Sons Solar</h1>', '<dl>', '<dt>State</dt><dd>TX</dd>', '<dt>Place</dt><dd>31.500000, -97.100000</dd>',
       '<dt>Acres</dt><dd>1,200 acres</dd>', '<dt>Source</dt><dd>operator</dd>', '<dt>Contact</dt><dd>Red Mesa Grazing</dd>', '</dl>',
     ].join('\n'));

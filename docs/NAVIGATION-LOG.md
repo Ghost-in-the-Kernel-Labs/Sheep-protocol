@@ -42,3 +42,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/web/web.ts`, `src/page/page.ts`, `src/forum/post.ts`, `src/forum/answer.ts`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 3.3, the map · Opus
+
+- **Task**: TODO 3.3.
+- **Opened**: `docs/DEPENDENCY-REVIEW.md`, `scripts/review_scan.py`, `docs/REVIEWED-VERSIONS.md`, `.claude/agents/patch-reviewer.md`, `src/page/page.ts`, `src/web/web.ts`.
+- **Complaints**: `docs/DEPENDENCY-REVIEW.md` says a new package is reviewed whole, not how to feed one to `scripts/review_scan.py`, which wants an old archive; an empty package tarball worked.
+- **Suggestions**: say so in Step 1.
