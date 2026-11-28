@@ -56,3 +56,7 @@ Done 2026-11-28 (J-018). Check: `docs/when/tune-up.md` followed in full; the met
 ### 2.1 The store's interface and a store in memory
 
 Done 2026-11-28 (J-020). Check: `src/store` holds one interface for offers, answers, agreements, sites and parties, and a store in memory that keeps it; a test writes each kind and reads it back equal, and reads of an id that was never written return nothing; `src/store` imports `leaf` only (`test/test_modules.py`). ✓
+
+### 2.2 The first migration, and its check
+
+Done 2026-11-28 (J-021). Check: `migrations/0001_initial.sql` creates a table for each kind the store holds; a check in the fast loop, with its planted break, fails when a column is not a field of the leaf's type or a leaf field has no column, and fails when a listing's table (offers, answers) has a column of text that is not a fixed choice (SH-012). ✓

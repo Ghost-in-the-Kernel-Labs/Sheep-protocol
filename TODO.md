@@ -20,10 +20,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 2: the store and the forum's rules, with no server
 
-### 2.2 The first migration, and its check
-
-Check: `migrations/0001_initial.sql` creates a table for each kind the store holds; a check in the fast loop, with its planted break, fails when a column is not a field of the leaf's type or a leaf field has no column, and fails when a listing's table (offers, answers) has a column of text that is not a fixed choice (SH-012).
-
 ### 2.3 Post
 
 Check: `src/forum` has a function that posts an offer for a party: a test posts a good offer and reads it from the store; an offer from a party the store does not hold is refused, a malformed offer is refused with the leaf's words, and neither writes anything.

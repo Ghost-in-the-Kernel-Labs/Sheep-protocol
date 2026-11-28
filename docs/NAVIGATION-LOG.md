@@ -42,3 +42,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/FORUM.md`, `docs/modules.json`, `src/leaf/offer.ts`, `src/leaf/answer.ts`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 2.2, the migration and its check · Opus
+
+- **Task**: TODO 2.2.
+- **Opened**: `src/leaf/stored.ts`, `scripts/fast.sh`, `scripts/checks/glossary.py`, `scripts/checks/common.py`, `test/test_glossary.py`.
+- **Complaints**: none
+- **Suggestions**: none
