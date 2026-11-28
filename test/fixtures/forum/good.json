@@ -1,0 +1,13 @@
+[
+  { "offer": { "id": 1, "buyer": 101, "good": "wool", "unit": "pound", "quantity": 20000, "priceCents": 325, "termMonths": 24, "lastDay": 20850 } },
+  { "offer": { "id": 2, "buyer": 102, "good": "lamb", "unit": "head", "quantity": 400, "priceCents": 24500, "termMonths": 12, "lastDay": 20820 } },
+  { "offer": { "id": 3, "buyer": 103, "good": "lamb", "unit": "pound", "quantity": 15000, "priceCents": 610, "termMonths": 6, "lastDay": 20790 } },
+  { "offer": { "id": 4, "buyer": 102, "good": "wool", "unit": "pound", "quantity": 3000, "priceCents": 410, "termMonths": 3, "lastDay": 20800 } },
+  { "answer": { "id": 1, "offer": 1, "producer": 201, "quantity": 8000 } },
+  { "answer": { "id": 2, "offer": 2, "producer": 202, "quantity": 400 } },
+  { "answer": { "id": 3, "offer": 3, "producer": 201, "quantity": 2500 } },
+  { "site": { "id": 1, "name": "Prairie Sun Array", "state": "MN", "latitude": 45100000, "longitude": -93200000, "acres": 240, "source": "operator", "verified": true, "verifiedBy": 301, "contact": 301 } },
+  { "site": { "id": 2, "name": "Cedar Flats Solar", "state": "TX", "latitude": 31500000, "longitude": -97100000, "acres": 1200, "source": "operator", "verified": true, "verifiedBy": 302, "contact": 303 } },
+  { "site": { "id": 3, "name": "Little Fork Solar 2", "state": "MN", "latitude": 47300000, "longitude": -94800000, "acres": 85, "source": "uspvdb", "verified": true, "verifiedBy": 304, "contact": 304 } },
+  { "site": { "id": 4, "name": "Bluestem Array", "state": "KS", "latitude": 38900000, "longitude": -97600000, "acres": 410, "source": "uspvdb", "verified": false, "verifiedBy": null, "contact": null } }
+]

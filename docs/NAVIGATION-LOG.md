@@ -49,3 +49,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/FORUM.md`, `src/leaf/offer.ts`, `docs/HANDOFF.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 1.4, the fixtures and the reader · Opus
+
+- **Task**: TODO 1.4.
+- **Opened**: `src/leaf/offer.ts`, `src/leaf/site.ts`, `stacks/typescript/README.md`, `vitest.config.ts`, `tsconfig.json`.
+- **Complaints**: the stack's rule that a unit test imports no `node:` module leaves the way to read a fixture unsaid.
+- **Suggestions**: `stacks/typescript/README.md`'s Fast loop row could name the JSON import.

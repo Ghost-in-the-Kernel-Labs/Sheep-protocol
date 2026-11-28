@@ -19,3 +19,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-013 | The offer's type and its check (1.1) | decision | `J-000-099.md` |
 | J-014 | The answer's type and its check (1.2) | feature | `J-000-099.md` |
 | J-015 | The site's type and its check (1.3) | deferred | `J-000-099.md` |
+| J-016 | Invented fixtures and a reader that refuses the broken ones (1.4) | feature | `J-000-099.md` |

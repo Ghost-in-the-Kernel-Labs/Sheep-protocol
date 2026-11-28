@@ -1,0 +1,8 @@
+[
+  { "fault": "note is not a field of an offer", "value": { "offer": { "id": 9, "buyer": 101, "good": "wool", "unit": "pound", "quantity": 100, "priceCents": 300, "termMonths": 12, "lastDay": 20850, "note": "ask for Sam" } } },
+  { "fault": "good is not one of the goods", "value": { "offer": { "id": 9, "buyer": 101, "good": "goat", "unit": "pound", "quantity": 100, "priceCents": 300, "termMonths": 12, "lastDay": 20850 } } },
+  { "fault": "unit is not one of the units of wool", "value": { "offer": { "id": 9, "buyer": 101, "good": "wool", "unit": "head", "quantity": 100, "priceCents": 300, "termMonths": 12, "lastDay": 20850 } } },
+  { "fault": "priceCents is not a whole number from 1 to 10000000", "value": { "offer": { "id": 9, "buyer": 101, "good": "wool", "unit": "pound", "quantity": 100, "priceCents": 3.25, "termMonths": 12, "lastDay": 20850 } } },
+  { "fault": "buyer is not the id of a party", "value": { "offer": { "id": 9, "buyer": "Acme Mills", "good": "wool", "unit": "pound", "quantity": 100, "priceCents": 300, "termMonths": 12, "lastDay": 20850 } } },
+  { "fault": "an offer has no termMonths", "value": { "offer": { "id": 9, "buyer": 101, "good": "wool", "unit": "pound", "quantity": 100, "priceCents": 300, "lastDay": 20850 } } }
+]
