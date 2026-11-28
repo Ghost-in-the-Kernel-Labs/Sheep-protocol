@@ -1,0 +1,6 @@
+[
+  { "fault": "a verified site has no contact", "value": { "site": { "id": 9, "name": "Open Range Solar", "state": "WY", "latitude": 42000000, "longitude": -106000000, "acres": 50, "source": "operator", "verified": true, "verifiedBy": 301, "contact": null } } },
+  { "fault": "a verified site has no verifying party", "value": { "site": { "id": 9, "name": "Open Range Solar", "state": "WY", "latitude": 42000000, "longitude": -106000000, "acres": 50, "source": "operator", "verified": true, "verifiedBy": null, "contact": 301 } } },
+  { "fault": "source is not one of the sources", "value": { "site": { "id": 9, "name": "Open Range Solar", "state": "WY", "latitude": 42000000, "longitude": -106000000, "acres": 50, "source": "asga", "verified": false, "verifiedBy": null, "contact": null } } },
+  { "fault": "state is not one of the states", "value": { "site": { "id": 9, "name": "Open Range Solar", "state": "PR", "latitude": 18200000, "longitude": -66500000, "acres": 50, "source": "operator", "verified": false, "verifiedBy": null, "contact": null } } }
+]

@@ -18,10 +18,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
-### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
-
-Check: `test/fixtures/` holds invented offers, answers and sites, no real party's among them, with a broken file for each kind; a function of the leaf takes an unknown value and returns the offer, answer or site it is, or the fault in words; a test reads every fixture through it, the good ones accepted and each broken one refused for its own fault.
-
 ### 1.5 One page built from the fixtures
 
 Check: `src/page` builds one HTML page from offers and sites, the offers by good and the sites by state, as a string with no dependency at run time; a command of `src/cli` writes it from the fixtures; a golden holds the page byte for byte (C-017); a test shows that a value with a `<` in a party's name comes out escaped.

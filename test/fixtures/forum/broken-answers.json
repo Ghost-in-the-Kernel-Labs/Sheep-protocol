@@ -1,0 +1,5 @@
+[
+  { "fault": "an answer has no offer", "value": { "answer": { "id": 9, "producer": 201, "quantity": 10 } } },
+  { "fault": "message is not a field of an answer", "value": { "answer": { "id": 9, "offer": 1, "producer": 201, "quantity": 10, "message": "call me" } } },
+  { "fault": "quantity is not a whole number from 1 to 1000000", "value": { "answer": { "id": 9, "offer": 1, "producer": 201, "quantity": 0 } } }
+]

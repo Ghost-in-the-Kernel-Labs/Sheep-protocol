@@ -38,7 +38,7 @@ container ships npm 10 (the new npm is on the path from the next shell), then `n
 
 10. Answered: the project avoids the word "futures"; what it carries are forward offers (SH-011, `docs/GLOSSARY.md`). Whether a forward contract formed here needs anything of the forum in law stays a question for counsel before launch.
 11. **Pictures.** SH-012 bars free text. Open: whether a listing may carry a picture at all (a picture can say what text cannot).
-12. **A party's name and a site's contact are text by nature.** Open: whether they are typed once at sign-up and checked (question 2), and never typed into a listing. Until answered, a site's name is one to eighty letters, digits, spaces and . , ' & ( ) -, and its contact is a party's id (TODO 1.3, J-016).
+12. **A party's name and a site's contact are text by nature.** Open: whether they are typed once at sign-up and checked (question 2), and never typed into a listing. Until answered, a site's name is one to eighty letters, digits, spaces and . , ' & ( ) -, and its contact is a party's id (TODO 1.3, J-015).
 13. **A price outside any plausible range.** The claimed listings of F-05 were marked by absurd prices. Open: whether an offer's price is held to a range per good and unit, set in the leaf.
 
 14. **`wrangler`.** Phase 7 needs Cloudflare's tool as a development dependency. Proposed: the version Product-Market pinned and reviewed, 4.151.1, brought in by `docs/DEPENDENCY-REVIEW.md`. Your approval opens it (rule 1).
