@@ -36,7 +36,7 @@ Check: `src/leaf/` holds the answer's type (who answers, which offer, how much o
 
 ### 1.3 The site's type and its check
 
-Check: `src/leaf/` holds the site's type (its name, its state and place, its acres, its source as one of the leaf's list of sources, and its kind: a grazing site listed by its operator, or a solar site from a public record) and its check; tests refuse a grazing site with no contact, a solar site from a public record that claims to pay for grazing, a source not in the list, and a site outside the country's states (SH-017).
+Check: `src/leaf/` holds the site's type (its name, its state and place, its acres, its source as one of the leaf's list of sources, whether it is verified and by which party, and who to contact) and its check; tests refuse a verified site with no contact or no verifying party, a source not in the list, and a site outside the country's states; a site from a public record starts unverified (SH-019).
 
 ### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
 
@@ -78,7 +78,7 @@ Check: a buyer withdraws its own open offer and no other party can; an offer is 
 
 ### 2.7 The public view
 
-Check: a function returns every open offer whole, the buyer's name, the good, the quantity still open, the price and the term, in an order fixed by the leaf, and takes no party as an argument (SH-007); a test shows a withdrawn, closed or expired offer is not in it and that two calls on one store are equal.
+Check: a function returns every open offer whole, the buyer's name, the good, the quantity still open, the price and the term, in an order fixed by the leaf, and takes no party as an argument (SH-007); a second function returns every verified site and no unverified one (SH-019); tests show a withdrawn, closed or expired offer and an unverified site are in neither, and that two calls on one store are equal.
 
 ### 2.8 Tune-up pass 2
 
@@ -96,7 +96,7 @@ Check: the pages for posting an offer and for answering one are forms whose ever
 
 ### 3.3 The map
 
-Check: Leaflet is a dependency pinned to an exact version, brought in by `docs/DEPENDENCY-REVIEW.md` with its row in `docs/REVIEWED-VERSIONS.md` (SH-016, C-035); its files are served from the forum's own static assets, copied from the lockfile's package by a command and never fetched from another host; the map page draws the states' outlines and a mark for each site, grazing sites and solar sites from a public record drawn apart, each mark a link to the site's page; the outlines come from a file in the repository whose source and licence are a row of §3 before the file lands (public-domain data only); the same sites are on the page as a plain list by state that needs no script; a golden holds the page's HTML and the data the script reads for the fixture sites; a test fails if the page names an address on another host.
+Check: Leaflet is a dependency pinned to an exact version, brought in by `docs/DEPENDENCY-REVIEW.md` with its row in `docs/REVIEWED-VERSIONS.md` (SH-016, C-035); its files are served from the forum's own static assets, copied from the lockfile's package by a command and never fetched from another host; the map page draws the states' outlines and a mark for each verified site, each mark a link to the site's page, and a test shows an unverified site is on neither the map nor the list (SH-019); the outlines come from a file in the repository whose source and licence are a row of §3 before the file lands (public-domain data only); the same sites are on the page as a plain list by state that needs no script; a golden holds the page's HTML and the data the script reads for the fixture sites; a test fails if the page names an address on another host.
 
 ### 3.4 The headers
 
@@ -114,7 +114,7 @@ Check: `docs/when/tune-up.md` followed in full; the metrics table written; the n
 
 ### 0.5 The founding decisions
 
-Waits on: Ghost's confirmation of the wording of SH-002 to SH-015 and his answers to the open questions in `docs/HANDOFF.md`
+Waits on: Ghost's confirmation of the wording of SH-002 to SH-019 and his answers to the open questions in `docs/HANDOFF.md`
 Moved: from Phase 0
 
 Check: `theGhost.md` holds Ghost's founding decisions for Sheep Protocol, a decision for each core decision it refuses among them, each with Ghost as its Source. Agents cannot author Ghost's decisions: an agent drafts the questions for Ghost in `docs/HANDOFF.md`, and a builder that reports "waiting on Ghost" has done its job.

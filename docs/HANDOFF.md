@@ -13,22 +13,22 @@ longer exists: everything it made is in this repository.
 Clone; `git config user.name Ghost` and the email in `CLAUDE.md`; a session branch before the first edit
 (`git checkout -b claude/<session>`), since `scripts/commit.sh` refuses on `main` (C-049). `scripts/fast.sh` needs
 nothing installed. The stack's gate needs npm 11 or newer: `npm install -g npm@11 --ignore-scripts` where a
-container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/save.sh`,
+container ships npm 10 (the new npm is on the path from the next shell), then `npm ci --ignore-scripts`. A landing is `scripts/save.sh`,
 `scripts/gate.sh --fast`, then `scripts/commit.sh -a -F <message> --ship`.
 
 ## For Ghost: waiting on you
 
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
-2. Confirm the wording of SH-003 to SH-017 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006, J-008, J-009).
+2. Confirm the wording of SH-003 to SH-019 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006, J-008, J-009, J-010).
 3. Answer the questions below (TODO 0.5); each becomes a decision of yours. TODO 0.4 writes the contract's first invariants from SH-003 to SH-005 as they stand, and an answer adds to them.
 4. Order or change the plan (`docs/ROADMAP.md` §6, `TODO.md`): Phases 1 to 3 are itemised and need no answer of yours to build; Phases 4 to 8 are outlines, each opened by a question below (J-004, J-008).
 
 ## Questions for Ghost (TODO 0.5)
 
 1. **Where is an offer signed?** SH-008 says the two parties sign and the agreement leaves the forum as their own contract. Open: whether they sign on the forum, which then hands each a copy, or the forum only introduces them and they sign elsewhere.
-2. **How is a party shown to be a known entity, with the least friction?** SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
+2. **How is a party verified, with the least friction?** Every buyer and seller has an account (SH-018) and is verified before it acts (SH-019). SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
 3. Answered: an offer is public whole, its price included (SH-007).
-4. Answered in part: from more than one source, each site naming its own (SH-017). What is left is question 18.
+4. Answered: from more than one source, each site naming its own, and only a verified site shown (SH-019). What is left is questions 18 and 20.
 5. **Which sheep goods?** SH-011 keeps the forum to sheep goods; the leaf holds lamb and wool. Open: live sheep (feeder lambs, breeding ewes), mutton, pelts, and whether goats' goods count.
 6. **One state first, or the country?** The map and the first offers are easier to fill in one place.
 7. **Does the site argue for anything?** You spoke of minor advocacy for solar and for grazing; whether it is part of this product, and whether it sits apart from the offers and the map.
@@ -46,7 +46,9 @@ container ships npm 10, then `npm ci --ignore-scripts`. A landing is `scripts/sa
 
 17. **A tile background.** SH-016 starts the map on the states' outlines alone. Open: whether streets and terrain are drawn under the sites, which needs map tiles from a service (OpenStreetMap's own servers have a usage policy; a hosted or self-hosted set costs money or storage) and a request to that host on the map page.
 18. **Which sources, beyond operators' own listings and the federal solar database (F-07).** Each needs its licence read. The American Solar Grazing Association's map is for its members and is not ours to copy (F-02).
-19. **What a solar site from a public record shows.** It has no contact of ours and its owner did not ask to be listed. Open: its name, place and size only; or its operator's name where a public record gives one.
+19. Answered: nothing, until its operator's account verifies it (SH-019).
+20. **What verifies a site, and who.** SH-019 says a site is shown once the account of the party that operates it verifies it as paying for grazing. Open: whether that account's word is enough, or Ghost or a second party checks it; and how an operator is shown to operate the site it claims.
+21. **Is an offer verified beyond its party?** SH-019 verifies the party before it acts. Open: whether each offer is also checked before it is shown, which is a step (SH-009), or a verified party's offer is shown at once, as a live market wants (SH-018).
 
 ## For the next agent
 

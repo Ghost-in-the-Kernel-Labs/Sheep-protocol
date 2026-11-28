@@ -70,3 +70,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/ROADMAP.md`, `TODO.md`, `theGhost.md`, `docs/HANDOFF.md`, `docs/GLOSSARY.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-27 · verified data, a live market, accounts · Fable
+
+- **Task**: SH-018, SH-019 and the items they change.
+- **Opened**: `theGhost.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/HANDOFF.md`, `docs/GLOSSARY.md`.
+- **Complaints**: the container was replaced mid-session; `docs/HANDOFF.md`'s "Starting a session cold" was enough to resume, except that a fresh `npm install -g npm@11` is not on the path until a new shell.
+- **Suggestions**: say so in "Starting a session cold".
