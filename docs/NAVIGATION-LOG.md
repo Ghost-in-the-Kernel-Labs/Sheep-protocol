@@ -29,3 +29,9 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: a worker restart killed a cold nightly run in the foreground mid-mutation.
 - **Suggestions**: run `scripts/nightly.sh` in the background, as `docs/when/long-run.md` says for long output.
 
+### 2026-11-28 · 3.1, the Worker reading · Opus
+
+- **Task**: TODO 3.1.
+- **Opened**: `docs/modules.json`, `src/forum/view.ts`, `src/page/page.ts`.
+- **Complaints**: `web` may not import `store`, though its function takes one; the type has to pass through `forum`.
+- **Suggestions**: none

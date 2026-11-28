@@ -84,3 +84,9 @@ Done 2026-11-28 (J-026). Check: a function returns every open offer whole, the b
 ### 2.8 Tune-up pass 2
 
 Done 2026-11-28 (J-027). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 22.0 s, gate 0.42 min warm and cold, mutation now nightly; the core update still waits on Ghost-Core being readable)
+
+## Phase 3: the Worker, run with no call to Cloudflare
+
+### 3.1 Reading
+
+Done 2026-11-28 (J-028). Check: `src/web` exports a function from a request and a store to a response; tests over the store in memory get the offers page, one offer's page, the sites page and one site's page with status 200 and the pages `src/page` builds, and get 404 for any other path and for an id the store does not hold; no test starts a server or opens a socket. ✓ (the store's type reaches web through forum; respond takes the day)
