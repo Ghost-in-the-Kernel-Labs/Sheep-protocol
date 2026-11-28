@@ -22,10 +22,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 3: the Worker, run with no call to Cloudflare
 
-### 3.6 Tune-up pass 3
-
-Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
-
 ## Phase W: waiting on Ghost
 
 ### 0.5 The founding decisions

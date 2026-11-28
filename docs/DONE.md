@@ -106,3 +106,7 @@ Done 2026-11-28 (J-032). Check: every response carries a Content-Security-Policy
 ### 3.5 The Worker's configuration and its check
 
 Done 2026-11-28 (J-033). Check: `wrangler.jsonc` names one Worker, its static assets folder and one D1 binding, with a placeholder for the database id; a check in the fast loop, with its planted break, fails on an account id, a token, a `vars` entry or a filled database id (SH-013); nothing runs `wrangler`, which is not yet a dependency (Phase 7). ✓
+
+### 3.6 Tune-up pass 3
+
+Done 2026-11-28 (J-034). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 14.6 s, gate 0.47 min warm and 0.48 cold, the cold nightly run 5 min with no survivor; the core update still waits on Ghost-Core being readable)
