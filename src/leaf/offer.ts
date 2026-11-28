@@ -21,7 +21,7 @@ export const QUANTITY = { low: 1, high: 1_000_000 } as const;
 /** The least and the most an offer may pay for one unit, in US cents. */
 export const PRICE_CENTS = { low: 1, high: 10_000_000 } as const;
 
-/** The first and the last day an offer may stand to, as whole days since 1970-01-01: 0 is 1970-01-01, 100,000 is 2243-10-17. */
+/** The first and the last day an offer may stand to, as a day number: day 0 is the first of January 1970, day 100,000 falls in October 2243. */
 export const DAY = { low: 0, high: 100_000 } as const;
 
 /** A buy-side offer: the party that posts it, the good, how much in which unit, the price of one unit in US cents, the term in months, and the last day it stands. */
