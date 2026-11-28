@@ -123,6 +123,8 @@ python3 -I <project>/scripts/review_scan.py --unpack "$ARCHIVES"/old.tgz "$ARCHI
   Core's second survey, LESSONS-2026-11 Part 2 row 3). A flagged package goes to Ghost; the scan
   does not delete anything.
 
+- **A new package has no old side**: give the scan an empty package as the old archive (a tarball of an empty
+  `package/` folder), so the whole package is the diff (Sheep Protocol's Leaflet, J-031).
 - **The old side is the last version the project reviewed**, from `docs/REVIEWED-VERSIONS.md`. Five
   small patches since then are read as one diff, so five small pieces of a payload are read together.
 - **Every package the lockfile change brings in**, not only the one asked for: a transitive

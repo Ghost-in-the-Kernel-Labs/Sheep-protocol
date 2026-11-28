@@ -11,7 +11,7 @@ to the ruling grade; record the review in the journal; set the line below to the
 review ran at (`git rev-parse --short HEAD`, not the tune-up's own, which does not exist yet). Each entry's **Opened** list, read against the routing row its task matched, is the measure
 of whether a fresh agent found its way: files, in order; `CLAUDE.md` does not count.
 
-Last review: 5e8f4c3 (2026-11-28, Tune-up pass 2)
+Last review: 7a5ba13 (2026-11-28, Tune-up pass 3)
 
 ## Entries
 
@@ -22,44 +22,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: what slowed or misled it.
 - **Suggestions**: what it would change.
 
-### 2026-11-28 · 2.8, Tune-up pass 2 · Opus
+### 2026-11-28 · 3.6, Tune-up pass 3 · Opus
 
-- **Task**: TODO 2.8.
-- **Opened**: `docs/when/tune-up.md`, `docs/NAVIGATION-LOG.md`, `docs/HANDOFF.md`, `docs/AGENT.md`.
-- **Complaints**: a worker restart killed a cold nightly run in the foreground mid-mutation.
-- **Suggestions**: run `scripts/nightly.sh` in the background, as `docs/when/long-run.md` says for long output.
-
-### 2026-11-28 · 3.1, the Worker reading · Opus
-
-- **Task**: TODO 3.1.
-- **Opened**: `docs/modules.json`, `src/forum/view.ts`, `src/page/page.ts`.
-- **Complaints**: `web` may not import `store`, though its function takes one; the type has to pass through `forum`.
-- **Suggestions**: none
-
-### 2026-11-28 · 3.2, the forms · Opus
-
-- **Task**: TODO 3.2.
-- **Opened**: `src/web/web.ts`, `src/page/page.ts`, `src/forum/post.ts`, `src/forum/answer.ts`.
+- **Task**: TODO 3.6.
+- **Opened**: `docs/when/tune-up.md`, `docs/NAVIGATION-LOG.md`, `docs/DEPENDENCY-REVIEW.md`, `docs/HANDOFF.md`, `docs/AGENT.md`.
 - **Complaints**: none
 - **Suggestions**: none
 
-### 2026-11-28 · 3.3, the map · Opus
-
-- **Task**: TODO 3.3.
-- **Opened**: `docs/DEPENDENCY-REVIEW.md`, `scripts/review_scan.py`, `docs/REVIEWED-VERSIONS.md`, `.claude/agents/patch-reviewer.md`, `src/page/page.ts`, `src/web/web.ts`.
-- **Complaints**: `docs/DEPENDENCY-REVIEW.md` says a new package is reviewed whole, not how to feed one to `scripts/review_scan.py`, which wants an old archive; an empty package tarball worked.
-- **Suggestions**: say so in Step 1.
-
-### 2026-11-28 · 3.4, the headers · Opus
-
-- **Task**: TODO 3.4.
-- **Opened**: `src/web/web.ts`, `test/unit/web.test.ts`.
-- **Complaints**: none
-- **Suggestions**: none
-
-### 2026-11-28 · 3.5, wrangler.jsonc · Opus
-
-- **Task**: TODO 3.5.
-- **Opened**: `scripts/checks/migrations.py`, `test/test_migrations.py`.
-- **Complaints**: none
-- **Suggestions**: none
