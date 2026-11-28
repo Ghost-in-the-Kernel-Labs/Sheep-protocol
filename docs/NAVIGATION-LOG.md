@@ -29,3 +29,9 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: `docs/when/core-update.md` needs a clone of Ghost-Core, which a session scoped to this repository may not be allowed to read.
 - **Suggestions**: the core update could say what a pass does when Core cannot be read: name it for Ghost and go on.
 
+### 2026-11-28 · 1.1, the offer's type · Opus
+
+- **Task**: TODO 1.1.
+- **Opened**: `docs/FORUM.md`, `src/leaf/good.ts`, `test/unit/good.test.ts`, `stacks/typescript/README.md`, `docs/MUTATION.md`.
+- **Complaints**: none
+- **Suggestions**: none

@@ -24,3 +24,9 @@ Done 2026-11-28 (J-011). Check: `docs/CONTRACT.md` renamed and its first invaria
 ### 0.6 Tune-up pass 0
 
 Done 2026-11-28 (J-012). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 25.8 s, gate 0.5 min; the core update not walked: Ghost-Core could not be read, a question for Ghost)
+
+## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
+
+### 1.1 The buy-side offer's type and its check
+
+Done 2026-11-28 (J-013). Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity, the price, the term) and a function that says in words what is wrong with a malformed one; every field of the offer is a fixed choice or a number, and a test refuses an offer that carries a field of free text (SH-012); `test/unit/` has a test for each field's refusal, red before the function and green after; the contract's invariant for an offer is cited in the code. ✓ (the fields beyond the check's five are unit, id and lastDay; the ranges are the agent's, for Ghost)
