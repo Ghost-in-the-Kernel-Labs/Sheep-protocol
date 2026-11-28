@@ -20,10 +20,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 2: the store and the forum's rules, with no server
 
-### 2.8 Tune-up pass 2
-
-Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
-
 ## Phase 3: the Worker, run with no call to Cloudflare
 
 ### 3.1 Reading

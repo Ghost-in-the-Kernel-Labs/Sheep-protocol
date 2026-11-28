@@ -80,3 +80,7 @@ Done 2026-11-28 (J-025). Check: a buyer withdraws its own open offer and no othe
 ### 2.7 The public view
 
 Done 2026-11-28 (J-026). Check: a function returns every open offer whole, the buyer's name, the good, the quantity still open, the price and the term, in an order fixed by the leaf, and takes no party as an argument (SH-007); a second function returns every verified site and no unverified one (SH-019); tests show a withdrawn, closed or expired offer and an unverified site are in neither, and that two calls on one store are equal. ✓ (the view takes the day, so an offer past its last day is not shown before expire runs)
+
+### 2.8 Tune-up pass 2
+
+Done 2026-11-28 (J-027). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 22.0 s, gate 0.42 min warm and cold, mutation now nightly; the core update still waits on Ghost-Core being readable)
