@@ -1,0 +1,7 @@
+// Planted break: an account id.
+{
+  "name": "w",
+  "account_id": "planted",
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_id": "set-by-the-release-recipe" }]
+}

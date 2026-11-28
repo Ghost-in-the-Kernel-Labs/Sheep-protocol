@@ -1,0 +1,7 @@
+// Planted break: a vars entry.
+{
+  "name": "w",
+  "vars": { "MODE": "live" },
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_id": "set-by-the-release-recipe" }]
+}

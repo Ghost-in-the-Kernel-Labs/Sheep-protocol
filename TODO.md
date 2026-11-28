@@ -22,10 +22,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 3: the Worker, run with no call to Cloudflare
 
-### 3.5 The Worker's configuration and its check
-
-Check: `wrangler.jsonc` names one Worker, its static assets folder and one D1 binding, with a placeholder for the database id; a check in the fast loop, with its planted break, fails on an account id, a token, a `vars` entry or a filled database id (SH-013); nothing runs `wrangler`, which is not yet a dependency (Phase 7).
-
 ### 3.6 Tune-up pass 3
 
 Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.

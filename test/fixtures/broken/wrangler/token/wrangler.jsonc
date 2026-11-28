@@ -1,0 +1,6 @@
+// Planted break: a token.
+{
+  "name": "w",
+  "assets": { "directory": "./public" },
+  "d1_databases": [{ "binding": "DB", "database_id": "set-by-the-release-recipe", "api_token": "planted" }]
+}
