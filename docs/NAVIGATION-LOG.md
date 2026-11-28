@@ -42,3 +42,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/FORUM.md`, `src/leaf/offer.ts`.
 - **Complaints**: the comment check and the metrics read git's list of files, so an untracked file passes `scripts/fast.sh` and fails the gate.
 - **Suggestions**: `CLAUDE.md`'s fast-loop line could say to stage a new file before the fast loop.
+
+### 2026-11-28 · 1.3, the site's type · Opus
+
+- **Task**: TODO 1.3.
+- **Opened**: `docs/FORUM.md`, `src/leaf/offer.ts`, `docs/HANDOFF.md`.
+- **Complaints**: none
+- **Suggestions**: none

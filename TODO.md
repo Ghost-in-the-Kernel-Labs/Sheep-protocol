@@ -18,10 +18,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
-### 1.3 The site's type and its check
-
-Check: `src/leaf/` holds the site's type (its name, its state and place, its acres, its source as one of the leaf's list of sources, whether it is verified and by which party, and who to contact) and its check; tests refuse a verified site with no contact or no verifying party, a source not in the list, and a site outside the country's states; a site from a public record starts unverified (SH-019).
-
 ### 1.4 Invented fixtures, good and broken, and a reader that refuses the broken ones
 
 Check: `test/fixtures/` holds invented offers, answers and sites, no real party's among them, with a broken file for each kind; a function of the leaf takes an unknown value and returns the offer, answer or site it is, or the fault in words; a test reads every fixture through it, the good ones accepted and each broken one refused for its own fault.
