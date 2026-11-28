@@ -18,10 +18,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
-### 1.6 Tune-up pass 1
-
-Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
-
 ## Phase 2: the store and the forum's rules, with no server
 
 ### 2.1 The store's interface and a store in memory

@@ -46,3 +46,7 @@ Done 2026-11-28 (J-016). Check: `test/fixtures/` holds invented offers, answers 
 ### 1.5 One page built from the fixtures
 
 Done 2026-11-28 (J-017). Check: `src/page` builds one HTML page from offers and sites, the offers by good and the sites by state, as a string with no dependency at run time; a command of `src/cli` writes it from the fixtures; a golden holds the page byte for byte (C-017); a test shows that a value with a `<` in a party's name comes out escaped. ✓ (a party type added to the leaf for the names; `npm run page` writes the golden)
+
+### 1.6 Tune-up pass 1
+
+Done 2026-11-28 (J-018). Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set. ✓ (fast loop 26.4 s, gate 0.48 min warm and 2.27 min cold; the core update still waits on Ghost-Core being readable)

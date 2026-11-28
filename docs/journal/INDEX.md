@@ -21,3 +21,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-015 | The site's type and its check (1.3) | deferred | `J-000-099.md` |
 | J-016 | Invented fixtures and a reader that refuses the broken ones (1.4) | feature | `J-000-099.md` |
 | J-017 | One page built from the fixtures, and the first command (1.5) | decision | `J-000-099.md` |
+| J-018 | Tune-up pass 1 | measurement | `J-000-099.md` |
