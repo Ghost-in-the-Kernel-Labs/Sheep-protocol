@@ -56,3 +56,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/store/store.ts`, `src/leaf/offer.ts`, `src/leaf/stored.ts`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 2.4, answer · Opus
+
+- **Task**: TODO 2.4.
+- **Opened**: `src/forum/post.ts`, `src/leaf/answer.ts`.
+- **Complaints**: none
+- **Suggestions**: none
