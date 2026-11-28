@@ -77,3 +77,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/forum/sign.ts`, `src/forum/answer.ts`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 2.7, the public view · Opus
+
+- **Task**: TODO 2.7.
+- **Opened**: `src/forum/answer.ts`, `src/page/page.ts`, `src/leaf/offer.ts`, `src/leaf/site.ts`.
+- **Complaints**: none
+- **Suggestions**: none

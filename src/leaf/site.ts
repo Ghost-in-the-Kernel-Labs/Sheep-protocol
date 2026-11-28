@@ -76,3 +76,8 @@ export function isSite(value: unknown): value is Site {
 export function lead(found: Omit<Site, 'source' | 'verified' | 'verifiedBy' | 'contact'>): Site {
   return { ...found, source: 'uspvdb', verified: false, verifiedBy: null, contact: null };
 }
+
+/** The order sites are shown in: by state, in the order of STATES, then by name, then by id. */
+export function siteOrder(a: Site, b: Site): number {
+  return STATES.indexOf(a.state) - STATES.indexOf(b.state) || a.name.localeCompare(b.name, 'en') || a.id - b.id;
+}

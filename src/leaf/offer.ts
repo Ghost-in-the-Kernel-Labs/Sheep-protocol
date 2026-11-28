@@ -3,7 +3,7 @@
 // Invariant: FOR-05
 // Invariant: FOR-06
 import { isId, isWhole, nameFaults, recordOf } from './fields.js';
-import { isGood, type Good } from './good.js';
+import { GOODS, isGood, type Good } from './good.js';
 
 /** The units a quantity may be counted in, for each good. */
 export const UNITS = { lamb: ['head', 'pound'], wool: ['pound'] } as const satisfies Record<Good, readonly string[]>;
@@ -69,4 +69,9 @@ export function offerFaults(value: unknown): string[] {
 /** Whether a value is an offer: offerFaults gives it no fault. */
 export function isOffer(value: unknown): value is Offer {
   return offerFaults(value).length === 0;
+}
+
+/** The order offers are shown in: by good, in the order of GOODS, then by id. */
+export function offerOrder(a: Offer, b: Offer): number {
+  return GOODS.indexOf(a.good) - GOODS.indexOf(b.good) || a.id - b.id;
 }

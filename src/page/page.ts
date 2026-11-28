@@ -1,8 +1,8 @@
 // Decision: SH-007, SH-012, SH-014
 // Invariant: FOR-09
 import { GOODS } from '../leaf/good.js';
-import type { Offer } from '../leaf/offer.js';
-import { STATES, type Site } from '../leaf/site.js';
+import { offerOrder, type Offer } from '../leaf/offer.js';
+import { siteOrder, STATES, type Site } from '../leaf/site.js';
 
 /** Text made safe inside HTML: & < > " ' each written as its entity. */
 export function escape(text: string): string {
@@ -44,12 +44,12 @@ function siteItem(site: Site, names: ReadonlyMap<number, string>): string {
 export function forumPage(offers: readonly Offer[], sites: readonly Site[], names: ReadonlyMap<number, string>): string {
   const lines = ['<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<title>Sheep Protocol</title>', '</head>', '<body>', '<h1>Sheep Protocol</h1>', '<h2>Offers</h2>'];
   for (const good of GOODS) {
-    const these = offers.filter((offer) => offer.good === good).sort((a, b) => a.id - b.id);
+    const these = offers.filter((offer) => offer.good === good).sort(offerOrder);
     if (these.length > 0) lines.push(`<h3>${good}</h3>`, '<ul>', ...these.map((offer) => offerItem(offer, names)), '</ul>');
   }
   lines.push('<h2>Sites</h2>');
   for (const state of STATES) {
-    const these = sites.filter((site) => site.state === state).sort((a, b) => a.name.localeCompare(b.name, 'en') || a.id - b.id);
+    const these = sites.filter((site) => site.state === state).sort(siteOrder);
     if (these.length > 0) lines.push(`<h3>${state}</h3>`, '<ul>', ...these.map((site) => siteItem(site, names)), '</ul>');
   }
   lines.push('</body>', '</html>', '');
