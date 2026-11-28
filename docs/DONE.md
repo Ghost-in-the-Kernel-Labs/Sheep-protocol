@@ -68,3 +68,7 @@ Done 2026-11-28 (J-022). Check: `src/forum` has a function that posts an offer f
 ### 2.4 Answer
 
 Done 2026-11-28 (J-023). Check: a function answers an open offer for a quantity; tests refuse an answer for more than the offer's open quantity, for an offer that is closed, withdrawn or past its last day, from the offer's own buyer, and from an unknown party; a good answer is read back from the store. ✓
+
+### 2.5 Sign
+
+Done 2026-11-28 (J-024). Check: a function records one party's signature on an answer; when both the buyer and the producer have signed, an agreement is recorded with the offer's and the answer's fields and nothing else, and the offer's open quantity falls by the answer's; a test shows a second signing by the same party changes nothing, a signature from a third party is refused, and an offer whose open quantity reaches nothing is closed. ✓
