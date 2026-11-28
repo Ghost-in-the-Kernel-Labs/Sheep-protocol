@@ -70,3 +70,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `src/forum/answer.ts`, `src/leaf/stored.ts`, `docs/FORUM.md`.
 - **Complaints**: none
 - **Suggestions**: none
+
+### 2026-11-28 · 2.6, withdraw and expiry · Opus
+
+- **Task**: TODO 2.6.
+- **Opened**: `src/forum/sign.ts`, `src/forum/answer.ts`.
+- **Complaints**: none
+- **Suggestions**: none

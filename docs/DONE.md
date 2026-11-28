@@ -72,3 +72,7 @@ Done 2026-11-28 (J-023). Check: a function answers an open offer for a quantity;
 ### 2.5 Sign
 
 Done 2026-11-28 (J-024). Check: a function records one party's signature on an answer; when both the buyer and the producer have signed, an agreement is recorded with the offer's and the answer's fields and nothing else, and the offer's open quantity falls by the answer's; a test shows a second signing by the same party changes nothing, a signature from a third party is refused, and an offer whose open quantity reaches nothing is closed. ✓
+
+### 2.6 Withdraw and expiry
+
+Done 2026-11-28 (J-025). Check: a buyer withdraws its own open offer and no other party can; an offer is closed once the day given to the function is past its last day (the function takes the day, it reads no clock); answers not yet signed by both on a withdrawn or expired offer are closed with it; tests for each. ✓
