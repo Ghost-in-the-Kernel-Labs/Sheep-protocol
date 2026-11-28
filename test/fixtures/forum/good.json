@@ -9,5 +9,14 @@
   { "site": { "id": 1, "name": "Prairie Sun Array", "state": "MN", "latitude": 45100000, "longitude": -93200000, "acres": 240, "source": "operator", "verified": true, "verifiedBy": 301, "contact": 301 } },
   { "site": { "id": 2, "name": "Cedar Flats Solar", "state": "TX", "latitude": 31500000, "longitude": -97100000, "acres": 1200, "source": "operator", "verified": true, "verifiedBy": 302, "contact": 303 } },
   { "site": { "id": 3, "name": "Little Fork Solar 2", "state": "MN", "latitude": 47300000, "longitude": -94800000, "acres": 85, "source": "uspvdb", "verified": true, "verifiedBy": 304, "contact": 304 } },
-  { "site": { "id": 4, "name": "Bluestem Array", "state": "KS", "latitude": 38900000, "longitude": -97600000, "acres": 410, "source": "uspvdb", "verified": false, "verifiedBy": null, "contact": null } }
+  { "site": { "id": 4, "name": "Bluestem Array", "state": "KS", "latitude": 38900000, "longitude": -97600000, "acres": 410, "source": "uspvdb", "verified": false, "verifiedBy": null, "contact": null } },
+  { "party": { "id": 101, "name": "Larkspur Woolen Mill" } },
+  { "party": { "id": 102, "name": "Two Rivers Packing Co" } },
+  { "party": { "id": 103, "name": "Copper Kettle Bistro" } },
+  { "party": { "id": 201, "name": "Hollow Creek Farm" } },
+  { "party": { "id": 202, "name": "Juniper Ridge Sheep Co" } },
+  { "party": { "id": 301, "name": "Prairie Sun Operations" } },
+  { "party": { "id": 302, "name": "Cedar Flats Energy" } },
+  { "party": { "id": 303, "name": "Red Mesa Grazing" } },
+  { "party": { "id": 304, "name": "Little Fork Power" } }
 ]

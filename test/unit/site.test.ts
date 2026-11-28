@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { ACRES, isSite, LATITUDE, lead, LONGITUDE, NAME, SITE_FIELDS, siteFaults, SOURCES, STATES, type Site } from '#sh/leaf/site.js';
+import { NAME } from '#sh/leaf/fields.js';
+import { ACRES, isSite, LATITUDE, lead, LONGITUDE, SITE_FIELDS, siteFaults, SOURCES, STATES, type Site } from '#sh/leaf/site.js';
 
 const good: Site = {
   id: 1, name: 'Prairie Sun Array', state: 'MN', latitude: 45_100_000, longitude: -93_200_000, acres: 240,

@@ -11,7 +11,8 @@
   "scripts": {
     "test": "vitest run --project unit",
     "check": "bash scripts/gate.sh",
-    "mutate": "node scripts/mutate.mjs"
+    "mutate": "node scripts/mutate.mjs",
+    "page": "tsc --noEmit false --outDir build/js && node scripts/page.mjs page test/fixtures/forum/good.json test/golden/page.html"
   },
   "devDependencies": {
     "@stryker-mutator/core": "10.1.1",
