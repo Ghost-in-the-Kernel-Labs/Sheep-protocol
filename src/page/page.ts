@@ -57,10 +57,10 @@ export function forumPage(offers: readonly Offer[], sites: readonly Site[], name
   return lines.join('\n');
 }
 
-/** A whole page: the document's head with its title, then the lines of its body. */
-function document(title: string, body: readonly string[]): string {
-  return ['<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', `<title>${escape(title)} · Sheep Protocol</title>`, '</head>', '<body>',
-    '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', `<h1>${escape(title)}</h1>`, ...body, '</body>', '</html>', ''].join('\n');
+/** A whole page: the document's head with its title and any lines of its own, then the lines of its body. */
+function document(title: string, body: readonly string[], head: readonly string[] = []): string {
+  return ['<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', `<title>${escape(title)} · Sheep Protocol</title>`, ...head, '</head>', '<body>',
+    '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a> · <a href="/map">Map</a></p>', `<h1>${escape(title)}</h1>`, ...body, '</body>', '</html>', ''].join('\n');
 }
 
 /** The offers page: each offer a link to its own page, grouped by good in the leaf's order. */
@@ -135,4 +135,20 @@ export function answerForm(offer: Offer, names: ReadonlyMap<number, string>): st
 /** The page for a request the forum refused: each fault in the forum's own words. */
 export function refusedPage(faults: readonly string[]): string {
   return document('Refused', ['<ul>', ...faults.map((fault) => `<li>${escape(fault)}</li>`), '</ul>']);
+}
+
+/** The map page (SH-016): Leaflet and the map's own script from the forum's address, and the sites as a plain list by
+ * state, each item carrying its point for the script and a link to its page. */
+export function mapPage(sites: readonly Site[], names: ReadonlyMap<number, string>): string {
+  const body: string[] = ['<div id="map"></div>', '<div id="sites">'];
+  for (const state of STATES) {
+    const these = sites.filter((site) => site.state === state).sort(siteOrder);
+    if (these.length > 0) {
+      body.push(`<h2>${state}</h2>`, '<ul>', ...these.map((site) =>
+        `<li data-latitude="${site.latitude}" data-longitude="${site.longitude}"><a href="/sites/${site.id}">${siteText(site, names)}</a></li>`), '</ul>');
+    }
+  }
+  if (body.length === 2) body.push('<p>No site is listed.</p>');
+  body.push('</div>', '<p>Outlines: Natural Earth, public domain.</p>', '<script src="/assets/leaflet.js"></script>', '<script src="/assets/map.js"></script>');
+  return document('Map', body, ['<link rel="stylesheet" href="/assets/leaflet.css">', '<link rel="stylesheet" href="/assets/map.css">']);
 }
