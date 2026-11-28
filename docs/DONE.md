@@ -64,3 +64,7 @@ Done 2026-11-28 (J-021). Check: `migrations/0001_initial.sql` creates a table fo
 ### 2.3 Post
 
 Done 2026-11-28 (J-022). Check: `src/forum` has a function that posts an offer for a party: a test posts a good offer and reads it from the store; an offer from a party the store does not hold is refused, a malformed offer is refused with the leaf's words, and neither writes anything. ✓
+
+### 2.4 Answer
+
+Done 2026-11-28 (J-023). Check: a function answers an open offer for a quantity; tests refuse an answer for more than the offer's open quantity, for an offer that is closed, withdrawn or past its last day, from the offer's own buyer, and from an unknown party; a good answer is read back from the store. ✓
