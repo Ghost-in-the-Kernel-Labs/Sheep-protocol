@@ -18,10 +18,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
-### 1.2 The answer's type and its check
-
-Check: `src/leaf/` holds the answer's type (who answers, which offer, how much of it) and its check; a test refuses an answer for more than the offer's quantity and one that names no offer.
-
 ### 1.3 The site's type and its check
 
 Check: `src/leaf/` holds the site's type (its name, its state and place, its acres, its source as one of the leaf's list of sources, whether it is verified and by which party, and who to contact) and its check; tests refuse a verified site with no contact or no verifying party, a source not in the list, and a site outside the country's states; a site from a public record starts unverified (SH-019).
