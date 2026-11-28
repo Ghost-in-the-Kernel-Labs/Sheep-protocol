@@ -21,7 +21,7 @@ container ships npm 10 (the new npm is on the path from the next shell), then `n
 1. Confirm SH-002's versions (vitest 4.1.12, typescript 7.0.2, knip 6.46.1, @stryker-mutator/core 10.1.1), the same as Cyberline Language's L-002 and the agent's choice (J-002).
 2. Confirm the wording of SH-003 to SH-019 and of this project's ghost (`docs/GHOST-IN-THE-KERNEL.md`): each is written from your words in chat on 2026-11-27, in the agent's wording (J-003, J-005, J-006, J-008, J-009, J-010).
 3. Answer the questions below (TODO 0.5); each becomes a decision of yours. The contract's first invariants (`docs/FORUM.md`, TODO 0.4) are written from SH-003 to SH-019 as they stand, and an answer adds to them.
-4. Ghost-Core since the stamp (5628169): Tune-up pass 0 could not read Ghost-Core, since this session was refused access to it, so `docs/when/core-update.md` was not walked (J-012). A session with Ghost-Core readable, or your word that nothing in Core needs adopting yet, closes it.
+4. Ghost-Core since the stamp (5628169): Tune-up pass 0 could not read Ghost-Core, since this session was refused access to it, so `docs/when/core-update.md` was not walked (J-012, and again at pass 1, J-018). A session with Ghost-Core readable, or your word that nothing in Core needs adopting yet, closes it.
 5. Order or change the plan (`docs/ROADMAP.md` §6, `TODO.md`): Phases 1 to 3 are itemised and need no answer of yours to build; Phases 4 to 8 are outlines, each opened by a question below (J-004, J-008).
 
 ## Questions for Ghost (TODO 0.5)
@@ -54,8 +54,18 @@ container ships npm 10 (the new npm is on the path from the next shell), then `n
 ## For the next agent
 
 The contract is `docs/FORUM.md` (FOR-01 to FOR-09) and `docs/modules.json` holds the seven modules of SH-015 (0.4,
-J-011). The first open item of `TODO.md` is 0.6, then Phase 1 in order. `docs/ROADMAP.md` §6, "How an agent follows this
-plan", is the brief; 0.5 waits on Ghost and stops nobody.
+J-011). Phase 1 is built: the leaf's offer, answer, site and party, the reader, the fixtures under
+`test/fixtures/forum/`, and the page with its golden (J-013 to J-017). The first open item of `TODO.md` is 2.1, then
+Phase 2 in order. `docs/ROADMAP.md` §6, "How an agent follows this plan", is the brief; 0.5 waits on Ghost and stops
+nobody. Three things a fresh agent here meets (Tune-up pass 1, J-018):
+
+- The comment check and the metrics read git's list of files: stage a new file (`git add`) before `scripts/fast.sh`,
+  or it passes there and fails the gate; and run `python3 -I scripts/metrics.py --write` after any change to a document.
+- A unit test reads a fixture by a JSON import (`import good from '../fixtures/forum/good.json' with { type: 'json' }`)
+  and a golden by `?raw` (`test/unit/raw.d.ts`), since it imports no `node:` module.
+- Node cannot run the sources and the lockfile has no Node types: a command of `src/cli` takes an injected file system
+  (`Io`), and `npm run page` builds with `tsc` to `build/js` and runs it by `scripts/page.mjs`; the same command
+  rewrites `test/golden/page.html`.
 
 ## Overrides to remove once past the cooldown
 
@@ -76,7 +86,7 @@ Babel keys are scoped to the 8.1 line, since the lockfile also holds 8.0.10 of e
 
 ## Advisories under the gate's threshold
 
-Moderate, let through by `npm audit --audit-level=high` (2026-11-27, J-002; listed again 2026-11-28 at Tune-up pass 0, J-012); both are in the development tools only:
+Moderate, let through by `npm audit --audit-level=high` (2026-11-27, J-002; listed again 2026-11-28 at Tune-up passes 0 and 1, J-012, J-018); both are in the development tools only:
 
 - `minimatch`: https://github.com/advisories/GHSA-g3hv-75wg-m249
 - `qs`, by way of `typed-rest-client`: https://github.com/advisories/GHSA-q8mj-m7cp-5q26, https://github.com/advisories/GHSA-x5fp-wj9c-mxmx, https://github.com/advisories/GHSA-4mjr-xmp4-gh2g, https://github.com/advisories/GHSA-6pq8-jhm2-2vcw
