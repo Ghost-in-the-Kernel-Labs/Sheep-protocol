@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import type { Offer } from '#sh/leaf/offer.js';
 import type { Site } from '#sh/leaf/site.js';
-import { notFoundPage, offerPage, offersPage, sitePage, sitesPage } from '#sh/page/page.js';
+import { notFoundPage, offerPage, offersPage, refusedPage, sitePage, sitesPage } from '#sh/page/page.js';
 
 const offer: Offer = { id: 2, buyer: 7, good: 'lamb', unit: 'head', quantity: 400, priceCents: 24_500, termMonths: 12, lastDay: 20_820 };
 const site: Site = {
@@ -15,7 +15,7 @@ describe('the Worker\'s pages', () => {
   it('writes the offers page with a link to each offer, by good', () => {
     expect(offersPage([{ ...offer, id: 5, good: 'wool', unit: 'pound' }, offer], names)).toBe([
       '<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">', '<title>Offers · Sheep Protocol</title>', '</head>', '<body>',
-      '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', '<h1>Offers</h1>',
+      '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', '<h1>Offers</h1>', '<p><a href="/offers/new">Post an offer</a></p>',
       '<h2>lamb</h2>', '<ul>',
       '<li><a href="/offers/2">Two &lt;Rivers&gt; buys 400 head at $245.00 a head, delivered over 12 months; open until 2027-01-02</a></li>', '</ul>',
       '<h2>wool</h2>', '<ul>',
@@ -32,7 +32,7 @@ describe('the Worker\'s pages', () => {
   });
 
   it('says so when no offer stands and no site is listed', () => {
-    expect(offersPage([], names)).toContain('<h1>Offers</h1>\n<p>No offer stands.</p>\n</body>');
+    expect(offersPage([], names)).toContain('<h1>Offers</h1>\n<p><a href="/offers/new">Post an offer</a></p>\n<p>No offer stands.</p>\n</body>');
     expect(sitesPage([], names)).toContain('<h1>Sites</h1>\n<p>No site is listed.</p>\n</body>');
   });
 
@@ -40,7 +40,8 @@ describe('the Worker\'s pages', () => {
     expect(offerPage(offer, names)).toContain([
       '<title>Offer 2 · Sheep Protocol</title>', '</head>', '<body>', '<p><a href="/offers">Offers</a> · <a href="/sites">Sites</a></p>', '<h1>Offer 2</h1>', '<dl>',
       '<dt>Buyer</dt><dd>Two &lt;Rivers&gt;</dd>', '<dt>Good</dt><dd>lamb</dd>', '<dt>Quantity open</dt><dd>400 head</dd>',
-      '<dt>Price</dt><dd>$245.00 a head</dd>', '<dt>Term</dt><dd>12 months</dd>', '<dt>Open until</dt><dd>2027-01-02</dd>', '</dl>', '</body>',
+      '<dt>Price</dt><dd>$245.00 a head</dd>', '<dt>Term</dt><dd>12 months</dd>', '<dt>Open until</dt><dd>2027-01-02</dd>', '</dl>',
+      '<p><a href="/offers/2/answer">Answer this offer</a></p>', '</body>',
     ].join('\n'));
   });
 
@@ -59,6 +60,11 @@ describe('the Worker\'s pages', () => {
       '<h1>O&#39;Neil &amp; Sons Solar</h1>', '<dl>', '<dt>State</dt><dd>TX</dd>', '<dt>Place</dt><dd>31.500000, -97.100000</dd>',
       '<dt>Acres</dt><dd>1,200 acres</dd>', '<dt>Source</dt><dd>operator</dd>', '<dt>Contact</dt><dd>Red Mesa Grazing</dd>', '</dl>',
     ].join('\n'));
+  });
+
+  it('writes the page of a refusal, each fault escaped', () => {
+    expect(refusedPage(['a <b>', 'c'])).toContain('<h1>Refused</h1>\n<ul>\n<li>a &lt;b&gt;</li>\n<li>c</li>\n</ul>\n</body>');
+    expect(refusedPage([])).toContain('<title>Refused · Sheep Protocol</title>');
   });
 
   it('writes the page for what is not there', () => {

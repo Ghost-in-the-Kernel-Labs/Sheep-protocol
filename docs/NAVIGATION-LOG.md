@@ -35,3 +35,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/modules.json`, `src/forum/view.ts`, `src/page/page.ts`.
 - **Complaints**: `web` may not import `store`, though its function takes one; the type has to pass through `forum`.
 - **Suggestions**: none
+
+### 2026-11-28 · 3.2, the forms · Opus
+
+- **Task**: TODO 3.2.
+- **Opened**: `src/web/web.ts`, `src/page/page.ts`, `src/forum/post.ts`, `src/forum/answer.ts`.
+- **Complaints**: none
+- **Suggestions**: none

@@ -1,7 +1,8 @@
 // Decision: SH-007, SH-012, SH-014
 // Invariant: FOR-09
 import { GOODS } from '../leaf/good.js';
-import { offerOrder, type Offer } from '../leaf/offer.js';
+import { MAX_ID } from '../leaf/fields.js';
+import { DAY, offerOrder, PRICE_CENTS, QUANTITY, TERM_MONTHS, UNITS, type Offer } from '../leaf/offer.js';
 import { siteOrder, STATES, type Site } from '../leaf/site.js';
 
 /** Text made safe inside HTML: & < > " ' each written as its entity. */
@@ -69,7 +70,7 @@ export function offersPage(offers: readonly Offer[], names: ReadonlyMap<number, 
     const these = offers.filter((offer) => offer.good === good).sort(offerOrder);
     if (these.length > 0) body.push(`<h2>${good}</h2>`, '<ul>', ...these.map((offer) => `<li><a href="/offers/${offer.id}">${offerText(offer, names)}</a></li>`), '</ul>');
   }
-  return document('Offers', body.length > 0 ? body : ['<p>No offer stands.</p>']);
+  return document('Offers', ['<p><a href="/offers/new">Post an offer</a></p>', ...(body.length > 0 ? body : ['<p>No offer stands.</p>'])]);
 }
 
 /** One offer's page: each of its fields in words. */
@@ -77,7 +78,8 @@ export function offerPage(offer: Offer, names: ReadonlyMap<number, string>): str
   return document(`Offer ${offer.id}`, ['<dl>',
     `<dt>Buyer</dt><dd>${partyName(offer.buyer, names)}</dd>`, `<dt>Good</dt><dd>${offer.good}</dd>`,
     `<dt>Quantity open</dt><dd>${count(offer.quantity, offer.unit)}</dd>`, `<dt>Price</dt><dd>${dollars(offer.priceCents)} a ${offer.unit}</dd>`,
-    `<dt>Term</dt><dd>${count(offer.termMonths, 'month')}</dd>`, `<dt>Open until</dt><dd>${date(offer.lastDay)}</dd>`, '</dl>']);
+    `<dt>Term</dt><dd>${count(offer.termMonths, 'month')}</dd>`, `<dt>Open until</dt><dd>${date(offer.lastDay)}</dd>`, '</dl>',
+    `<p><a href="/offers/${offer.id}/answer">Answer this offer</a></p>`]);
 }
 
 /** The sites page: each site a link to its own page, grouped by state in the leaf's order. */
@@ -101,4 +103,36 @@ export function sitePage(site: Site, names: ReadonlyMap<number, string>): string
 /** The page for a path or a record that is not there. */
 export function notFoundPage(): string {
   return document('Not found', ['<p>There is nothing here.</p>']);
+}
+
+/** A labelled select of fixed choices. */
+function select(name: string, label: string, choices: readonly (string | number)[]): string {
+  return `<label>${label} <select name="${name}" required>${choices.map((choice) => `<option value="${choice}">${choice}</option>`).join('')}</select></label>`;
+}
+
+/** A labelled input of a whole number from low to high. */
+function number(name: string, label: string, low: number, high: number): string {
+  return `<label>${label} <input type="number" name="${name}" min="${low}" max="${high}" step="1" required></label>`;
+}
+
+/** The form for posting an offer: every input a select of the leaf's choices or a whole number. */
+export function offerForm(): string {
+  const units = [...new Set(Object.values(UNITS).flat())];
+  return document('Post an offer', ['<form method="post" action="/offers">',
+    number('buyer', 'Buyer (party id)', 1, MAX_ID), select('good', 'Good', GOODS), select('unit', 'Unit', units),
+    number('quantity', 'Quantity', QUANTITY.low, QUANTITY.high), number('priceCents', 'Price of one unit, in cents', PRICE_CENTS.low, PRICE_CENTS.high),
+    select('termMonths', 'Term, in months', TERM_MONTHS), number('lastDay', 'Last day, as a day number', DAY.low, DAY.high),
+    '<button>Post</button>', '</form>']);
+}
+
+/** The form for answering an offer: the producer and a quantity up to the offer's open quantity, both whole numbers. */
+export function answerForm(offer: Offer, names: ReadonlyMap<number, string>): string {
+  return document(`Answer offer ${offer.id}`, [`<p>${offerText(offer, names)}</p>`, `<form method="post" action="/offers/${offer.id}/answers">`,
+    number('producer', 'Producer (party id)', 1, MAX_ID), number('quantity', `Quantity, by the ${offer.unit}`, QUANTITY.low, offer.quantity),
+    '<button>Answer</button>', '</form>']);
+}
+
+/** The page for a request the forum refused: each fault in the forum's own words. */
+export function refusedPage(faults: readonly string[]): string {
+  return document('Refused', ['<ul>', ...faults.map((fault) => `<li>${escape(fault)}</li>`), '</ul>']);
 }

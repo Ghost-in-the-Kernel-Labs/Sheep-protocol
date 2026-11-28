@@ -72,7 +72,8 @@ describe('the Worker, reading', () => {
   it('gives 404 for any other path or method', async () => {
     const store = await fixtures();
     for (const path of ['/', '/offer', '/offers.json', '/sites/1/edit', '/sitesx', '/x/offers/1']) expect((await get(store, path)).status, path).toBe(404);
-    expect((await get(store, '/offers', 'POST')).status).toBe(404);
+    expect((await get(store, '/offers', 'PUT')).status).toBe(404);
+    expect((await get(store, '/offers', 'DELETE')).status).toBe(404);
   });
 
   it('builds pages that link each offer and site to its own page', async () => {

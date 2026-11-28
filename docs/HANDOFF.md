@@ -68,6 +68,12 @@ nobody. Three things a fresh agent here meets (Tune-up pass 1, J-018):
   (`Io`), and `npm run page` builds with `tsc` to `build/js` and runs it by `scripts/page.mjs`; the same command
   rewrites `test/golden/page.html`.
 
+## Before anything is deployed
+
+The forms of 3.2 take the posting or answering party as a field, a party's id, since there are no accounts until Phase 4
+(J-029). Anyone could post as any party. Phase 4 replaces the field with the signed-in account; nothing is deployed before
+it (Phase 7 comes after).
+
 ## The nightly run
 
 Mutation and the weakened-test report run once a night by `scripts/nightly.sh`, out of both gates (SH-020, J-019). A
