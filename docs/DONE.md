@@ -76,3 +76,7 @@ Done 2026-11-28 (J-024). Check: a function records one party's signature on an a
 ### 2.6 Withdraw and expiry
 
 Done 2026-11-28 (J-025). Check: a buyer withdraws its own open offer and no other party can; an offer is closed once the day given to the function is past its last day (the function takes the day, it reads no clock); answers not yet signed by both on a withdrawn or expired offer are closed with it; tests for each. ✓
+
+### 2.7 The public view
+
+Done 2026-11-28 (J-026). Check: a function returns every open offer whole, the buyer's name, the good, the quantity still open, the price and the term, in an order fixed by the leaf, and takes no party as an argument (SH-007); a second function returns every verified site and no unverified one (SH-019); tests show a withdrawn, closed or expired offer and an unverified site are in neither, and that two calls on one store are equal. ✓ (the view takes the day, so an offer past its last day is not shown before expire runs)

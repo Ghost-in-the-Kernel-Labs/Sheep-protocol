@@ -29,3 +29,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-023 | Answering an offer (2.4) | feature | `J-000-099.md` |
 | J-024 | Signing, and the agreement (2.5) | decision | `J-000-099.md` |
 | J-025 | Withdrawal and expiry (2.6) | feature | `J-000-099.md` |
+| J-026 | The public view (2.7) | decision | `J-000-099.md` |

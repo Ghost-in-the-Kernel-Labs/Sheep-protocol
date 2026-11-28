@@ -20,10 +20,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 2: the store and the forum's rules, with no server
 
-### 2.7 The public view
-
-Check: a function returns every open offer whole, the buyer's name, the good, the quantity still open, the price and the term, in an order fixed by the leaf, and takes no party as an argument (SH-007); a second function returns every verified site and no unverified one (SH-019); tests show a withdrawn, closed or expired offer and an unverified site are in neither, and that two calls on one store are equal.
-
 ### 2.8 Tune-up pass 2
 
 Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.

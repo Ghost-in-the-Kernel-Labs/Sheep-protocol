@@ -2,12 +2,13 @@
 // Invariant: FOR-07
 import { answerFaults, answerFaultsAgainst, type Answer } from '../leaf/answer.js';
 import { recordOf } from '../leaf/fields.js';
+import type { Offer } from '../leaf/offer.js';
 import type { StoredAnswer, StoredOffer } from '../leaf/stored.js';
 import type { Store } from '../store/store.js';
 import { refused, type Outcome } from './outcome.js';
 
 /** An offer's quantity still open: its quantity less the quantities of its agreements. */
-export async function openQuantity(store: Store, offer: StoredOffer): Promise<number> {
+export async function openQuantity(store: Store, offer: Offer): Promise<number> {
   const agreed = (await store.all('agreements')).filter((agreement) => agreement.offer === offer.id);
   return agreed.reduce((open, agreement) => open - agreement.quantity, offer.quantity);
 }
