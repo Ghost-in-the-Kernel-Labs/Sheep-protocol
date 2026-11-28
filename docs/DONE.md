@@ -30,3 +30,7 @@ Done 2026-11-28 (J-012). Check: `docs/when/tune-up.md` followed in full; the met
 ### 1.1 The buy-side offer's type and its check
 
 Done 2026-11-28 (J-013). Check: `src/leaf/` holds the offer's type (who posts it, the good, the quantity, the price, the term) and a function that says in words what is wrong with a malformed one; every field of the offer is a fixed choice or a number, and a test refuses an offer that carries a field of free text (SH-012); `test/unit/` has a test for each field's refusal, red before the function and green after; the contract's invariant for an offer is cited in the code. ✓ (the fields beyond the check's five are unit, id and lastDay; the ranges are the agent's, for Ghost)
+
+### 1.2 The answer's type and its check
+
+Done 2026-11-28 (J-014). Check: `src/leaf/` holds the answer's type (who answers, which offer, how much of it) and its check; a test refuses an answer for more than the offer's quantity and one that names no offer. ✓

@@ -17,3 +17,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-011 | The forum contract written, and the seven modules set (0.4) | feature | `J-000-099.md` |
 | J-012 | Tune-up pass 0 | measurement | `J-000-099.md` |
 | J-013 | The offer's type and its check (1.1) | decision | `J-000-099.md` |
+| J-014 | The answer's type and its check (1.2) | feature | `J-000-099.md` |
