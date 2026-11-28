@@ -16,10 +16,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 0: founding
 
-### 0.6 Tune-up pass 0
-
-Check: `docs/when/tune-up.md` followed in full; the metrics table written; the navigation log's "Last review" set.
-
 ## Phase 1: an offer, an answer and a grazing site as data, and one page that shows them
 
 ### 1.1 The buy-side offer's type and its check
