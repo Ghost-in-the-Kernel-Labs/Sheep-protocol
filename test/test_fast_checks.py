@@ -1,7 +1,7 @@
 """The fast checks and the count on main (C-040): `scripts/gate.sh --fast` is the landing checkpoint, recording the tree
 with kind `fast`, which scripts/commit.sh accepts and names in a trailer; the key scan refuses both runs; and the tune-up
 count runs along main's first-parent line only, so a session branch's saves are never counted. Scratch repositories from
-test/support_git.py, as test/test_gates.py uses them."""
+test/support_git.py, as test/slow_gates.py uses them."""
 import os
 import re
 import subprocess

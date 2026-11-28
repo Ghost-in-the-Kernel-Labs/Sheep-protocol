@@ -276,8 +276,9 @@ class TheFastLoop(unittest.TestCase):
         self.assertNotEqual(loop(root, ["test.test_red", "test.test_a"]).returncode, 0)
 
 
-# The steps a scratch gate (test/support_git.py gated_repo) prints, the slow tests among them when Core's gate has them.
-SLOW = "test.test_stamp" in (ROOT / "scripts" / "gate.sh").read_text()
+# The steps a scratch gate (test/support_git.py gated_repo) prints, the slow tests among them when the gate has them
+# (SH-020: this file is the slow tests, run by the full gate and not by the fast loop).
+SLOW = "test/slow_gates.py" in (ROOT / "scripts" / "gate.sh").read_text()
 GATE_STEPS = ["the fast loop", "the key scan"] + (["the slow tests"] if SLOW else []) + ["docs/decisions.md", "docs/journal/INDEX.md", "the metrics"]
 
 
@@ -299,7 +300,7 @@ class TheTreeRecord(unittest.TestCase):
         self.assertEqual([re.sub(r"\(\d+\.\d\d s\)", "(N s)", line) for line in lines[:-1]], [f"== {s}: passed (N s)" for s in GATE_STEPS])
         self.assertRegex(lines[-1], r"^gate: passed; fast loop \d+\.\d\ds, \d+\.\d\d min, 1 commits since the last tune-up$")
         log = (root / "build" / "gate.log").read_text()
-        self.assertEqual("stub fast loop ran test.test_stamp" in log, SLOW)
+        self.assertEqual("stub fast loop ran test/slow_gates.py" in log, SLOW)
         self.assertEqual(log.count("stub step ran"), 3)
         self.assertTrue(log.endswith(lines[-1] + "\n"))
 

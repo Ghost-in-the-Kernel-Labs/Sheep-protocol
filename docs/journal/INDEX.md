@@ -33,3 +33,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-027 | Tune-up pass 2 | measurement | `J-000-099.md` |
 | J-028 | The Worker, reading (3.1) | decision | `J-000-099.md` |
 | J-029 | The forms (3.2) | decision | `J-000-099.md` |
+| J-030 | The gate's tests moved out of the fast loop | measurement | `J-000-099.md` |
