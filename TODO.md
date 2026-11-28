@@ -22,10 +22,6 @@ question a later item depends on is copied into that item's text, so the item re
 
 ## Phase 3: the Worker, run with no call to Cloudflare
 
-### 3.4 The headers
-
-Check: every response carries a Content-Security-Policy that allows no frame and no request to another host; it allows no script at all on every page but the map, and on the map page only scripts from the forum's own address, none inline; the headers that forbid sniffing and framing are on every response; a test reads them on every route of 3.1 to 3.3, and a test fails if any page but the map contains a script element or any page names an address on another host.
-
 ### 3.5 The Worker's configuration and its check
 
 Check: `wrangler.jsonc` names one Worker, its static assets folder and one D1 binding, with a placeholder for the database id; a check in the fast loop, with its planted break, fails on an account id, a token, a `vars` entry or a filled database id (SH-013); nothing runs `wrangler`, which is not yet a dependency (Phase 7).

@@ -49,3 +49,10 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Opened**: `docs/DEPENDENCY-REVIEW.md`, `scripts/review_scan.py`, `docs/REVIEWED-VERSIONS.md`, `.claude/agents/patch-reviewer.md`, `src/page/page.ts`, `src/web/web.ts`.
 - **Complaints**: `docs/DEPENDENCY-REVIEW.md` says a new package is reviewed whole, not how to feed one to `scripts/review_scan.py`, which wants an old archive; an empty package tarball worked.
 - **Suggestions**: say so in Step 1.
+
+### 2026-11-28 · 3.4, the headers · Opus
+
+- **Task**: TODO 3.4.
+- **Opened**: `src/web/web.ts`, `test/unit/web.test.ts`.
+- **Complaints**: none
+- **Suggestions**: none
