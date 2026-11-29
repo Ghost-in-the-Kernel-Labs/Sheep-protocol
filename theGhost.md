@@ -748,3 +748,12 @@ The core decisions above are inherited (Core C-001 to C-049); this project's beg
 - **See also:** SH-014, SH-016, C-034, C-035
 - **subject:** map library
 
+### SH-022: A party is verified by an email at its own business domain
+- **Decision:** A buyer or a seller signs up with its name and an email address at its own business domain, and is verified when it follows a link sent to that address. An address at a public mail provider (a list in the leaf: gmail.com, outlook.com, yahoo.com and the like) is refused, and so is an address already held. The domain is shown beside the party's name wherever the name is shown, so a reader sees who stands behind an offer. Signing in afterwards is a link sent to the same address; there is no password. Until verified, an account can do nothing (SH-019).
+- **Why:** SH-004 asks for a known name behind every offer and SH-009 for the fewest steps; a business's own domain is a name the world can check, and a link in a mail is one step. A public provider's address says nothing about who holds it.
+- **Held by:** `docs/ROADMAP.md` §6, Phase 4, and `TODO.md` items 4.1 to 4.5 with their checks; the leaf's party type and its list of public mail providers once 4.1 writes them.
+- **Source:** Ghost, 2026-11-29, in chat, answering question 2 ("How is a party verified, with the least friction?"): "verify by business email at their own domain". The refused providers, the domain shown, and the sign-in link in place of a password are the agent's reading, for Ghost to confirm.
+- **Status:** in force
+- **See also:** SH-004, SH-009, SH-018, SH-019
+- **subject:** verification
+
