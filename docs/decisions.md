@@ -74,3 +74,4 @@ Written by `scripts/decisions_index.py` from `theGhost.md`; do not edit here. Se
 | SH-019 | Everything the forum shows is verified; the map's sources feed it, and only a verified site is drawn | in force | verification |
 | SH-020 | Mutation testing runs nightly, out of both gates; the fast gate on commits, the full gate at tune-ups | in force | gates |
 | SH-021 | Leaflet 1.9.4 is the map's library, and Natural Earth's outlines its ground | in force | map library |
+| SH-022 | A party is verified by an email at its own business domain | in force | verification |

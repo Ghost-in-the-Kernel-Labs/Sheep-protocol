@@ -38,3 +38,4 @@ Written from `docs/journal/` by `scripts/journal_index.py`; do not edit by hand.
 | J-032 | The headers (3.4) | feature | `J-000-099.md` |
 | J-033 | The Worker's configuration and its check (3.5) | feature | `J-000-099.md` |
 | J-034 | Tune-up pass 3 | measurement | `J-000-099.md` |
+| J-035 | Verification by a business domain, and Phase 4 planned | direction | `J-000-099.md` |

@@ -29,3 +29,9 @@ An entry is `### <date> · <task> · <model>` and these lines:
 - **Complaints**: none
 - **Suggestions**: none
 
+### 2026-11-29 · Phase 4 planned from Ghost's answer · Opus
+
+- **Task**: SH-022 from Ghost's answer to question 2, and Phase 4 itemised.
+- **Opened**: `docs/when/plan.md`, `docs/ROADMAP.md`, `TODO.md`, `docs/HANDOFF.md`, `scripts/checks/todo.py`.
+- **Complaints**: `TODO.md`'s head quotes the waiting phase's heading in prose, so a search for the heading finds the prose first.
+- **Suggestions**: none

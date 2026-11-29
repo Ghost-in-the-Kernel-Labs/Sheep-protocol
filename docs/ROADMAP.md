@@ -153,16 +153,24 @@ rules of Phase 2 and the pages of Phase 1, tested in the fast loop with the stor
 - 3.5 `wrangler.jsonc` and its check: one Worker, static assets, one D1 binding, no account id and no token
 - 3.6 Tune-up pass 3
 
+### Phase 4: accounts for buyers and sellers, verified by their own domain
+
+What the phase proves: a known entity can sign up, be verified by an email at its own business domain (SH-022), sign
+in, and post, answer and sign as its own account and as nothing else, all as plain functions over the store and the
+Worker's "respond", with mail sent through an outbox the tests read. Which service sends the mail is Ghost's choice
+(question 22) and is not needed until the release: every item here sends to the outbox interface.
+
+- 4.1 the party's record: its name, its email and the domain it is at, the leaf's list of public mail providers, and the second migration
+- 4.2 sign-up: a party held unverified, a link to verify it sent to its address through the outbox
+- 4.3 verification: the link verifies the party once, before it expires; an unverified party can post, answer, sign or withdraw nothing
+- 4.4 signing in and a session: a link sent to a verified party's address opens a session held by a cookie; signing out ends it
+- 4.5 acting as the account: the forms lose their party field; post, answer, sign and withdraw take the session's party, and the pages show each party's domain
+- 4.6 Tune-up pass 4
+
 ### Later phases, in outline
 
 Each stands as a paragraph until the phase before it is built (`docs/when/plan.md`); each names the question in
 `docs/HANDOFF.md` that opens it, and its items are numbered when that answer is in.
-
-**Phase 4: accounts for buyers and sellers.** Every buyer and seller has an account (SH-018), signs up for forward
-offers of sheep goods (SH-011), and is verified before the account can act (SH-019) by the lightest check that does it
-(SH-009): question 2. In order: the party's record, typed once and never in a listing (question 12); the
-verification itself; signing in, and a session; posting and answering as that account. The verification may need mail
-sent, the first service beyond the Worker and D1, and that is its own decision.
 
 **Phase 5: the signature and the agreement.** Where the two sign: question 1. In order: each party's signature on an
 answer; the agreement as a document built only from the offer's and the answer's fields, one copy to each; the offer's

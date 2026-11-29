@@ -27,7 +27,7 @@ container ships npm 10 (the new npm is on the path from the next shell), then `n
 ## Questions for Ghost (TODO 0.5)
 
 1. **Where is an offer signed?** SH-008 says the two parties sign and the agreement leaves the forum as their own contract. Open: whether they sign on the forum, which then hands each a copy, or the forum only introduces them and they sign elsewhere.
-2. **How is a party verified, with the least friction?** Every buyer and seller has an account (SH-018) and is verified before it acts (SH-019). SH-004 asks for a name behind every offer and SH-009 for the fewest steps; the two pull against each other here. A business email at its own domain, a registration number, a person vouching, or a check by hand.
+2. Answered: by an email at the party's own business domain, with a link to follow (SH-022).
 3. Answered: an offer is public whole, its price included (SH-007).
 4. Answered: from more than one source, each site naming its own, and only a verified site shown (SH-019). What is left is questions 18 and 20.
 5. **Which sheep goods?** SH-011 keeps the forum to sheep goods; the leaf holds lamb and wool. Open: live sheep (feeder lambs, breeding ewes), mutton, pelts, and whether goats' goods count.
@@ -50,6 +50,7 @@ container ships npm 10 (the new npm is on the path from the next shell), then `n
 19. Answered: nothing, until its operator's account verifies it (SH-019).
 20. **What verifies a site, and who.** SH-019 says a site is shown once the account of the party that operates it verifies it as paying for grazing. Open: whether that account's word is enough, or Ghost or a second party checks it; and how an operator is shown to operate the site it claims.
 21. **Is an offer verified beyond its party?** SH-019 verifies the party before it acts. Open: whether each offer is also checked before it is shown, which is a step (SH-009), or a verified party's offer is shown at once, as a live market wants (SH-018).
+22. **Which service sends the forum's mail.** Phase 4 sends sign-up and sign-in links through an outbox interface; the release needs a sender: Cloudflare's own Email Workers binding (no new vendor, limits on recipients to check), or a mail API such as Postmark or Resend (a new account and key). Your choice, before Phase 7.
 
 ## For the next agent
 
@@ -59,8 +60,7 @@ J-011). Phase 1 is built: the leaf's offer, answer, site and party, the reader, 
 first migration and its check, and the forum's rules in `src/forum`: post, answer, sign, withdraw and expire, and the
 public view (J-020 to J-026). Phase 3 is built: the Worker as `respond(request, store, day)` in `src/web`, the forms,
 the map with Leaflet 1.9.4 (SH-021) over Natural Earth's outlines, the headers, and `wrangler.jsonc` with its check
-(J-028 to J-033). Phases 4 to 8 are outlines (`docs/ROADMAP.md` §6): `docs/when/plan.md` itemises Phase 4 once Ghost
-answers question 2, how a party is verified; until then `TODO.md` holds only the waiting phase. `docs/ROADMAP.md` §6, "How an agent follows this plan", is the brief; 0.5 waits on Ghost and stops
+(J-028 to J-033). Phase 4 is itemised from Ghost's answer to question 2 (SH-022, J-035); its first open item is 4.1. `docs/ROADMAP.md` §6, "How an agent follows this plan", is the brief; 0.5 waits on Ghost and stops
 nobody. Three things a fresh agent here meets (Tune-up pass 1, J-018):
 
 - The comment check and the metrics read git's list of files: stage a new file (`git add`) before `scripts/fast.sh`,
